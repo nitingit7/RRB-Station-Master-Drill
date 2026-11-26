@@ -1,0 +1,565 @@
+{
+  "source": "General Science part6.zip",
+  "sourcePDFs": 34,
+  "previouslyReportedEligibleUniqueEnglish": 167,
+  "candidatesInspected": 269,
+  "duplicatesAlreadyInBank": 102,
+  "exclusionsAlreadyInBank": [
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 1,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 14,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 17,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 19,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 20,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 21,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 23,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 29,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 40,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 46,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 49,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 67,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 69,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 71,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 78,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 82,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 85,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 86,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 96,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 100,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 24,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 53,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 54,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+      "question": 60,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 1,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 11,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 14,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 22,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 30,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 31,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 40,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 42,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 57,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 59,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 62,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 68,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 74,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 82,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 84,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 85,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 86,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 87,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 88,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 100,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 5,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 6,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 17,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 38,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 39,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 59,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 67,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 6,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 7,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 20,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 27,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 31,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 34,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 36,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 39,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 47,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 54,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 64,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 76,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 77,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 78,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 79,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 81,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 87,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 41,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 45,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 61,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 75,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 17,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+      "question": 46,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 2,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 3,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 4,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 11,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 12,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 16,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 28,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 36,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 39,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 40,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 44,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 49,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 50,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 60,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 62,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 67,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 69,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 77,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 78,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 84,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 87,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 9,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 40,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 51,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 57,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 60,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 21,
+      "reason": "Exact question already in current bank"
+    },
+    {
+      "file": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+      "question": 53,
+      "reason": "Exact question already in current bank"
+    }
+  ],
+  "sourceReviewFailures": [
+    {
+      "file": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+      "question": 11,
+      "kind": "alp26",
+      "stem": "Why is speed called a scalar quantity?",
+      "reason": "PDF question stem does not match shortlist, best 0.697"
+    },
+    {
+      "file": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+      "question": 39,
+      "kind": "alp26",
+      "stem": "What role does earthing play in electrical installations?",
+      "reason": "Option count 0"
+    },
+    {
+      "file": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+      "question": 50,
+      "kind": "alp26",
+      "stem": "One horse power is equal to:",
+      "reason": "Option count 0"
+    }
+  ],
+  "newQuestionsImported": 164,
+  "bySource": {
+    "RRB Group D 2026": 13,
+    "RRB ALP CBT-II 2026": 106,
+    "RRB ALP CBT-II 2025": 19,
+    "RRC Group D 2022": 26
+  },
+  "previous": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 1059,
+    "total": 5332
+  },
+  "updated": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 1223,
+    "total": 5496
+  },
+  "fidelity": "Original PDF text or original embedded question/answer-option images only; correct answers from PDF green tick markers, not candidate-chosen answers",
+  "noSolutions": true,
+  "noRegionalLanguage": true,
+  "noSpreadsheets": true
+}

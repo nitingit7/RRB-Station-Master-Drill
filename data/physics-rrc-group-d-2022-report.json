@@ -1,0 +1,74 @@
+{
+  "originalQuestionEntries": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 96,
+    "Total": 4369
+  },
+  "papers": 20,
+  "paperQuestionsReviewed": 2000,
+  "previousEstimatedPhysicsCandidates": 156,
+  "visuallySelectedBasicPhysicsCandidates": 175,
+  "duplicatesExcluded": 3,
+  "newPhysicsQuestionsImported": 172,
+  "newPhysicsTotal": 268,
+  "newCumulativeTotal": 4541,
+  "excludedDuplicates": [
+    {
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourcePage": 29,
+      "question": 72,
+      "sourceQuestionID": "75189713779",
+      "duplicateOf": "Physics existing ID 110018",
+      "reason": "Same device for varying circuit resistance question"
+    },
+    {
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourcePage": 11,
+      "question": 26,
+      "sourceQuestionID": "7518979539",
+      "duplicateOf": "20-Sep-2022_S2 Q29",
+      "reason": "Same stars-twinkling cause question"
+    },
+    {
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourcePage": 12,
+      "question": 27,
+      "sourceQuestionID": "75189713824",
+      "duplicateOf": "Physics existing ID 110041",
+      "reason": "Same Joule heating law formula question"
+    }
+  ],
+  "newTopicCounts": {
+    "Electricity & Circuits": 63,
+    "Fluids & Pressure": 1,
+    "Light & Optics": 75,
+    "Magnetism & Electromagnetism": 33
+  },
+  "paperCounts": {
+    "20-Sep-2022_S2": 8,
+    "20-Sep-2022_S3": 9,
+    "22-Sep-2022_S1": 8,
+    "22-Sep-2022_S2": 9,
+    "22-Sep-2022_S3": 9,
+    "26-Sep-2022_S1": 9,
+    "26-Sep-2022_S2": 8,
+    "26-Sep-2022_S3": 9,
+    "27-Sep-2022_S1": 8,
+    "27-Sep-2022_S2": 9,
+    "27-Sep-2022_S3": 8,
+    "28-Sep-2022_S1": 9,
+    "28-Sep-2022_S2": 9,
+    "28-Sep-2022_S3": 9,
+    "29-Sep-2022_S1": 8,
+    "29-Sep-2022_S2": 8,
+    "29-Sep-2022_S3": 9,
+    "30-Sep-2022_S1": 8,
+    "30-Sep-2022_S2": 9,
+    "30-Sep-2022_S3": 9
+  },
+  "answerMethod": "Original green tick from PDF, not Chosen Option / no independent solving",
+  "displayMethod": "Source PDF embedded question image and four separate original option images, without marks or answer ticks",
+  "duplicatePolicy": "Exclude exact or substantively identical question prompts; retain distinct prompts even where the physics principle overlaps.",
+  "allSourceImagesOriginal": true
+}

@@ -1,0 +1,64 @@
+{
+  "source": "General Science part5.zip",
+  "papers": 60,
+  "shortlistedBeforeSourceVerification": 189,
+  "sourceCheckedCandidatePositions": 172,
+  "imported": 165,
+  "importedFrom2022": 104,
+  "importedFrom2026": 61,
+  "skippedAlreadyInBankOrThisBatch": [
+    {
+      "file": "RRC-Group-D-Level-1-2019-PYP-26-Aug-2022-S2.pdf",
+      "q": 13,
+      "reason": "Question ID already present in current bank"
+    },
+    {
+      "file": "RRC-Group-D-Level-1-2019-PYP-26-Aug-2022-S2.pdf",
+      "q": 36,
+      "reason": "Question ID already present in current bank"
+    },
+    {
+      "file": "RRC-Group-D-Level-1-2019-PYP-26-Aug-2022-S2.pdf",
+      "q": 52,
+      "reason": "Question ID already present in current bank"
+    },
+    {
+      "file": "RRB_Group_D-Questions-Paper-12-08-2026-S3-Exam.pdf",
+      "q": 19,
+      "reason": "Exact question text already present"
+    },
+    {
+      "file": "RRB_Group_D-Questions-Paper-12-08-2026-S3-Exam.pdf",
+      "q": 20,
+      "reason": "Exact question text already present"
+    },
+    {
+      "file": "RRB_Group_D-Questions-Paper-12-08-2026-S3-Exam.pdf",
+      "q": 23,
+      "reason": "Exact question text already present"
+    },
+    {
+      "file": "RRB_Group_D-Questions-Paper-12-08-2026-S3-Exam.pdf",
+      "q": 25,
+      "reason": "Exact question text already present"
+    }
+  ],
+  "unimportedSourceOrExtractionIssues": [],
+  "existingQuestionBank": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 894,
+    "total": 5167
+  },
+  "updatedQuestionBank": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 1059,
+    "total": 5332
+  },
+  "answerKey": "Source PDF green-tick markers only",
+  "questionPreservation": "No rewriting of existing questions or imported PDF text or images",
+  "noSolutions": true,
+  "noRegionalLanguage": true,
+  "noSpreadsheets": true
+}

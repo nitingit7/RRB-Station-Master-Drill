@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en" data-bmt-build-version="20261018_125625">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Mock Test</title>
+    <link rel="stylesheet" href="css/jplayer.blue.monday.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/mock_style.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/keyboard-oxford.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery.accent-keyboard.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/RightToLeft.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery.freetrans.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery-ui-1.10.4.custom.min.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery.ui.rotatable.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/calc.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/screen.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/scratchpad.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/nanoscroller.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/style.css?v=20261018_125625" media="all">
+    <link rel="stylesheet" href="css/quizStyle.css?v=20261018_125625" media="all">
+    <link rel="stylesheet" href="css/thickbox.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery.alerts.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/aecInstructions.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/codemirror.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/keyboard_style.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jquery.jqzoom.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/jcarousel.connected-carousels.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/popupwindow.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/font-awesome.min.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/iBAInterviewerScreens.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/scribblePad.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/blackboard.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/cobalt.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/elegant.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/cmstyle.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/britishCouncil.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/canvas-style.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/video-js.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/livefeed.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/editor.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/extras.css?v=20261018_125625">
+    <link rel="stylesheet" href="css/rrb-override.css">
+  <link rel="stylesheet" href="css/rrb-mobile-responsive.css?v=20261124">
+  <link rel="stylesheet" href="css/rrb-mobile-question-size.css?v=20261124">
+  <style>html.rrb-auth-pending body { visibility: hidden !important; }</style>
+  <script src="js/rrb-auth-gate.js"></script>
+  <script src="js/rrb-account-isolation.js?v=6"></script>
+</head>
+<body onselectstart="return false;" class="exam-page">
+
+    <!-- Fullscreen return warning banner -->
+    <div id="fullscreen-warning-banner" class="fullscreen-warning-banner" role="alert" style="display:none;">
+        <span>Warning: You have exited full-screen mode. Please return to full-screen mode to continue your exam.</span>
+        <button id="btn-return-fullscreen" class="btn-return-fullscreen" type="button">Return to Full Screen</button>
+    </div>
+
+    <!-- Scroll disabled warning banner -->
+    <div id="scroll-warning-banner" class="scroll-warning-banner" role="alert" aria-live="assertive" style="display:none;">
+        Scrolling is disabled to provide a real examination environment.
+    </div>
+
+    <!-- Scale reduced to fit toast (bottom-left above bottom bar, dismissible on click) -->
+    <div id="bmt-scale-reduced-toast" role="alert" aria-live="polite" style="display:none; position:fixed; bottom:52px; left:16px; z-index:99999; background:#fff3cd; color:#856404; border:1px solid #ffeeba; border-radius:4px; padding:6px 12px; font-size:12px; font-weight:600; font-family:Arial, sans-serif; box-shadow:0 2px 8px rgba(0,0,0,0.15); cursor:pointer; align-items:center; gap:8px;" title="Click to dismiss">
+        <span>Reduced to fit screen</span> <span style="font-size:14px; line-height:1; opacity:0.7;">&times;</span>
+    </div>
+
+    <!-- ── SCREEN 1: GENERAL INSTRUCTIONS (Cloned TCS iON) ── -->
+    <div id="screen-instructions" class="screen-instructions-container" style="display:none; width:100%; height:100%;">
+        <div id="container" class="inst-container" tabindex="-1" style="outline:none;">
+            <section class="commanHeaderPatch" style="display:none;">
+                <div class="subjectdetailsArea">
+                    <div class="subjectdetailsAreaInside">
+                        <h1 class="subjectDetailHead mockName instMockName">UPUMS 2021 Mock PAPER I - PCB</h1>
+                        <div class="profileDetailsCricle">
+                            <div class="userProfileDataMain">
+                                <button aria-label="user profile" class="userProfileBtn userProfileBtnAction"></button>
+                                <div class="userProfileDataDiv" style="display: none;">
+                                    <label class="userName candOrigName"></label>
+                                    <label class="userId">ANV12345</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div role="banner" id="header" class="inst-header" style="display:flex; align-items: center;">
+                <div id="bannerImg" style="display:none"></div>
+                <div id="bannerText" style="font-weight:bold; margin:0 auto;"><font size="4" color="#ffffff"><span class="instMockName">UPUMS 2021 Mock PAPER I - PCB</span></font></div>
+            </div>
+
+            <div class="inst-body-wrapper" style="width: 100%; height: calc(var(--bmt-viewport-height, 100vh) - 50px - 22px); display: flex;">
+                <div role="main" id="mainleft" class="inst-mainleft" style="float: left; border-right: 1px solid rgb(0, 0, 0); width: 79%; height: 100%; display: flex; flex-direction: column;">
+                    <div id="mobileTimer" style="float: right;padding: 10px; display: none;">Time :</div>
+                    <div tabindex="-1" class="titlepath sysInstruLabel" id="instruction" style="padding-left: 10px; text-align: left; outline: none;" role="heading" aria-level="1">Instructions</div> 
+                    <div id="shortCutInstru" aria-live="polite" aria-atomic="true" class="visually-hidden" style="overflow: hidden;position: absolute;left: -99999px;height: 1px;width: 1px;">Keyboard shortcuts are available to help you navigate the assessment efficiently. You can access the list of shortcuts at any time by pressing Alt + slash.</div>
+
+                    <p class="mobile-instruction-note">On a phone, use the <strong>Questions</strong> button during the drill to open the question palette. You can scroll within the question area to read long questions.</p>
+                    <div aria-hidden="false" id="commonPageInstruction" class="inst-common-content" style="flex: 1; overflow: hidden; height: auto;">
+                    <div id="firstPage" style="overflow: hidden; padding-left: 13px">
+			<span style="float: right; display: none; padding: 2px;"><span class="viewIn">View in :</span>&nbsp;<select aria-labelledby="viewIn_id" id="basInst" onchange="parent.changeSysInst(this,'sysInstText','cusInstText')"><option value="sysInstText1" translate="no">English</option></select></span>
+		<div class="sysInstText1" id="instructions-body" tabindex="0" style="height: 93%; width: 97%; overflow: auto; padding-left: 10px;"><div> <h5><font size="4">&nbsp; </font></h5><center><font size="4">Please read the instructions carefully </font></center> </div> <p><strong><u>General Instructions:</u></strong></p> <ol style="TEXT-ALIGN: left; LIST-STYLE-TYPE: decimal; PADDING-LEFT: 4%; PADDING-TOP: 3px"> <li>Total duration of examination is <span class="completeDuration">120</span> minutes.</li> <li>The clock will be set at the server. The countdown timer in the top right corner of screen will display the remaining time available for you to complete the examination. When the timer reaches zero, the examination will end by itself. You will not be required to end or submit your examination.</li> <li>The Question Palette displayed on the right side of screen will show the status of each question using one of the following symbols: <table class="instruction_area" style="FONT-SIZE: 100%"> <tbody> <tr> <td><span class="not_visited" title="Not Visited">1</span></td> <td>You have not visited the question yet.</td> </tr> <tr> <td><span class="not_answered" title="Not Answered">2</span></td> <td>You have not answered the question.</td> </tr> <tr> <td><span class="answered" title="Answered">3</span></td> <td>You have answered the question.</td> </tr> <tr> <td><span class="review" title="Marked for Review">4</span></td> <td>You have NOT answered the question, but have marked the question for review.</td> </tr> <tr> <td><span class="review_marked_considered" title="Answered &amp; Marked for Review">5</span></td> <td>The question(s) "Answered and Marked for Review" will be considered for evaluation.</td> </tr> <tr> <td><span class="review_marked" title="Answered &amp; Marked for Review">6</span></td> <td>The question(s) "Marked for Review" will be not be considered for evaluation. Hence, no marks will be allocated for the same.</td> </tr> </tbody> </table> </li> <li style="LIST-STYLE-TYPE: none">The Marked for Review status for a question simply indicates that you would like to look at that question again.</li> </ol> <ol start="4" style="TEXT-ALIGN: left; LIST-STYLE-TYPE: decimal; PADDING-LEFT: 4%; PADDING-TOP: 3px"> <li>You can click on the "&gt;" arrow which appears to the left of question palette to collapse the question palette thereby maximizing the question window. To view the question palette again, you can click on "&lt; " which appears on the right side of question window.</li> <li>You can click on your "Profile" image on top right corner of your screen to change the language during the exam for entire question paper. On clicking of Profile image you will get a drop-down to change the question content to the desired language.</li><li>You can click on <img class="scrollBottom" id="scrollBottom" title="Scroll Down" src="images/Down.png"> to navigate to the bottom and <img class="scrollTop" id="scrollTop" title="Scroll Up" src="images/Up.png">to navigate to the top of the question area, without scrolling.</li> </ol> <br> <strong><u>Navigating to a Question:</u></strong> <ol start="7" style="TEXT-ALIGN: left; LIST-STYLE-TYPE: decimal; PADDING-LEFT: 4%; PADDING-TOP: 3px "> <li>To answer a question, do the following: <ol style="TEXT-ALIGN: left; PADDING-LEFT: 4%; PADDING-TOP: 3px " type="a"> <li>Click on the question number in the Question Palette at the right of your screen to go to that numbered question directly. Note that using this option does NOT save your answer to the current question.</li> <li>Click on <b>Save &amp; Next</b> to save your answer for the current question and then go to the next question.</li> <li>Click on <b>Mark for Review &amp; Next</b> to save your answer for the current question, mark it for review, and then go to the next question.</li> </ol> </li> </ol> <p> <b><u>Answering a Question : </u></b></p> <ol start="8" style="TEXT-ALIGN: left; LIST-STYLE-TYPE: decimal; PADDING-LEFT: 4%; PADDING-TOP: 3px "> <li>Procedure for answering a multiple choice type question: <ol style="TEXT-ALIGN: left; PADDING-LEFT: 4%; PADDING-TOP: 3px " type="a"> <li>To select your answer, click on the button of one of the options</li> <li>To deselect your chosen answer, click on the button of the chosen option again or click on the <b>Clear Response</b> button</li> <li>To change your chosen answer, click on the button of another option</li> <li>To save your answer, you MUST click on the<b> Save &amp; Next</b> button</li> <li>To mark the question for review, click on the<b> Mark for Review &amp; Next</b> button.</li> </ol> <ol start="9" style="PADDING-LEFT: 1px; "> <li>To change your answer to a question that has already been answered, first select that question for answering and then follow the procedure for answering that type of question.</li> </ol> </li> </ol> <p> <b><u>Navigating through sections:</u></b></p> <ol start="10" style="TEXT-ALIGN: left; LIST-STYLE-TYPE: decimal; PADDING-LEFT: 4%; PADDING-TOP: 3px "> <li>Sections in this question paper are displayed on the top bar of the screen. Questions in a section can be viewed by clicking on the section name. The section you are currently viewing is highlighted.</li> <li>After clicking the Save &amp; Next button on the last question for a section, you will automatically be taken to the first question of the next section.</li> <li>You can shuffle between sections and questions anytime during the examination as per your convenience only during the time stipulated.</li> <li>Candidate can view the corresponding section summary as part of the legend that appears in every section above the question palette.</li> </ol> <p class="imageZoom" style="display: none;"><br> <b><u>Instruction for images:</u></b></p> <ol class="imageZoom" start="14" style="text-align: left; list-style-type: decimal; padding-left: 4%; padding-top: 3px; display: none;"> <li>To zoom the image provided in the question roll over it.</li> </ol></div></div>
+                    </div>
+
+                    <div aria-hidden="false" role="region" aria-label="Ready to begin" class="readyBeginFooter">
+                        <div id="instPagination" class="btnsection" align="center" style="padding:10px 20px;">
+                            <button id="instPaginationa" class="btn btn-primary" style="margin-top: 10px; line-height: 38px; float: right;"><span><strong><span id="nextTxt">Next</span></strong><img id="imgdetails" src="images/Forward-25.png" width="25" height="18"></span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div aria-hidden="false" role="region" aria-label="user profile" id="mainright" class="inst-mainright" style="border-left: 1px solid rgb(0, 0, 0); width: 21%; height: 100%; position: relative; background:#fff;">
+                    <div class="instruTimeCountDiv">
+                        <div class="instruTimeCounter">&nbsp;</div>
+                    </div>
+                    <div style="position:relative;padding:20px">
+                        <center><img alt="candidate Image" class="candidateImg mockCandidateImg" style="height:100px;width:100px" src="images/NewCandidateImage.jpg"> </center>
+                    </div>
+                    <div id="name" class="candOriginalName decl-cand-name" style="font-size: 16px; color: rgb(79, 104, 135); font-weight: bold; text-align: center;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;"></div>
+                    <div class="bluebg"></div>
+                </div>
+            </div>
+
+            <footer id="footer" class="inst-footer" style="height: 22px; width: 100%; background: #4D8CCA; line-height: 22px;">
+                <div class="footerContainer">
+                    <div class="footerText" style="text-align: center; color: #fff; font-size: 11px;">
+                        <span class="versionText">Version : 17.07.00</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- ── SCREEN 2: DECLARATION (Cloned TCS iON) ── -->
+    <div id="screen-declaration" class="screen-declaration-container" style="display:none; width:100%; height:100%;">
+        <div id="container" class="inst-container" tabindex="-1" style="outline:none;">
+            <section class="commanHeaderPatch" style="display:none;">
+                <div class="subjectdetailsArea">
+                    <div class="subjectdetailsAreaInside">
+                        <h1 class="subjectDetailHead mockName instMockName">UPUMS 2021 Mock PAPER I - PCB</h1>
+                        <div class="profileDetailsCricle ">
+                            <div class="userProfileDataMain">
+                                <button aria-label="user profile" class="userProfileBtn userProfileBtnAction"></button>
+                                <div class="userProfileDataDiv" style="display: none;">
+                                    <label class="userName candOrigName"></label>
+                                    <label class="userId">ANV12345</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div role="banner" id="header" class="inst-header" style="display:flex; align-items: center;">
+                <div id="bannerImg" style="display:none"></div>
+                <div id="bannerText" style="font-weight:bold; margin:0 auto;"><font size="4" color="#ffffff"><span class="instMockName">UPUMS 2021 Mock PAPER I - PCB</span></font></div>
+            </div>
+
+            <div class="inst-body-wrapper" style="width: 100%; height: calc(var(--bmt-viewport-height, 100vh) - 50px - 22px); display: flex;">
+                <div role="main" id="mainleft" class="inst-mainleft" style="float: left; border-right: 1px solid rgb(0, 0, 0); width: 79%; height: 100%; display: flex; flex-direction: column;">
+                    <div id="mobileTimer" style="float: right;padding: 10px; display: none;">Time :</div>
+                    <div tabindex="-1" class="titlepath otherInstruLabel" id="instruction" style="padding-left: 10px; text-align: left; outline: none;" role="heading" aria-level="1">Other Important Instructions</div> 
+                    <div id="shortCutInstru" aria-live="polite" aria-atomic="true" class="visually-hidden" style="overflow: hidden;position: absolute;left: -99999px;height: 1px;width: 1px;">Keyboard shortcuts are available to help you navigate the assessment efficiently. You can access the list of shortcuts at any time by pressing Alt + slash.</div>
+
+                    <div aria-hidden="false" id="commonPageInstruction" class="inst-common-content" style="flex: 1; overflow: hidden; height: auto;">
+                        <div id="secondPagep1" style="overflow: hidden; padding-left: 8px; height: 100%;">
+                            <div class="cusInstText1" id="declaration-body" tabindex="0" style="height: 100%; width: 97%; overflow: auto; padding-left: 10px; padding-top: 10px;">
+                                <!-- Dynamic test guidelines / sectional details injected here by exam.js -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <div aria-hidden="false" role="region" aria-label="Ready to begin" class="readyBeginFooter">
+                        <div id="secondPagep2" style="padding-left:15px;overflow:auto;max-height:120px">
+                            <div id="defaultDisclaimerDiv" style="direction: ltr;">
+                                <label class="" id="highlightDisclaimer" style="line-height:16px;margin-bottom: 0;padding-left: 0; cursor:pointer;">
+                                    <span class="tb" style="vertical-align: top; float: left;"><input type="checkbox" id="decl-checkbox" tabindex="0" style="margin-top:1px;float:left" aria-labelledby="agreementMessageDef">   </span>
+                                    <span style="width: 98%; display: block; margin-left: 1.5em;" id="agreementMessageDef"><span style="" class="cusInstText1">I have read and understood the instructions. All computer hardware allotted to me are in proper working condition. I declare  that I am not in possession of / not wearing / not  carrying any prohibited gadget like mobile phone, bluetooth  devices  etc. /any prohibited material with me into the Examination Hall.I agree that in case of not adhering to the instructions, I shall be liable to be debarred from this Test and/or to disciplinary action, which may include ban from future Tests / Examinations</span></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="btnsection" align="center" style="padding:10px 20px;">
+                            <button aria-label="Previous" class="btn btn-primary" id="PreviousInst" style="line-height: 38px; float: left;"><strong><img id="imgdetails1" src="images/Backward-25.png" width="25" height="18"><span id="previousbtn"> Previous</span></strong></button>
+                            <span id="readylinkButton"><button id="readylink" aria-disabled="true" disabled="disabled" class="btn btn-primary btn-primary-blue" style="font-size:14.4px; line-height: 38px;">I am ready to begin</button></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div aria-hidden="false" role="region" aria-label="user profile" id="mainright" class="inst-mainright" style="border-left: 1px solid rgb(0, 0, 0); width: 21%; height: 100%; position: relative; background:#fff;">
+                    <div class="instruTimeCountDiv">
+                        <div class="instruTimeCounter">&nbsp;</div>
+                    </div>
+                    <div style="position:relative;padding:20px">
+                        <center><img alt="candidate Image" class="candidateImg mockCandidateImg" style="height:100px;width:100px" src="images/NewCandidateImage.jpg"> </center>
+                    </div>
+                    <div id="name" class="candOriginalName decl-cand-name" style="font-size: 16px; color: rgb(79, 104, 135); font-weight: bold; text-align: center;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;"></div>
+                    <div class="bluebg"></div>
+                </div>
+            </div>
+
+            <footer id="footer" class="inst-footer" style="height: 22px; width: 100%; background: #4D8CCA; line-height: 22px;">
+                <div class="footerContainer">
+                    <div class="footerText" style="text-align: center; color: #fff; font-size: 11px;">
+                        <span class="versionText">Version : 17.07.00</span>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- ── SCREEN 3: EXAM SCREEN (CLONED TCS iON) ── -->
+    <div id="screen-exam" style="display:none; width:100%; height:100%;">
+        <div id="wrapper">
+<div id="minwidth">
+			<!-- Hamburger Contents -->
+			<div style="display: none; direction: ltr;" aria-labelledby="menu_title_id" id="canvasmenuid" role="dialog" aria-modal="true" class="canvasmenu">
+				<div class="hamburgerBar canvas">
+					<button aria-label="close profile menu" id="hamcloseid" class="hamicon hamclose"></button>
+				</div>
+				<div class="menu_title">
+					<span id="menu_title_id" class="selection yourSelection">Your Selection</span>
+
+					<ul class="user_select">
+						<!--li>
+                                <div class="menubx grupbx">
+                                	<i class="gb"></i>
+                                	<span>GROUP</span>
+                                </div>
+                                </li -->
+
+						<li style="text-align: left;">
+							<div role="button" tabindex="0" id="menuboxprofile" class="menubx userbx selected">
+								<i class="gb"></i> <span class="profile">Profile</span>
+							</div>
+						</li>
+						<li style="text-align: left;">
+							<div role="button" tabindex="0" id="menuboxmore" class="menubx morebx">
+								<i class="mp"></i> <span class="more">MORE</span>
+							</div>
+						</li>
+					</ul>
+
+				</div>
+
+				<div class="menu_descp">
+
+					<div class="sections section1" style="display: block">
+
+						<div class="pic_box" style="direction: ltr;">
+							<div class="pics pic1">
+								<img class="candidateImg mockCandidateImg" width="94" height="101" src="images/NewCandidateImage.jpg">
+								<img class="verifiedImg" width="94" height="101" src="images/dot.gif" style="display: none;">
+							</div>
+							<div class="clear"></div>
+						</div>
+
+						<div class="user_dtls">
+							<div class="details mockLoginIdSpan" style="">
+								<span class="loginName">Roll No</span> <span class="mockCandId">1227638723078</span>
+							</div>
+
+							<div class="details assessmentCandidateIdSpan" style="display: none">
+								<span class="CandidateIdText">Candidate ID</span> <span class="candId">11111</span>
+							</div>
+
+							<div class="details hideCandNameFOrOffline" style="display: none;">
+								<span class="candName">Name</span> <span class="candOrigName"></span>
+							</div>
+
+
+							<!-- <div class="details DOBSpan" style="display: none">
+								<span class="dobText"></span> <span class="dob"></span>
+							</div> -->
+
+							<div class="details LoginIdSpan" style="display: none">
+								<span class="loginIdText">Login ID</span> <span class="loginId"></span>
+							</div>
+
+							<div class="details EmailIdSpan" style="display: none">
+								<span class="emailIdText">Email ID</span> <span class="emailId"></span>
+							</div>
+							
+							<div class="details roomCaptureURL" style="display: none">
+								<span class="roomCaptureURLText">Room Capture URL</span> <span class="roomCaptureURLValue"></span>
+							</div>
+							
+							<!-- <div class="details ContactNumSpan" style="display: none">
+								<span class="contactNoText"></span> <span class="contactNo"></span>
+							</div> -->
+
+
+						</div>
+
+
+					</div>
+
+					<div class="sections section2">
+
+						<button style="width: 100%;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections ques viewquestion_div auditlogButton QuestionPaper" id="viewQPButtonMbl" role="button" tabindex="0">Question Paper</button>
+
+						<button style="width: 100%;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections instr auditlogButton viewInstruction" id="VIMbl" role="button" tabindex="0">View Instructions</button>
+
+						<button style="width: 100%;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections info usefulDataDiv auditlogButton" id="usefulDataMbl" role="button" tabindex="0">
+							<span> Useful Data </span>
+						</button>
+						
+						<button style="width: 100%; display: none;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections auditlogButton" id="viewGrpInstruDiv" role="button" tabindex="0">
+							<span> Group Instructions </span>
+						</button>
+                        <button style="width: 100%; display: none;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections auditlogButton" id="viewSecInstruDiv" role="button" tabindex="0">Section Instructions</button>
+                      <button style="width: 100%; display: none;" aria-haspopup="dialog" aria-expanded="false" aria-controls="mpopid" class="moresections auditlogButton" id="viewQuesInstruDiv" role="button" tabindex="0">
+							<span> Question Instructions </span>
+						</button>
+						<div class="lang multilingualDropdown" style="display: none">
+							<span id="mLangName">English</span> <i class=""></i>
+						</div>
+
+
+						<div class="langselect"><span value="English" class="mlanguageSelected">English</span></div>
+
+					</div>
+				</div>
+
+
+			</div>
+			<!-- Hamburger Contents -->
+			<div class="headergrup">
+				<div id="header" style="height: 0.666667px;">
+
+					<div align="left" id="bannerImage" style="float: left">
+						<div id="bannerImg" style="float: left"></div>
+						<div id="bannerText" align="center" style="margin-top: 10px; font-weight: bold;">
+							<font size="4" color="#ffffff"></font>
+						</div>
+						<div class="queSteps" style="display: none;">
+							<div value="0" max="100" class="module module0"><span></span></div>
+						</div>
+						<div class="clientLogo" style="display: none"><img class="clientLogoPath" src="images/YL.png" alt="Client Logo"></div>
+					</div>
+					<div class="hamburgerBar">
+						<i class="hamicon"></i>
+					</div>
+
+				</div>
+				<section class="commanHeaderPatch">
+	                <div class="subjectdetailsArea">
+	                    <div class="subjectdetailsAreaInside">
+	                      
+	                        <h1 class="subjectDetailHead mockName">UPUMS 2021 Mock PAPER I - PCB</h1>
+	                        <div class="profileDetailsCricle ">
+	                         
+	                            <div class="timerBoxPannel ontimerRealtedBlock">
+	                                <div class="timerContainer" role="timer" tabindex="0" id="timer_div">
+	                                    <em class="timeimg"></em>
+	                                    <div class="hrs timeBlk hrsDiv">
+	                                        <span class="timerUpdate">
+	                                            <span id="m01_hrs" class="paperHrs">01</span>
+	                                            <span>:</span>
+	                                        </span>
+	
+	                                        <span class="sanssB" style="display:none">HRS</span>
+	                                    </div>
+	                                    <div class="hrs timeBlk minsDiv">
+	                                        <span class="timerUpdate">
+	                                            <span id="min_val" class="paperMins">51</span>
+	                                            <span>:</span>
+	                                        </span>
+	                                        <span class="timerStatic" style="display:none">MIN</span>
+	                                    </div>
+	                                    <div class="hrs timeBlk secsDiv">
+	                                        <span class="timerUpdate">
+	                                            <span id="sec01_val" class="paperSecs">54</span>
+	                                        </span>
+	                                        <span class="timerStatic" style="display:none">SEC</span>
+	                                    </div>
+	                                </div>
+	                            </div>
+	                            <div classe="userName1">
+								<div class="userName1"></div>
+								<div class="candId1"></div>
+								</div>
+	                            <div class="userProfileDataMain">
+	                                <button aria-label="user profile" class="userProfileBtn userProfileBtnAction">
+	                                   
+	                                </button>
+	                                <div class="userProfileDataDiv" style="display: none;">
+	                                    <label class="userName">Vishal Singh</label>
+	                                    <label class="userId">ANV12345</label>
+	                                </div>
+	                            </div>
+	                        </div>
+
+	                    </div>
+	                </div>
+           		</section>
+				<div role="banner" aria-label="Assessment Header" id="sub-header">
+					<div class="exam_name">
+						<span style="outline:none" tabindex="-1" id="exam_name_h1" role="heading" aria-level="1" class="test-header">UPUMS 2021 Mock PAPER I - PCB</span>
+					</div>
+					<div id="analyse-top-bar" class="analyse-top-bar" style="display: none; align-items: center; gap: 12px; float: right; margin-top: 6px; margin-right: 260px; position: relative; z-index: 1000;">
+						<label id="reattempt-toggle-label" style="display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 600; font-size: 13px; color: #147eb3;">
+							<input type="checkbox" id="reattempt-switch" style="cursor: pointer; width: 16px; height: 16px;">
+							<span>Re-attempt</span>
+						</label>
+						<div id="reattempt-scope-container" style="display: none; align-items: center; gap: 4px;">
+							<span style="font-size: 12px; color: #555;">Scope:</span>
+							<select id="reattempt-scope-select" style="padding: 2px 6px; font-size: 12px; border: 1px solid #147eb3; border-radius: 3px;">
+								<option value="all">All questions</option>
+								<option value="wrong-unattempted">Only wrong + unattempted</option>
+							</select>
+						</div>
+						<button type="button" id="btn-reattempt-reset" class="btn btn-default" style="display: none; padding: 3px 8px; font-size: 12px; border: 1px solid #ccc; border-radius: 3px; cursor: pointer;">Reset</button>
+						<button type="button" id="btn-reattempt-finish" class="btn btn-primary-save" style="display: none; padding: 3px 10px; font-size: 12px; background: #147eb3; color: #fff; border: 1px solid #147eb3; border-radius: 3px; cursor: pointer; font-weight: 600;">Finish Re-attempt</button>
+						<a href="result.html" id="btn-back-to-results" class="btn btn-primary-blue" style="padding: 3px 10px; font-size: 12px; text-decoration: none; border-radius: 3px; color: #fff; display: inline-block;">Back to Results</a>
+					</div>
+					<div aria-hidden="true" class="skipLink_div">
+					<a href="https://g26.tcsion.com//OnlineAssessment/quiz.html?31636@@M211@@0@@0@@0@@0#currentQues" class="skip-link-banner">Skip to Current Question area</a>
+					<!-- <a href="#numberpanelQues" class="skip-link" style="top: -9999px;">Skip to Question Number Panel</a> --></div>
+					<div aria-hidden="false" role="toolbar" aria-label="instruction controls" class="helpinstruction_div">
+					<div class="accessibilityContent" style="display: none;" title="">
+                <button type="button" class="accessabilityActions" aria-haspopup="true" aria-expanded="false" data-bs-toggle="tooltip" data-bs-placement="bottom" aria-label="click to view global accessibility adjustments" data-bs-original-title="Accessibility Adjustments"><span class="accessibility-icon"></span> Accessibility </button>
+                <div class="accessibilityContDiv">
+                    <h2 class="font21" role="heading" tabindex="0" aria-level="1">Accessibility Adjustments</h2>
+                    <div class="accessibilityDarkColorPalette">
+                        <div class="darkColorPaletteLft highContrastToggle">
+                            <span class="accessHeading1">Switch to</span>
+                            <span class="accessHeading2 changeThemeMode">Dark Mode</span>
+
+                            <div class="switchToDivBlk lightModeOn">
+                                <button type="button" class="lightIconSwitch selectedMode" tabindex="0" role="button" aria-label="click to view light theme mode"><em></em></button>
+                                <button type="button" class="drakIconSwitch" tabindex="0" role="button" aria-label="click to view dark theme mode"><em></em></button>
+                            </div>
+                        </div>
+						<div class="accessibilityFontResize">
+							<div class="accessibilityFontSizeLft">
+								<span class="accessHeading1">Select</span>
+								<span class="accessHeading2">Font Size</span>
+							</div>
+							<div class="accessibilityFontSizeRft">
+								<button type="button" data-value="fontsize_opt1" class="font14Px activiteClass defaultFontSize fontResizeEm  multi_font_icon " tabindex="0" role="button" aria-label="A - font size"><b>A</b></button>
+								<button type="button" data-value="fontsize_opt2" class="font16Px  fontResizeEm multi_font_icon" aria-label="default font size" tabindex="0" role="button"><b>A</b></button>
+								<button type="button" data-value="fontsize_opt3" class="font18Px fontResizeEm multi_font_icon" tabindex="0" role="button" aria-label="A + + font size"><b>A</b></button>
+							</div>
+						</div>
+                    </div>
+                    <div class="accessibilityCursorTrailResize">
+                        <div class="cursorTrailResizeLft cursorTrailDisable">
+                            <span class="accessHeading1 changeNameDisable" role="none">Enable</span>
+                            <span class="accessHeading2" role="none">Cursor Trail</span>
+                            <div class="trailBlockElement" tabindex="0" role="button" aria-label="click to change cursor trail">
+                                <em></em>
+                            </div>
+                        </div>
+                        <div class="cursorTrailResizeRft">
+                            <span class="accessHeading1">Choose</span>
+                            <span class="accessHeading2">Cursor Size</span>
+                            <div class="cursorTrailDiv">
+                                <button type="button" class="mouseResizeEm activiteClass" data-value="Cursor1" tabindex="0" role="button" aria-label="click to resize cursor mode"><em class="resizeCursor1"></em></button>
+                                <button type="button" class="mouseResizeEm" data-value="Cursor2" tabindex="0" role="button" aria-label="click to resize cursor mode"><em class="resizeCursor2"></em></button>
+                                <button type="button" class="mouseResizeEm" data-value="Cursor3" tabindex="0" role="button" aria-label="click to resize cursor mode"><em class="resizeCursor3"></em></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resetButtonWrap">
+						<button class="resetButton" tabindex="0" role="button">Reset to Default</button>
+					</div>
+                </div>
+            </div>
+			<div class="magnifier_class" title="" style="display: none;">
+			<button class="magnify_div" id="magnify"><span class="magnify_icon"></span><span>Screen Magnifier</span>
+			</button>
+			</div>
+						<div class="viewQuesInstruDiv" title="" style="display: none;">
+							<span class="instruction_icon"> </span>
+							<button data-for-model-dialog="Question Instructions" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox GrpInsQuizBtnDiv" id="viewQuesInstru" role="button" tabindex="0">
+								<span id="GrpInsQuizBtn" class="auditlogButton preQuesInst">Question Instructions</span>
+							</button>
+						</div>
+						<div class="viewSecInstruDiv" title="" style="display: none;">
+							<span class="instruction_icon"> </span>
+							<button data-for-model-dialog="Section Instructions" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox SecInsQuizBtnDiv" id="viewSecInstru" role="button" tabindex="0">
+								<span id="SecInsQuizBtn" class="auditlogButton preSecInst secInstruc">Section Instructions</span>
+							</button>
+						</div>
+						<div class="viewShortCutsDiv" title="" style="display: none;">
+							<span class="shortCut_icon"> </span>
+							<button data-for-model-dialog="ShortCut Tool" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox viewShortCutsc" id="viewShortCuts" role="button" tabindex="0">
+								<span id="viewShortCutspan" class="auditlogButton shortcut">ShortCuts Menu</span>
+							</button>
+						</div>
+						<div class="viewGrpInstruDiv" title="" style="display: none;">
+							<span class="instruction_icon"> </span>
+							<button data-for-model-dialog="Group Instructions" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox QuesInsQuizBtnDiv" id="viewGrpInstru" role="button" tabindex="0">
+								<span id="QuesInsQuizBtn" class="auditlogButton preGrpInstru">Group Instructions</span>
+							</button>
+						</div>
+						<div class="help_div usefulDataDiv" id="usefulDataDiv" style="display: none;">
+							<span class="help_icon"></span>
+							<button data-for-model-dialog="Useful Data" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct usefulDataDiv" id="usefulDataDiv" role="button" tabindex="0">
+								<span class="auditlogButton UF" id="usefulData">Useful Data</span>
+							</button>
+						</div> 
+						<div class="refdocDiv" id="refdocDiv" style="display: none;">
+							<span class="instruction_icon"> </span>
+							<button data-for-model-dialog="Reference Documents" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct refdocdownlDiv" id="refdocdownlDiv" role="button" tabindex="0">
+								<span id="refdocdownl" class="auditlogButton">Reference Documents</span>
+							</button>
+						</div> 
+                        <div class="instruction_div">
+							<span class="instruction_icon"> </span>
+							<button data-for-model-dialog="Instructions" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox VIDiv" id="VI" role="button" tabindex="0">Instructions</button>
+					   </div>
+						<div class="viewquestion_div" id="viewQPTD">
+							<span class="questionpaper_icon"></span>
+							<button data-for-model-dialog="Question Paper" aria-haspopup="dialog" aria-expanded="false" aria-controls="TB_window" class="test-instruct thickbox viewQPButtonDiv" id="viewQPButton" role="button" tabindex="0">Question Paper</button>
+						</div>
+					</div>
+			<!-- <div class="ChatWithUs_div" id="ChatWithUs_div" style="display:none;">
+							<span class="chat_icon"></span><a class=""
+								onclick="openChatPage();"><span id="chat">Chat</span></a>	
+			</div> -->
+			 <div class="chat-popup" id="chat-popup" style="display: none;">
+  					<div class="chatpop">
+    				<h1>Chat</h1>
+
+    				<label for="msg"><b>Message</b></label>
+   							 <textarea placeholder="Type message.." name="msg" id="ticket_msg" required=""></textarea>
+
+   							<button type="button" class="btn">Send</button>
+    						<button type="button" class="btn cancel">Close</button>
+ 					 </div>
+			</div>
+				<div aria-hidden="false" class="time-details_new">
+						<div id="showTimee" style="float: right; display: none;"><b>Time Left : <span id="timeInMins">119:41</span></b></div>
+						<div id="showTimeeForOptSec" style="float: right;display:none"> </div>
+						</div>
+				</div>
+
+				<!-- Sub header Tab-->
+
+				<div aria-hidden="false" class="subheader_tab">
+
+
+					<div class="grupname1 grups" id="groupsResp"><div role="button" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-controls="groupbox2id" class="grup_head"> PAPER I - PCB<div class="arw_drpdown"></div> <span class="crumb">/</span></div><i class="bx_arrow" style="display: none;"></i><div role="menu" aria-label="group selection" id="groupbox2id" class="grupbox2" style="display: none;"><div class="subbox"><div role="menuitem" class="subjectsResp subjects" id="gResp0" tabindex="-1" data-normgrpsec="true" style="pointer-events: auto;"><span>PAPER I - PCB</span></div></div></div></div>
+
+					<div class="grupname2 grups" id="secResp"><div role="button" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-controls="sectionbox2id" class="grup_head"><div class="astrk"> * </div>Physics <div class="arw_drpdown"></div></div><i class="bx_arrow" style="display: none;"></i><div role="menu" aria-label="section selection" id="sectionbox2id" class="grupbox2" style="display: none;"><div class="subbox"><div role="menuitem" tabindex="-1" class="subjects" id="sResp0" style="pointer-events: auto;">Physics</div><div role="menuitem" tabindex="-1" class="subjects" id="sResp1" style="pointer-events: auto;">Chemistry</div><div role="menuitem" tabindex="-1" class="subjects" id="sResp2" style="pointer-events: auto;">Biology</div></div></div></div>
+					<div id="hamburgerBarBtnid" class="hamburgerBar">
+						<button id="hamiconid" aria-label="open profile menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="canvasmenuid" class="hamicon"></button>
+					</div>
+					<div class="clear"></div>
+				</div>
+				<!-- --tools for mobile and tab start -->
+				
+				<div class="grup_components" aria-hidden="false">
+					<div class="" id="mKeybrdLayt"></div>
+					<div class="panel_time time-details" id="timeResp"><div class="timelabel">Time Left : </div><div class="timebx" id="timeInMins">119:41</div></div>
+
+					<div class="panel_icons_sm">
+						<div class="piconsm_5 picons textarea-icon-container" title="Notepad" style="display: none;" aria-label="NotePad" objid="NotePad"></div>
+						<div class="piconsm_6 picons scratchpad-icon-container" title="Scratchpad" style="display: none;" aria-label="Scratch Pad" objid="Scratch Pad"></div>
+						<div class="piconsm_2 picons ruler-icon-container" title="Ruler" style="display: none;" aria-label="Ruler" objid="Ruler"></div>
+						<div class="piconsm_3 picons protactor-icon-container" title="Protractor" style="display: none;" aria-label="Protractor" objid="Protractor"></div>
+						<div class="piconsm_7 picons zoomin-icon-container" title="ZoomIn" style="display: none;" aria-label="Zoom In" objid="Zoom In"></div>
+						<div class="piconsm_4 picons zoomout-icon-container" title="ZoomOut" style="display: none;" aria-label="Zoom Out" objid="Zoom Out"></div>
+						<div class="piconsm_1 picons calculator-icon-container" title="calculator" style="display: none;" aria-label="Calculator" objid="Calculator"></div>
+						<div class="piconsm_8 picons selectmark_tool tooltipstered" style="display: none;" aria-label="Text Highlighter" objid="Text Highlighter"></div>
+						<div class="clear"></div>
+					</div>
+
+					<div class="picons_scroll" style="display: none;">
+						<div class="icncont">
+							<span class="calc_icon iconholder"></span> <i class="smicon"></i>
+							<div class="clear"></div>
+						</div>
+
+						<div class="piconsscroll_box" style="display: none;">
+
+							<div class="scroll_bars calculator-icon-container" style="display: none" role="button" tabindex="0" aria-label="Calculator" objid="Calculator">
+								<div class="sel_icon"></div>
+								<span class="calc_icon"></span>Calculator
+							</div>
+							<div class="scroll_bars ruler-icon-container" style="display: none" role="button" tabindex="0" aria-label="Ruler" objid="Ruler">
+								<div class="sel_icon"></div>
+								<span class="scale_icon"></span>Scale
+							</div>
+							<div class="scroll_bars protactor-icon-container" style="display: none" role="button" tabindex="0" aria-label="Protractor" objid="Protractor">
+								<div class="sel_icon"></div>
+								<span class="protector_icon"></span>Protractor
+							</div>
+							<div class="scroll_bars zoomin-icon-container" style="width: 160px; display: none" role="button" tabindex="0" aria-label="Zoom In" objid="Zoom In">
+								<div class="sel_icon"></div>
+								<span class="zoom_icon "></span>Zoom In
+							</div>
+							<div class="scroll_bars zoomout-icon-container" style="width: 160px; display: none" role="button" tabindex="0" aria-label="Zoom Out" objid="Zoom Out">
+								<div class="sel_icon"></div>
+								<span class="zoomOut_icon"></span>Zoom Out
+							</div>
+							<div class="scroll_bars textarea-icon-container" style="display: none" role="button" tabindex="0" aria-label="NotePad" objid="NotePad">
+								<div class="sel_icon"></div>
+								<span class="note_icon"></span>Note
+							</div>
+							<div class="scroll_bars scratchpad-icon-container" style="display: none" role="button" tabindex="0" aria-label="Scratch Pad" objid="Scratch Pad">
+								<div class="sel_icon"></div>
+								<span class="draw_icon "></span>Draw
+							</div>
+							 <div class="scroll_bars selectmark_tool tooltipstered" style="display: none" role="button" tabindex="0" aria-label="Text Highlighter" objid="Text Highlighter">
+								<div class="sel_icon"></div>
+								<span class="highlighter_icon "></span>Highlighter
+							</div> 
+
+						</div>
+
+					</div>
+					<div class="clear"></div>
+				</div>
+				
+				
+				<!-- --tools for mobile and tab ends -->
+				
+				
+				
+				<!-- Question Panel with Question Nos.-->
+				<div class="q_tab question_area" style="right: -17px; left: 0px;">
+					<div class="qarea_resp"></div>
+
+					<div class="stngsection">
+						<div class="setngico">
+							<!-- <i class="seticon"></i>-->
+							<button id="subject_instruction_icon1_id" aria-controls="setngbxid" aria-label="information panel toggle" aria-expanded="false" aria-haspopup="true" class="subject_instruction_icon1"></button>
+							
+						</div>
+						<i class="setng_arrow" style="display: none;"></i>
+						<div role="region" aria-label="exam information" id="setngbxid" class="setngbx" style="right: 4px; display: none;">
+							<div class="mrks_info" id="resp_mrks_info"><span class="questionType langLabel" lang="en" style="pointer-events: auto;">Question Type: </span><span style="pointer-events: auto;"> <b>MCQ</b></span><span style="pointer-events: auto;"><span class="correctAnswer langLabel" lang="en" style="pointer-events: auto;">Marks for correct answer:</span><span style="pointer-events: auto;"> : <font style="color:green">1</font></span></span> <span style="pointer-events: auto;"><span class="negativeMarks langLabel" lang="en" style="pointer-events: auto;">Negative Marks: </span><span style="pointer-events: auto;"> : <font style="color:#A80000">0</font></span></span></div>
+
+							<div class="filter_section">
+
+
+
+								<div class="filter_descp clear">
+									<div class="fltrs">
+										<div class="answered sm_bxes answeredCount">0</div>
+										<div class="type_title answeredLabel">Answered</div>
+										<div class="clear"></div>
+									</div>
+
+									<div class="fltrs">
+										<div class="nt_answered sm_bxes notAnsweredCount">1</div>
+										<div class="type_title notAnsweredLabel">Not Answered</div>
+										<div class="clear"></div>
+									</div>
+
+									<div class="fltrs mNotVisited">
+										<div class="nt_visit sm_bxes notVisitedCount">32</div>
+										<div class="type_title notVisitedLabel">Not Visited</div>
+										<div class="clear"></div>
+									</div>
+
+									<div class="fltrs mMarkReview MarkForReviewDiv">
+										<div class="mfr sm_bxes markedCount">0</div>
+										<div class="type_title markedLabel">Marked for Review</div>
+										<div class="clear"></div>
+									</div>
+
+									<div class="fltrs review_answer mReviewAnswered">
+										<div class="mfr_ans sm_bxes markedAnsweredCount">0</div>
+										<div class="type_title markedAndAnsweredLabel">Answered &amp; Marked for Review (will also be evaluated)</div>
+										<div class="clear"></div>
+									</div>
+
+									<div class="fltrs review_mark mReviewMarked" style="display: none;">
+										<div class="mfr_ans_eval sm_bxes markedReviewCount">0</div>
+										<div class="type_title markedAndAnsweredLabel">Answered &amp; Marked for Review (will also be evaluated)</div>
+										<div class="clear"></div>
+									</div>
+
+
+									<div class="clear"></div>
+
+								</div>
+
+								<div class="clear"></div>
+							</div>
+
+						</div>
+
+						<div class="clear"></div>
+					</div>
+
+					<div class="clear"></div>
+				</div>
+			</div>
+			<div class="clear"></div>
+
+
+			<!-- header ends-->
+
+			<!--Container starts-->
+			<div id="candidateConsoleId" class="Container">
+				<!--Center Container Starts-->
+				<!---------------- group level page instruction IBA-Skinning ---------->
+            <section class="groupInstrutionDataSection" style="display: none;">
+                <h1 class="instructionsH1">Group Instructions</h1>
+                <div class="groupInstructionsContextBlk groupInstrPopup" id="groupInstructionContextOverflow" style="max-height: 364px; min-height: 364px;">
+                </div>
+                </section>
+                <section class="groupInstrutionDataSectionOk">
+                </section>
+                <!--end of group level instructions IBA-Skinning -->
+                <div id="grpInstruDialogContainer" style="display: none;">
+					<div tabindex="-1" role="dialog" aria-label="Instructions" id="instruTimeDiv" class="preGrpInstruL" style="display: none;">
+						<div id="instructions_header_1" role="heading" aria-level="2" class="titlepath preGrpInst"><span>Group Instructions</span></div>
+						<div id="mobPreGrpInstru" class="instruTimeCounter" style=""> </div>
+						<div role="region" aria-label="instruction content" id="instruContentDiv" style="border-bottom: 1px solid rgb(195, 195, 193); overflow: auto; height: 524.667px;">
+							<div id="instView">
+								<span class="viewIn">View in :</span>  <select id="grpInst"></select>
+							</div>
+							<div id="InstruContent" class="preGrpinstruContent"></div>
+						</div>
+						<div id="instruPrcdBtnDiv" class="buttonDiv">
+							<input id="proceedToGrp" type="button" class="btn btn-primary" value="Proceed">
+						</div>
+						<div aria-hidden="true" class="clear"></div>
+					</div>
+					<div role="region" aria-label="Candidate image" id="instruright" class="preGroupInstR" style="display: none; height: 564px;">
+						<div role="timer" aria-label="instruction timer" class="instruTimeCountDiv">
+							<div class="instruTimeCounter"> </div>
+						</div>
+						<div style="height: 107px; position: relative">
+							<div style="text-align: center">
+								<img alt="candidate image" class="candidateImg mockCandidateImg" src="images/NewCandidateImage.jpg" width="94" align="absmiddle" height="101">
+								<div role="heading" aria-level="2" id="Username" class="candOriginalName" title=""></div>
+							</div>
+							<div class="clear"></div>
+						</div>
+					</div></div>
+               <div id="quesInstruDialogContainer" style="display:none;"> 
+               <div tabindex="-1" role="dialog" aria-label="Instructions" id="quesInstruTimeDiv" class="preGrpInstruL">
+						<div role="heading" aria-level="2" class="titlepath quesInstruc" id="quesInstru">Question Instructions : Question No.1</div>
+						<div id="mobPreGrpInstru" class="instruTimeCounter"> </div>
+						<div role="region" aria-label="instruction content" id="quesInstruContentDiv" style="border-bottom: 1px solid rgb(195, 195, 193); overflow: auto; height: 524.667px;">
+							<div id="quesInstView">
+								<span class="viewIn">View in :</span>  <select id="quesInst"></select>
+							</div>
+							<div id="quesInstruContent" class="preGrpinstruContent"></div>
+						</div>
+						<div id="quesInstruPrcdBtnDiv" class="buttonDiv">
+							<input id="proceedToGrpxx" type="button" class="btn btn-primary" value="Proceed to Next">
+						</div>
+						<div aria-hidden="true" class="clear"></div>
+					</div>
+					<div role="region" aria-label="Candidate image" id="instruright" class="preGroupInstR" style="display: none;">
+						<div role="timer" aria-label="instruction timer" class="instruTimeCountDiv">
+							<div class="instruTimeCounter"> </div>
+						</div>
+						<div style="height: 107px; position: relative">
+							<div style="text-align: center">
+								<img alt="candidate image" class="candidateImg mockCandidateImg" src="images/NewCandidateImage.jpg" width="94" align="absmiddle" height="101">
+								<div role="heading" aria-level="2" id="Username" class="candOriginalName" title=""></div>
+							</div>
+							<div class="clear"></div>
+						</div>
+					</div></div>
+				<div aria-hidden="false" id="questionContent">
+				    <div class="tooltipDiv" style="right: 175.333px; z-index: 9999999; left: unset; top: 317.333px; display: none;">
+			            <div class="tooltipText">Not Answered</div>
+			        </div>
+				 	<div class="groupSectionPlaceholder">
+                        <h1 class="groupHead groupHeadExamLab"><div role="button" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-controls="groupbox2id" class="grup_head"> PAPER I - PCB<div class="arw_drpdown"></div> <span class="crumb">/</span></div><i class="bx_arrow" style="display: none;"></i><div role="menu" aria-label="group selection" id="groupbox2id" class="grupbox2" style="display: none;"><div class="subbox"><div role="menuitem" class="subjectsResp subjects" id="gResp0" tabindex="-1" data-normgrpsec="true"><span>PAPER I - PCB</span></div></div></div></h1>
+                        <div class="groupSwiperElement"><div class="swiper-button-prev-unique2 dummyGroupLevelArrows"><em></em></div><div class="swiper  swiper-containergroup5"><div class="swiper-wrapper"><div class="swiper-slide swiperSlideAuto swiper-slide-active"><button class="groupBtns sectionChangeExamLab selectedsubject" data-value="Group_0_Section_0" id="sectionId0"><span class="sectionNameTxt">Physics</span><em class="doneWithSection"></em></button></div><div class="swiper-slide swiperSlideAuto "><button class="groupBtns sectionChangeExamLab" data-value="Group_0_Section_1" id="sectionId1"><span class="sectionNameTxt">Chemistry</span><em class="doneWithSection"></em></button></div><div class="swiper-slide swiperSlideAuto "><button class="groupBtns sectionChangeExamLab" data-value="Group_0_Section_2" id="sectionId2"><span class="sectionNameTxt">Biology</span><em class="doneWithSection"></em></button></div><div class="swiper-button-next-unique2 dummyGroupLevelArrows actionLeftswiper"><em></em></div></div><div></div></div></div>
+                    </div>
+                    <div id="analyse-filter-bar" class="analyse-filter-bar" style="display: none;"></div>
+                    
+				<div class="greenBgConatiner" style="display:none">
+                            <div class="volumeFlyOutMain">
+                                <button class="volumeActionToAdjust"><em></em></button>
+                                <div class="volumeFlyOut" style="display: none;">
+                                    <div class="rangeSliderCustom">
+                                        <input class="rangeSliderCustom_Range" type="range" value="100" min="0" max="100" aria-label="Volume" style="background: linear-gradient(90deg, rgb(35, 183, 230) 0%, rgb(215, 220, 223) 0.1%);">
+                                        <span class="rangeSliderCustom_Value" style=" width: 0px; height: 0px; display: inline-block; font-size: 0px; margin-left: 0px;"></span>
+                                        <span class="volIcon"><em></em></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="fontResizeContainer">
+                                <button class="fontResizeToAdjust">A+</button>
+                                <div class="fontResizeFlyOut" style="display: none;">
+                                    <div class="fontResizeDefault">
+                                        <h4 class="fontResizeValue">Default</h4>
+                                        <div class="actionfontresize">
+                                            <button class="" data-value="Small" data-index-number="0%"><em></em></button>
+                                            <button class="" data-value="Default" data-index-number="25%"><em></em></button>
+                                            <button class="" data-value="Medium" data-index-number="50%"><em></em></button>
+                                            <button class="" data-value="Large" data-index-number="75%"><em></em></button>
+                                            <div class="clear"></div>
+                                            <em class="resizeProgress" style="width:25%;"></em>
+                                            <em class="selectedResize" style="left: 25%;"></em>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h1>UPUMS 2021 Mock PAPER I - PCB</h1>
+                            <span class="barCodeValueTop">11111</span>
+                        </div>
+					<div class="profile-grouping-section">
+						<div class="Lft_Section column" id="col1">
+							<div class="nav-container">
+
+								<div role="navigation" class="group-panel" aria-label="Question Groups">
+									<div aria-hidden="true" aria-label="scroll left" role="button" aria-disabled="true" class="group-arrow-left-disabled" style="display: none;"></div>
+									<div role="tablist" aria-label="group" id="groups"><div><div class="allSections currentSectionSelected" id="g0" data-normgrpsec="true" tabindex="0" role="tab" aria-controls="currentQues" aria-selected="true"><span class="groupName" style="vertical-align:middle" title="PAPER I - PCB">PAPER I - PCB</span><span><span aria-hidden="true" class="tooltip1"> <div aria-label="group info" role="button" aria-controls="subject_info_grp0" aria-haspopup="true" aria-expanded="true" class="subject_instruction_icon1 subject_instruction_icon_group"></div><div id="subject_info_grp0" class="subject_information_div1" style="margin-top:5px;"><div role="heading" aria-level="2" class="subject_name" style="text-align:left"><div><span><b>PAPER I - PCB</b></span></div></div><div role="list" class="notation_type_description diff_type_notation_area_inner" style="background: none 0px 0px repeat scroll rgb(229, 246, 252); text-align: left; padding-left: 8px;"><div role="listitem" class="notation_typeDiv" title="Answered"><span><span class="answered">0</span></span><span class="type_title grpAnswered langLabel" style="text-align:left">Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Answered"><span><span class="not_answered">1</span></span><span class="type_title grpNotAnswered langLabel" style="text-align:left">Not Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Visited"><span><span class="not_visited">99</span></span><span class="type_title grpNotAttempted langLabel" style="text-align:left">Not Visited</span></div><div role="listitem" class="notation_typeDiv" title="Marked for Review"><span><span class="review">0</span></span><span class="type_title grpMarkReview langLabel" style="text-align:left">Marked for Review</span></div><div role="listitem" class="notation_typeDiv" title="Answered &amp; Marked for Review (will also be evaluated)"><span><span class="review_answered">0</span></span><span class="type_title answeredLabel grpMarkedAndAnswered longtext-hide1" style="text-align:left">Answered &amp; Marked for Review (will also be evaluated)</span></div></div></div></span></span></div></div></div>
+								</div>
+								<div role="navigation" class="group-panel-mobile" aria-label="Question Groups">
+									<div aria-label="scroll right" role="button" aria-disabled="true" class="group-arrow-right-disabled" style="display: none;"></div>
+								</div>
+								<div role="toolbar" aria-label="Additional Tools" style="" id="components-section-id" class="components-section additionalTools">
+									
+								
+		<div class="group-arrow-right-disabled" style="display: none;"></div>
+
+		<div class="component-icon-container textarea-icon-container-new" style="display: none;">
+		    <div>
+		        <button class="component-icon-container-btn textarea-icon-container tipIcon" aria-haspopup="dialog" aria-controls="dragNotePadDiv" aria-expanded="false" id="textarea-icon-container-id" align="center" aria-label="NotePad" objid="NotePad">
+		            <span class="icon-1"></span>
+		        </button>
+		    </div>
+		    <div aria-describedby="notepad-instructions" tabindex="0" class="textarea-div ui-draggable" id="dragNotePadDiv" role="dialog" aria-modal="false" aria-label="note pad" style="display: none;">
+		        <div class="toolModal"><div id="dragNotePad" class="modalBlueHeader ui-draggable-handle" style="width: 100%; height: 25px;"></div>
+		        <div id="notPadClose" class="firstElementDiv">
+		            <button aria-label="Close" id="closeButton" class="textarea_close firstelement tipIcon" objid="Close">X</button>
+		        </div>
+		        <textarea id="texteditor" spellcheck="false" data-gramm="false" data-gramm_editor="false"></textarea>
+		        <div style="position: relative;">
+		            <span id="autoSave" class="autoSaveMsg" style="background-color: #38aae9; color: var(--white); font-size: 14px; padding: 5px 12px; border-radius: 40px; width: 100px; text-align: center; position: absolute; bottom: 15px; left: calc(50% - 50px); display: none;">Auto
+		                Saved</span>
+		        </div>
+		        <div id="notPadClear" align="center" class="lastElementDiv">
+		            <div id="clear-textarea" class="clear-button-textarea clearTxt lastelement" tabindex="0" role="button" aria-label="clear">Clear</div>
+		        </div></div>
+		    </div>
+		</div>
+
+		<div class="component-icon-container scratchpad-icon-container-new" style="display: none;">
+		    <div>
+		        <button class="component-icon-container-btn scratchpad-icon-container tipIcon" id="scratchpad-icon-container-id" aria-controls="scratch-pad-container-id" aria-expanded="false" aria-label="Scratch Pad" aria-haspopup="dialog" align="center" objid="Scratch Pad">
+		            <span class="icon-2"></span>
+		        </button>
+		    </div>
+
+		    <div id="scratch-pad-container-id" tabindex="-1" role="dialog" aria-modal="false" aria-label="scratch pad" class="scratch-pad-container" style="z-index: 9999; display: none;">
+		        <div class="toolModal"><div class="firstElementDiv">
+		            <button aria-label="Close" class="scratch-pad-close firstelement tipIcon" objid="Close" id="closeButton_scratchpad">X</button>
+		        </div>
+		        <div id="tools_sp_id" class="tools">
+		            <ul role="toolbar" aria-label="Scratchpad Tools">
+		                <li style="text-align: left;"><a href="https://g26.tcsion.com//OnlineAssessment/quiz.html?31636@@M211@@0@@0@@0@@0#simple_sketch" role="button" data-tool="marker" data-color="#000000" class="clickToSelectMarker">Marker</a></li>
+		            </ul>
+		        </div>
+		        <canvas id="simple_sketch" width="800" height="300"></canvas></div>
+		    </div>
+		</div>
+
+		<div class="component-icon-container ruler-icon-container-new" style="display: none;">
+		    <div>
+		        <button class="component-icon-container-btn ruler-icon-container tipIcon" aria-expanded="false" id="ruler-icon-container-id" aria-label="Ruler" aria-haspopup="dialog" aria-controls="ruler-div-id" align="center" objid="Ruler">
+		            <span class="icon-3"></span>
+		        </button>
+		    </div>
+		    <div aria-describedby="ruler-instructions" role="group" aria-modal="false" aria-label="ruler" id="ruler-div-id" class="ruler-div" tabindex="0" style="display: none;">
+		        <div class="toolModal">
+		        <div id="ruler">
+		        <div class="firstElementDiv lastElementDiv" id="rulerCloseDiv">
+		            <button aria-label="Close" id="rulerClose" class="ruler_close firstelement lastelement tipIcon" objid="Close">X</button>
+		        </div>
+		            <img src="images/dot.gif" id="rulerid">
+		        </div></div>
+		    </div>
+		</div>
+
+		<div class="component-icon-container protactor-icon-container-new" style="display: none;">
+		    <div>
+		        <button class="component-icon-container-btn protactor-icon-container tipIcon" aria-expanded="false" id="protactor-icon-container-id" aria-label="Protractor" aria-haspopup="dialog" aria-controls="protactor-div-id" align="center" objid="Protractor">
+		            <span class="icon-4"></span>
+		        </button>
+		    </div>
+		    <div aria-describedby="protractor-instructions" role="group" aria-modal="false" aria-label="protractor" id="protactor-div-id" class="protactor-div" tabindex="0" style="display: none;">
+		        <div class="toolModal">
+		        <div id="protactor">
+		        <div class="firstElementDiv lastElementDiv" id="protactorCloseDiv">
+		            <button aria-label="close protactor" id="protactorClose" class="protactor_close firstelement lastelement tipIcon" objid="Close">X</button>
+		        </div>
+		            <img src="images/1.png" id="protactorid">
+		        </div></div>
+		    </div>
+		</div>
+
+		<div class="component-icon-container selectmark_tool-new" style="display: none;">
+		    <div align="center">
+		        <button class="component-icon-container-btn selectmark_tool tooltipstered tipIcon" aria-label="Text Highlighter" aria-pressed="false" id="selectmark_tool-id" objid="Text Highlighter">
+		            <span class="selectmark selectmarkDefault"></span>
+		            </button>
+		    </div>
+		</div>
+
+		<div class="component-icon-container zoom-icon-container-new" style="display: none;">
+		    <div align="center">
+		        <button title="Zoom" class="component-icon-container-btn zoom-icon-container tipIcon" aria-label="zoom" aria-pressed="false" id="zoom-icon-container-id-1">
+		            <span class="icon-5"></span>
+		        </button>
+		    </div>
+		</div>
+
+		<div class="component-icon-container zoomin-icon-container-new" style="display: none;">
+		    <div align="center" class="zoominCursor">
+		        <button class="component-icon-container-btn zoomin-icon-container tipIcon" aria-label="Zoom In" aria-pressed="false" id="zoomin-icon-container-id" objid="Zoom In">
+		            <span class="icon-6"></span>
+		        </button>
+		    </div>
+		</div>
+
+		<div class="component-icon-container zoomout-icon-container-new" style="display: none;">
+		    <div align="center" class="zoomoutCursor disableCursor">
+		        <button class="component-icon-container-btn zoomout-icon-container tipIcon" aria-label="Zoom Out" aria-pressed="false" objid="Zoom Out">
+		            <span class="icon-9"></span>
+		        </button>
+		    </div>
+		</div>
+
+		<div class="component-icon-container calculator-icon-container-new" style="display: none;">
+		    <div align="center">
+		    <button class="component-icon-container-btn calculator-icon-container tipIcon" aria-expanded="false" id="calculator-icon-container-id" aria-haspopup="dialog" aria-controls="keyPad" aria-label="Calculator" objid="Calculator" style="display: none;">
+		        <span class="icon-0"></span>
+		        </button>
+		    </div>
+		    <div id="loadCalc" style="display: none; position: fixed; z-index: 999; padding-top: 1%;"></div>
+		</div>
+		</div>
+							</div>
+							<div class="section-timepanel">
+								<div class="section-details" id="sectionsField">
+									<span role="heading" aria-level="2" class="sect"><b>Sections</b></span><span id="showOptionalSecSummary" style="display: none"><b>[Attempt any <span id="maxOptSec"></span> of the <span id="noOptSec"></span> optional sections. Please click on the Check Box to attempt the section.]</b></span>
+								</div>
+								<div aria-hidden="true" class="time-details">
+									<div id="showTime" style="float: right;"><b class="langLabel">Time Left : <span id="timeInMins">119:41</span></b></div>
+									<div id="showTimeForOptSec" style="float: right;display:none"> </div>
+								</div>
+							</div>
+							<div role="tabpanel" class="subject-selection" style="direction: ltr; float: left;">
+								<div aria-hidden="true" aria-label="scroll left" role="button" class="subject-arrow-left-disabled" style="display: none;"></div>
+								<div role="tablist" id="sections" aria-label="section"><div class="subject-name selectedsubject" id="s0" tabindex="0" role="tab" aria-controls="currentQues" aria-selected="true"><span style="vertical-align:middle" class="sectionName" title="Physics">Physics</span><span aria-hidden="true" class="tooltip1"> <div aria-label="section info" role="button" aria-controls="subject_info_sec0" aria-haspopup="true" aria-expanded="true" class="subject_instruction_icon1 subject_instruction_icon_section" id="icon0"></div><div role="tooltip" id="subject_info_sec0" class="subject_information_div1"><div><div role="heading" aria-level="2" class="subject_name" style="text-align:left">Physics</div></div><div role="list" class="notation_type_description diff_type_notation_area_inner" style="background: none 0px 0px repeat scroll rgb(229, 246, 252); text-align: left; padding-left: 8px;"><div role="listitem" class="notation_typeDiv" title="Answered"><span class="answered">0</span><span class="type_title secAnswered longtext-hide1" style="text-align:left">Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Answered"><span class="not_answered">1</span><span class="type_title secNotAnswered longtext-hide1" style="text-align:left">Not Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Visited"><span class="not_visited">32</span><span class="type_title secNotAttempted longtext-hide1" style="text-align:left">Not Visited</span></div><div role="listitem" class="notation_typeDiv" title="Marked for Review"><span class="review">0</span><span class="type_title secMarkReview longtext-hide1" style="text-align:left">Marked for Review</span></div><div role="listitem" class="notation_typeDiv review_answer" id="" title="Answered &amp; Marked for Review (will also be evaluated)"><span class="review_answered">0</span><span class="type_title secMarkedAndAnswered longtext-hide1" style="text-align:left">Answered &amp; Marked for Review (will also be evaluated)</span></div></div></div></span></div><div class="subject-name" id="s1" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false"><span style="vertical-align:middle" class="sectionName" title="Chemistry">Chemistry</span><span aria-hidden="true" class="tooltip1"> <div aria-label="section info" role="button" aria-controls="subject_info_sec1" aria-haspopup="true" aria-expanded="true" class="subject_instruction_icon1 subject_instruction_icon_section" id="icon1"></div><div role="tooltip" id="subject_info_sec1" class="subject_information_div1"><div><div role="heading" aria-level="2" class="subject_name" style="text-align:left">Chemistry</div></div><div role="list" class="notation_type_description diff_type_notation_area_inner" style="background: none 0px 0px repeat scroll rgb(229, 246, 252); text-align: left; padding-left: 8px;"><div role="listitem" class="notation_typeDiv" title="Answered"><span class="answered">0</span><span class="type_title secAnswered longtext-hide1" style="text-align:left">Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Answered"><span class="not_answered">0</span><span class="type_title secNotAnswered longtext-hide1" style="text-align:left">Not Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Visited"><span class="not_visited">33</span><span class="type_title secNotAttempted longtext-hide1" style="text-align:left">Not Visited</span></div><div role="listitem" class="notation_typeDiv" title="Marked for Review"><span class="review">0</span><span class="type_title secMarkReview longtext-hide1" style="text-align:left">Marked for Review</span></div><div role="listitem" class="notation_typeDiv review_answer" id="" title="Answered &amp; Marked for Review (will also be evaluated)"><span class="review_answered">0</span><span class="type_title secMarkedAndAnswered longtext-hide1" style="text-align:left">Answered &amp; Marked for Review (will also be evaluated)</span></div></div></div></span></div><div class="subject-name" id="s2" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false"><span style="vertical-align:middle" class="sectionName" title="Biology">Biology</span><span aria-hidden="true" class="tooltip1"> <div aria-label="section info" role="button" aria-controls="subject_info_sec2" aria-haspopup="true" aria-expanded="true" class="subject_instruction_icon1 subject_instruction_icon_section" id="icon2"></div><div role="tooltip" id="subject_info_sec2" class="subject_information_div1"><div><div role="heading" aria-level="2" class="subject_name" style="text-align:left">Biology</div></div><div role="list" class="notation_type_description diff_type_notation_area_inner" style="background: none 0px 0px repeat scroll rgb(229, 246, 252); text-align: left; padding-left: 8px;"><div role="listitem" class="notation_typeDiv" title="Answered"><span class="answered">0</span><span class="type_title secAnswered longtext-hide1" style="text-align:left">Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Answered"><span class="not_answered">0</span><span class="type_title secNotAnswered longtext-hide1" style="text-align:left">Not Answered</span></div><div role="listitem" class="notation_typeDiv" title="Not Visited"><span class="not_visited">34</span><span class="type_title secNotAttempted longtext-hide1" style="text-align:left">Not Visited</span></div><div role="listitem" class="notation_typeDiv" title="Marked for Review"><span class="review">0</span><span class="type_title secMarkReview longtext-hide1" style="text-align:left">Marked for Review</span></div><div role="listitem" class="notation_typeDiv review_answer" id="" title="Answered &amp; Marked for Review (will also be evaluated)"><span class="review_answered">0</span><span class="type_title secMarkedAndAnswered longtext-hide1" style="text-align:left">Answered &amp; Marked for Review (will also be evaluated)</span></div></div></div></span></div></div>
+							</div>
+							<div class="subject-section-rightarrow" style="display: none;">
+								<div aria-hidden="true" aria-label="scroll right" role="button" class="subject-arrow-right-disabled" style="display: none;"></div>
+							</div>
+							<div class="clear"></div>
+
+
+						</div>
+						<div role="region" aria-hidden="true" class="Rght_Section column" id="col2">
+							<div aria-labelledby="Username" aria-haspopup="dialog" aria-controls="courseInfoPop_id" aria-expanded="false" role="button" id="User_Hldr" style="border-left: 1px solid rgb(195, 195, 193);">
+								<div class="singleImageDiv">
+									<div class="profile_image">
+										<img alt="candidate image" width="94" height="101" align="absmiddle" class="candidateImg mockCandidateImg" src="images/NewCandidateImage.jpg">
+									</div>
+									<div class="profile_details">
+										<div role="heading" aria-level="2" id="Username" class="candOriginalName" title=""></div>
+										<!--<div id="viewProButton"><a id = "VPT" class="viewProfile auditlogButton thickbox" onclick="showModule('profileDiv');activeLink(this.id)">View Profile</a></div>-->
+
+									</div>
+								</div>
+								<div class="verificationImagesDiv" style="display: none;">
+									<div class="leftImage" style="width: 48%;margin: 1%;cursor:pointer;">
+										<img alt="candidate image" width="94" height="85" align="absmiddle" class="candidateImg mockCandidateImg" src="images/NewCandidateImage.jpg">
+									</div>
+									<div class="rightImage" style="width: 48%; margin: 1%; cursor: pointer; right: 60px;">
+										<img alt="candidate image" width="94" height="85" align="absmiddle" class="verifiedImg" src="images/dot.gif" style="display: none;">
+									</div>
+									<div role="heading" aria-level="2" id="Username" class="candOriginalName" title=""></div>
+								</div>
+								<div class="clear"></div>
+
+							</div>
+						</div>
+						<div class="clear"></div>
+					</div>
+
+					
+					<!--Center Container Ends-->
+					
+						<div class="question_description_number_panel" id="rightDivision">
+						<div class="Rght_Section column" id="col2" style="right: 0px; position: absolute; top: 145.667px;">
+							<div class="collapsebel_panel" style="border-left: 2px solid rgb(0, 0, 0); border-right-width: medium; border-right-style: none; border-right-color: currentcolor;">
+								<span objid="Collapse Question No. Panel" class="collapse_icon tipIcon" aria-label="Collapse Question Number Panel" tabindex="0" role="button"></span>
+								<div role="complementary" aria-label="question status legend" class="diff_type_notation_area_outer">
+									<div class="diff_type_notation_area_inner" style="padding-left: 8px;">
+										<div role="list" class="notation_type_description fontSizeAccessibility">
+											<div role="listitem" class="notation_typeDiv leftdiv_notation">
+												<span class="answered answeredCount" id="">0</span> <span class="type_title answeredLabel langLabel longtext-hide" id="" lang="en">Answered</span>
+											</div>
+											<div role="listitem" class="notation_typeDiv">
+												<span class="not_answered notAnsweredCount" id="">1</span> <span class="type_title notAnsweredLabel langLabel longtext-hide" id="" lang="en">Not Answered</span>
+											</div>
+
+											<div class="clear"></div>
+											<div role="listitem" class="notation_typeDiv leftdiv_notation">
+												<span class="not_visited notVisitedCount" id="">32</span> <span class="type_title notVisitedLabel langLabel longtext-hide" id="" lang="en">Not Visited</span>
+											</div>
+											<div role="listitem" class="notation_typeDiv MarkForReviewDiv">
+												<span class="review markedCount" id="">0</span> <span class="type_title markedLabel langLabel longtext-hide" id="" lang="en">Marked for Review</span>
+											</div>
+
+											<div class="clear"></div>
+											<div role="listitem" class="notation_typeDiv answered_review_container review_mark" id="" style="display: none;">
+												<span class="review_marked markedReviewCount" id="">0</span>
+												<span class="type_title langLabel markedAndAnsweredLabel" id="" lang="en">Answered &amp; Marked for Review (will also be evaluated)</span>
+											</div>
+											<div role="listitem" class="notation_typeDiv answered_review_container review_answer" id="">
+												<span class="review_answered markedAnsweredCount" id="">0</span>
+												<span class="type_title langLabel markedAndAnsweredLabel" id="" lang="en">Answered &amp; Marked for Review (will also be evaluated)</span>
+											</div>
+											<div class="clear"></div>
+										</div>
+									</div>
+								</div>
+								<div class="rightSectionDiv" id="rightSectionDiv1" style="direction: ltr;">
+
+									<div class="content"></div>
+								</div>
+								<div role="navigation" class="rightSectionDiv" id="rightSectionDiv2" style="direction: ltr;" aria-label="section Physics">
+									<div role="heading" aria-level="2" class="header" style="text-align: left;">
+										 <span class="viewSection"><b title="Physics" id="Physics">Physics</b> </span>
+									</div>
+									<div id="analyse-filter-container" class="palette-filter-box" style="display: none;">
+										<select id="analyse-filter-select" class="palette-filter-select" aria-label="Filter Questions">
+											<option value="all">All</option>
+											<option value="correct">Correct</option>
+											<option value="wrong">Wrong</option>
+											<option value="skipped">Skipped</option>
+											<option value="unseen">Unseen</option>
+											<option value="marked">Marked for Review</option>
+											<option value="slow">Slow</option>
+										</select>
+										<span id="analyse-filter-count" class="palette-filter-count"></span>
+									</div>
+									<div role="heading" aria-level="3" class="subheader" id="chooseQuestion" style="text-align: left;">Choose a Question</div>
+									<div class="content nano has-scrollbar" id="question_area" style="height: 193.333px;">
+										<div id="num_panel_box" class="question_area nano-content" style="right: -17px; left: 0px;" tabindex="-1">
+											<div aria-labelledby="chooseQuestion" id="numberpanelQues" class="numberpanelQues" role="tablist"><div><div id="qtd0"><span objid="Not Answered" id="0" class="tipIcon numpan not_answered auditlog 0" tabindex="0" role="tab" aria-controls="currentQues" aria-selected="true" aria-label="Question 1, Not Answered, " style="pointer-events: auto;"> 1</span></div><div id="qtd1"><span objid="Not Visited" id="1" class="tipIcon numpan not_visited auditlog 1" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 2, Not Visited, " style="pointer-events: auto;"> 2</span></div><div id="qtd2"><span objid="Not Visited" id="2" class="tipIcon numpan not_visited auditlog 2" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 3, Not Visited, " style="pointer-events: auto;"> 3</span></div><div id="qtd3"><span objid="Not Visited" id="3" class="tipIcon numpan not_visited auditlog 3" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 4, Not Visited, " style="pointer-events: auto;"> 4</span></div><div id="qtd4"><span objid="Not Visited" id="4" class="tipIcon numpan not_visited auditlog 4" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 5, Not Visited, " style="pointer-events: auto;"> 5</span></div><div id="qtd5"><span objid="Not Visited" id="5" class="tipIcon numpan not_visited auditlog 5" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 6, Not Visited, " style="pointer-events: auto;"> 6</span></div><div id="qtd6"><span objid="Not Visited" id="6" class="tipIcon numpan not_visited auditlog 6" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 7, Not Visited, " style="pointer-events: auto;"> 7</span></div><div id="qtd7"><span objid="Not Visited" id="7" class="tipIcon numpan not_visited auditlog 7" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 8, Not Visited, " style="pointer-events: auto;"> 8</span></div><div id="qtd8"><span objid="Not Visited" id="8" class="tipIcon numpan not_visited auditlog 8" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 9, Not Visited, " style="pointer-events: auto;"> 9</span></div><div id="qtd9"><span objid="Not Visited" id="9" class="tipIcon numpan not_visited auditlog 9" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 10, Not Visited, " style="pointer-events: auto;"> 10</span></div><div id="qtd10"><span objid="Not Visited" id="10" class="tipIcon numpan not_visited auditlog 10" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 11, Not Visited, " style="pointer-events: auto;"> 11</span></div><div id="qtd11"><span objid="Not Visited" id="11" class="tipIcon numpan not_visited auditlog 11" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 12, Not Visited, " style="pointer-events: auto;"> 12</span></div><div id="qtd12"><span objid="Not Visited" id="12" class="tipIcon numpan not_visited auditlog 12" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 13, Not Visited, " style="pointer-events: auto;"> 13</span></div><div id="qtd13"><span objid="Not Visited" id="13" class="tipIcon numpan not_visited auditlog 13" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 14, Not Visited, " style="pointer-events: auto;"> 14</span></div><div id="qtd14"><span objid="Not Visited" id="14" class="tipIcon numpan not_visited auditlog 14" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 15, Not Visited, " style="pointer-events: auto;"> 15</span></div><div id="qtd15"><span objid="Not Visited" id="15" class="tipIcon numpan not_visited auditlog 15" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 16, Not Visited, " style="pointer-events: auto;"> 16</span></div><div id="qtd16"><span objid="Not Visited" id="16" class="tipIcon numpan not_visited auditlog 16" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 17, Not Visited, " style="pointer-events: auto;"> 17</span></div><div id="qtd17"><span objid="Not Visited" id="17" class="tipIcon numpan not_visited auditlog 17" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 18, Not Visited, " style="pointer-events: auto;"> 18</span></div><div id="qtd18"><span objid="Not Visited" id="18" class="tipIcon numpan not_visited auditlog 18" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 19, Not Visited, " style="pointer-events: auto;"> 19</span></div><div id="qtd19"><span objid="Not Visited" id="19" class="tipIcon numpan not_visited auditlog 19" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 20, Not Visited, " style="pointer-events: auto;"> 20</span></div><div id="qtd20"><span objid="Not Visited" id="20" class="tipIcon numpan not_visited auditlog 20" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 21, Not Visited, " style="pointer-events: auto;"> 21</span></div><div id="qtd21"><span objid="Not Visited" id="21" class="tipIcon numpan not_visited auditlog 21" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 22, Not Visited, " style="pointer-events: auto;"> 22</span></div><div id="qtd22"><span objid="Not Visited" id="22" class="tipIcon numpan not_visited auditlog 22" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 23, Not Visited, " style="pointer-events: auto;"> 23</span></div><div id="qtd23"><span objid="Not Visited" id="23" class="tipIcon numpan not_visited auditlog 23" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 24, Not Visited, " style="pointer-events: auto;"> 24</span></div><div id="qtd24"><span objid="Not Visited" id="24" class="tipIcon numpan not_visited auditlog 24" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 25, Not Visited, " style="pointer-events: auto;"> 25</span></div><div id="qtd25"><span objid="Not Visited" id="25" class="tipIcon numpan not_visited auditlog 25" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 26, Not Visited, " style="pointer-events: auto;"> 26</span></div><div id="qtd26"><span objid="Not Visited" id="26" class="tipIcon numpan not_visited auditlog 26" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 27, Not Visited, " style="pointer-events: auto;"> 27</span></div><div id="qtd27"><span objid="Not Visited" id="27" class="tipIcon numpan not_visited auditlog 27" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 28, Not Visited, " style="pointer-events: auto;"> 28</span></div><div id="qtd28"><span objid="Not Visited" id="28" class="tipIcon numpan not_visited auditlog 28" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 29, Not Visited, " style="pointer-events: auto;"> 29</span></div><div id="qtd29"><span objid="Not Visited" id="29" class="tipIcon numpan not_visited auditlog 29" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 30, Not Visited, " style="pointer-events: auto;"> 30</span></div><div id="qtd30"><span objid="Not Visited" id="30" class="tipIcon numpan not_visited auditlog 30" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 31, Not Visited, " style="pointer-events: auto;"> 31</span></div><div id="qtd31"><span objid="Not Visited" id="31" class="tipIcon numpan not_visited auditlog 31" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 32, Not Visited, " style="pointer-events: auto;"> 32</span></div><div id="qtd32"><span objid="Not Visited" id="32" class="tipIcon numpan not_visited auditlog 32" tabindex="-1" role="tab" aria-controls="currentQues" aria-selected="false" aria-label="Question 33, Not Visited, " style="pointer-events: auto;"> 33</span></div></div></div>
+										</div>
+									<div class="nano-pane" style="right: 0px;"><div class="nano-slider" style="height: 73px; transform: translate(0px, 0px);"></div></div></div>
+								</div>
+								<div tabindex="-1" aria-label="typing info panel" role="region" id="typingInstDiv" class="rightContainerText" style="display: none; overflow: auto">
+									<div class="viewSection">
+										<span id="viewingSect">You are viewing</span> <b title="Physics" id="Physics">Physics</b> <!-- <span
+											class="sect"></span> -->
+									</div>
+									<div id="dataDisplayDiv" style="display: none"></div>
+									<div class="question_area1">
+										<div class="question_area1">
+
+											<div role="group" aria-label="word count details" aria-live="polite">
+												<div role="presentation" class="keyStrokesCount">
+													<span class="keyStrokesCountTd">Keystrokes Count</span><span>:</span><span class="totalKeyStrokesCount"></span>
+												</div>
+												<div role="presentation" class="errorCount">
+													<span class="errorCountTd">Error Count</span><span>:</span><span class="errorCountValue"></span>
+												</div>
+												<div role="presentation" class="backspaceCount">
+													<span class="backspaceCountTd">Backspace Count</span><span>:</span><span class="backspaceCountValue"></span>
+												</div>
+												<div role="presentation" class="totalCount">
+													<span class="totalWordCount">Total Word Count</span><span>:</span><span class="totalWordCountVal"></span>
+												</div>
+												<div role="presentation" class="typedCount">
+													<span class="typedWordCount">Typed Word Count</span><span>:</span><span class="typedWordCountVal"></span>
+												</div>
+												<div role="presentation" class="remainingCount">
+													<span class="remainingWordCount textRight">Pending Word Count</span><span>:</span><span class="remainingWordCountVal"></span>
+												</div>
+											</div>
+											<br>
+											<div id="typingInstruSpan" role="heading" aria-level="2">
+												<b>Instructions</b>
+											</div>
+											<div id="restrictedInstr" style="margin-top: 10px;">
+												<div>
+													<!-- <span style="vertical-align:top"><b>1.</b></span> -->
+													<span> </span><span id="resInstru1">Kindly type the highlighted characters shown on the screen to proceed further.</span>
+												</div>
+												<div>
+													<!-- <span style="vertical-align:top"><b>2.</b></span> -->
+													<span> </span><span id="resInstru2">Kindly note, it is not possible for you to edit the texts that you have typed.</span>
+												</div>
+												<div>
+													<!-- <span style="vertical-align:top"><b>3.</b></span> -->
+													<span> </span><span id="resInstru3">Kindly note, it is mandatory for you to type the entire text contents to submit.</span>
+												</div>
+												<div>
+													<!-- <span style="vertical-align:top"><b>4.</b></span> -->
+													<span> </span><span id="resInstru4">Upon timeout, the system will automatically save all your responses.</span>
+												</div>
+											</div>
+											<div id="unrestrictedInstr" style="display: none; margin-top: 10px">
+												<div>
+													<!-- <span style="vertical-align:top"><b>1.</b></span> -->
+													<span> </span><span id="unresInstru1">Kindly type the highlighted word to proceed further.</span>
+												</div>
+												<div class="unresInstru2">
+													<!-- <span style="vertical-align:top"><b>2.</b></span> -->
+													<span> </span><span id="unresInstru2">Kindly note, you can edit the text contents that you have typed.</span>
+												</div>
+												<div class="unresInstru3">
+													<!-- <span style="vertical-align:top"><b>3.</b></span> -->
+													<span> </span><span id="unresInstru3">Correct/Wrong words turn Green/Red respectively.</span>
+												</div>
+												<div>
+													<!-- <span style="vertical-align:top"><b>4.</b></span> -->
+													<span> </span><span id="unresInstru4">Kindly note, it is mandatory for you to type the entire text contents to submit.</span>
+												</div>
+												<div>
+													<!-- <span style="vertical-align:top"><b>5.</b></span> -->
+													<span> </span><span id="unresInstru5">Upon timeout, the system will automatically save all your responses.</span>
+												</div>
+											</div>
+											<div id="stanographyInstr" style="display: none; margin-top: 10px">
+												<div>
+													<!-- <span><b>1.</b></span> -->
+													<span> </span><span id="stanographyInstr1">Kindly note, you can edit the text contents that you have typed.</span>
+												</div>
+												<div>
+													<!-- <span><b>2.</b></span> -->
+													<span> </span><span id="stanographyInstr2">Kindly note, it is mandatory for you to type the entire text contents to submit.</span>
+												</div>
+												<div>
+													<!-- <span><b>3.</b></span> -->
+													<span> </span><span id="stanographyInstr3">Upon timeout, the system will automatically save all your responses.</span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="clear"></div>
+							</div>
+						</div>
+					</div>
+					<div tabindex="-1" role="main" style="outline:none;" class="Questn_Area" id="Questn_Area">
+						<span aria-label="Show Question Number Panel" objid="Show Question Number Panel" class="expand_icon tipIcon" tabindex="0" role="button" style="display: none;"></span>
+                        <!-- Mobile only: resizes the question and answer options, not exam chrome. -->
+                        <div id="rrb-question-size-controls" class="rrb-question-size-controls" role="group" aria-label="Question and answer size">
+                            <span class="rrb-question-size-label">Question size</span>
+                            <button type="button" id="rrb-question-size-decrease" aria-label="Decrease question and option size">A−</button>
+                            <output id="rrb-question-size-value" aria-live="polite" aria-atomic="true">100%</output>
+                            <button type="button" id="rrb-question-size-increase" aria-label="Increase question and option size">A+</button>
+                        </div>
+						<!--<div class="Questn_Innr_Div " >
+	<div id="questionCont" >-->
+
+						<div role="tabpanel" aria-label="question area" id="currentQues" style="position: relative; width: 1030px; height: 395.667px;" tabindex="0"><div class="questionTypeCont displayQuestionTypeContent "><span role="heading" aria-level="2" id="questiontype-details_id" class="questiontype-details"><span class="questionType langLabel" lang="en">Question Type: </span>MCQ</span><span class="questiontype-markpanel"><span class="marking-details" aria-hidden="true"><span class="correctAnswer langLabel" lang="en">Marks for correct answer:</span>	<font style="color:green">1</font><span class="negativeMarksSep"> |</span><span class="negativeMarks langLabel" lang="en">Negative Marks: </span><font style="color:#A80000">0</font></span></span></div><div id="Questn_Innr_Div_section" style="height: 0px;"><div id="Subjt_Div"></div><div id="Subdetail_Div"><div style="float:right;margin-right:5px;"></div></div></div><div id="quesOuterDiv" class="uniqueQuesOuterDiv watermark quesOuterDiv2" style="display: block; height: auto; overflow: hidden; position: relative;"><div class="leftDiv" style="width: 99.9%; text-align: left; height: 347px; float: left;" lang="en"><div align="right" style="float:right;"><a role="button" id="scrollToBottom" class="tipIcon" objid="Scroll Down" tabindex="0" aria-label="Scroll Down" style="display: none;"><img width="28" height="28" align="right" alt="" src="images/Down.png" style=""></a></div><div role="heading" aria-level="3" class="divHeader" id="divHeader_id" tabindex="0"><b><span aria-label="question number" class="questionNumber langLabel" lang="en">Question No</span>. 1</b></div><div id="quesAnsContent" class="Ans_Area"><div class="textHighlighter 0_0_0_0_TextSelection 23_QuesId" id="Group1Section1Question23" aria-live="off" style="width:98%;margin-left:5px;font-family:Arial,verdana,helvetica,sans-serif;padding-bottom:10px;padding-top:10px;"> The main reserves of phosphorus in the biosphere is in the</div><div aria-hidden="true" id="quesDesc_23" class="visually-hidden" style="overflow: hidden;position: absolute;left: -99999px;height: 1px;width: 1px;">The main reserves of phosphorus in the biosphere is in the</div><div role="radiogroup" class="removeAria" style="width:100%;font-family:Arial,verdana,helvetica,sans-serif;margin-top:5px;"><div><label for="Group1Section1Question23Option1" class="optionLabel"><span class="opt-radio-wrap"><input id="Group1Section1Question23Option1" type="radio" class="answer MCQanswer radioBtnClass " name="answers" value="1"> </span><span class="labelForOptText"><span class="opt-prefix">1.</span><span class="opt-text-wrap"><span class="opt-text">Hydrosphere</span></span></span></label><label for="Group1Section1Question23Option2" class="optionLabel"><span class="opt-radio-wrap"><input id="Group1Section1Question23Option2" type="radio" class="answer MCQanswer radioBtnClass " name="answers" value="3"> </span><span class="labelForOptText"><span class="opt-prefix">2.</span><span class="opt-text-wrap"><span class="opt-text">Lithosphere</span></span></span></label><label for="Group1Section1Question23Option3" class="optionLabel"><span class="opt-radio-wrap"><input id="Group1Section1Question23Option3" type="radio" class="answer MCQanswer radioBtnClass " name="answers" value="2"> </span><span class="labelForOptText"><span class="opt-prefix">3.</span><span class="opt-text-wrap"><span class="opt-text">Atmosphere</span></span></span></label><label for="Group1Section1Question23Option4" class="optionLabel"><span class="opt-radio-wrap"><input id="Group1Section1Question23Option4" type="radio" class="answer MCQanswer radioBtnClass " name="answers" value="4"> </span><span class="labelForOptText"><span class="opt-prefix">4.</span><span class="opt-text-wrap"><span class="opt-text">Troposphere</span></span></span></label></div></div></div><div align="right" style="float:right;clear:both"><a id="scrollToTop" class="tipIcon" objid="Scroll Up" tabindex="0" role="button" aria-label="Scroll Up" style="display: none;"><img width="30" height="30" alt="" style="" src="images/Up.png"></a></div></div></div></div>
+
+						<div role="region" aria-label="answer submission controls" class="buttons-div" id="buttons-div-id" style="">
+							<div class="Bttn_Area" id="Bttn_Area2">
+								<div class="other_buttoncontainerGrp" style="position: fixed; width: 50%; z-index: 10; display: none;">
+                                      <span class="bc_footer" id="bc_footerGrp" style="display:none">
+                                       <div class="volumeControl">
+                <button objid="Volume Control" aria-label="Volume Control" aria-haspopup="dialog" aria-controls="volumeDivId" aria-expanded="false" class="footerButton volumeIcon tipIcon"></button>
+                <div role="dialog" aria-labelledby="popHeadingVolId" class="popMain volumeDiv">
+                    <h2 id="popHeadingVolId" class="popHeading"><span class="accessVolumeCtrl">Volume Control</span></h2> <button class="closePop"></button>
+                    <div class="popContainer">
+                        <button id="vol_decrease_id" aria-label="Volume Decrease" class="leftVolume tipIcon" objid="Volume Decrease"></button>
+                        <div class="volumeDiv">
+                            <ul>
+                                <li class="volumeBar volumeBar1 height8 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar2 height12 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar3 height18 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar4 height24 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar5 height30 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar6 height36 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar7 height42 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar8 height48 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar9 height54 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar10 height60 addedVol" style="text-align: left;">
+                            </ul>
+                        </div>
+                        <button id="vol_increase_id" aria-label="Volume Increase" class="rightVolume tipIcon" objid="Volume Increase"></button>
+                    </div>
+                </div>
+            </div>
+                                      
+            <div class="highlightTool" objid="Text Highlighter">
+               <!--  <button class="footerButton highlightIcon selectmark_tool"></button>-->
+               <div class="component-icon-container selectmark_tool" style="display: none;" aria-label="Text Highlighter" objid="Text Highlighter">
+										<div align="center">
+											<span objid="Text Highlighter" role="button" tabindex="0" class="selectmark selectmarkDefault tipIcon"></span>
+										</div>
+									</div>
+            </div>
+            <div class="accessTool">
+                <button objid="Accessibility Tools" aria-expanded="false" aria-controls="accessToolDivId" aria-label="Accessibility Tools" class="footerButton accessToolIcon auditlogButton" id="accessToolIcon" value="Accessibility Tools"></button>
+                <div id="accessToolDivId" role="dialog" aria-modal="false" aria-labelledby="popHeadingId" class="popMain accessToolDiv">
+                    <h2 id="popHeadingId" class="popHeading"><span class="accessToolheader">Accessibility Tools</span></h2> <button class="closePop tipIcon" objid="Close" aria-label="close"></button>
+                    <div class="popContainer">
+                        <div class="colorContrast" role="group" aria-labelledby="accessibilityColorContrast" style="display: none;">
+                            <h3><span></span> <b class="accessCC" id="accessibilityColorContrast"> Colour Contrast</b></h3>
+                            <button class="contrastBtn contrast1 applied" aria-label="white">Aa</button>
+                            <button class="contrastBtn contrast2" aria-label="light pink">Aa</button>
+                            <button class="contrastBtn contrast3" aria-label="pale lime">Aa</button>
+                            <button class="contrastBtn contrast4" aria-label="light lavender">Aa</button>
+                            <button class="contrastBtn contrast5" aria-label="golden brown">Aa</button>
+                            <button class="contrastBtn contrast6" aria-label="light purple">Aa</button>
+                            <button class="contrastBtn contrast7" aria-label="light lime">Aa</button>
+                            <button class="contrastBtn contrast8" aria-label="light teal">Aa</button>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="colorOverlay" role="group" aria-labelledby="accessibilityColorOverlay" style="display: none;">
+                            <h3><span></span> <b class="accessCO" id="accessibilityColorOverlay"> Colour Overlay</b></h3>
+                            <button class="overlayBtn overlay1 applied" aria-label="white">Aa</button>
+                            <button class="overlayBtn overlay2" aria-label="light green">Aa</button>
+                            <button class="overlayBtn overlay3" aria-label="light cyan">Aa</button>
+                            <button class="overlayBtn overlay4" aria-label="beige">Aa</button>
+                            <button class="overlayBtn overlay5" aria-label="light violet">Aa</button>
+                            <button class="overlayBtn overlay6" aria-label="pale yellow">Aa</button>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="textSize" role="group" aria-labelledby="accessibilityTextSize">
+                            <h3><span></span> <b class="accessTS" id="accessibilityTextSize"> Text Size</b></h3>
+                            <button class="fontBtn fontSmall tipIcon" objid="Small" aria-label="small">Aa</button>
+                            <button class="fontBtn fontRegular tipIcon applied" objid="Regular" aria-label="regular">Aa</button>
+                            <button class="fontBtn fontMedium tipIcon" objid="Medium" aria-label="medium">Aa</button>
+                            <button class="fontBtn fontLarge tipIcon" objid="Large" aria-label="large">Aa</button>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+			 
+
+        </span>
+       
+		
+								        <input type="button" id="underreviewGrp" tabindex="0" class="normalBtn btn tempBtnClass btn-primary auditlog underreviewGrp" value="Mark for Review &amp; Next" style="margin-left: 1%;" aria-describedby="review-ans"> <input type="button" tabindex="0" id="clearResponseGrp" class="normalBtn btn tempBtnClass btn-primary auditlog clearResponseGrp" value="Clear Response" style="margin-left: 2px; margin-right: 2px;">
+										 <input type="button" id="reportissue" tabindex="0" class="btn btn-primary tempBtnClass reportissues" value="Report as issue" style="display:none;
+										 margin-left: 1%">
+								        
+                               </div>
+								
+								<div class="other_buttoncontainer" style="position:fixed; width:50%;z-index: 10;">
+								 <span role="toolbar" class="bc_footer" id="bc_footer" style="display:none">
+            <div class="volumeControl" title="">
+                <button objid="Volume Control" aria-label="Volume Control" aria-haspopup="dialog" aria-controls="volumeDivId" aria-expanded="false" class="footerButton volumeIcon tipIcon"></button>
+                <div role="dialog" aria-labelledby="popHeadingVolId" id="volumeDivId" class="popMain volumeDiv">
+                    <h2 id="popHeadingVolId" class="popHeading">Volume Control </h2><button aria-label="close" class="closePop tipIcon" objid="Close"></button>
+                    <div class="popContainer">
+                        <button id="vol_decrease_id" aria-label="Volume Decrease" class="leftVolume tipIcon" objid="Volume Decrease"></button>
+                        <div class="volumeDiv">
+                            <ul>
+                                <li class="volumeBar volumeBar1 height8 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar2 height12 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar3 height18 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar4 height24 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar5 height30 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar6 height36 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar7 height42 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar8 height48 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar9 height54 addedVol" style="text-align: left;">
+                                <li class="volumeBar volumeBar10 height60 addedVol" style="text-align: left;">
+                            </ul>
+                        </div>
+                        <button id="vol_increase_id" aria-label="Volume Increase" class="rightVolume tipIcon" objid="Volume Increase"></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlightTool" objid="Text Highlighter">
+               <!--  <button class="footerButton highlightIcon selectmark_tool"></button>-->
+                
+										<div class="component-icon-container selectmark_tool tooltipstered" style="display: none;" aria-label="Text Highlighter" objid="Text Highlighter">
+										<div align="center">
+											<span objid="Text Highlighter" role="button" tabindex="0" class="selectmark selectmarkDefault tipIcon"></span>
+										</div>
+									</div>
+										
+									
+            </div>
+            
+            <div class="accessTool">
+                <button objid="Accessibility Tools" aria-expanded="false" aria-controls="accessToolDivId" aria-label="Accessibility Tools" class="footerButton accessToolIcon auditlogButton tipIcon" id="accessToolIcon" value="Accessibility Tools"></button>
+                <div id="accessToolDivId" role="dialog" aria-labelledby="popHeadingId" aria-modal="false" class="popMain accessToolDiv">
+                    <h2 id="popHeadingId" class="popHeading">Accessibility Tools </h2><button class="closePop tipIcon" objid="Close" aria-label="close"></button>
+                    <div class="popContainer">
+                        <div class="colorContrast" role="group" aria-labelledby="accessibilityColorContrast" style="display: none;">
+                            <h3><span></span><b id="accessibilityColorContrast"> Colour Contrast</b></h3>
+                            <button class="contrastBtn contrast1 applied" aria-label="white">Aa</button>
+                            <button class="contrastBtn contrast2" aria-label="light pink">Aa</button>
+                            <button class="contrastBtn contrast3" aria-label="pale lime">Aa</button>
+                            <button class="contrastBtn contrast4" aria-label="light lavender">Aa</button>
+                            <button class="contrastBtn contrast5" aria-label="golden brown">Aa</button>
+                            <button class="contrastBtn contrast6" aria-label="light purple">Aa</button>
+                            <button class="contrastBtn contrast7" aria-label="light lime">Aa</button>
+                            <button class="contrastBtn contrast8" aria-label="light teal">Aa</button>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="colorOverlay" role="group" aria-labelledby="accessibilityColorOverlay" style="display: none;">
+                            <h3><span></span> <b id="accessibilityColorOverlay"> Colour Overlay</b></h3>
+                            <button class="overlayBtn overlay1 applied" aria-label="white">Aa</button>
+                            <button class="overlayBtn overlay2" aria-label="light green">Aa</button>
+                            <button class="overlayBtn overlay3" aria-label="light cyan">Aa</button>
+                            <button class="overlayBtn overlay4" aria-label="beige">Aa</button>
+                            <button class="overlayBtn overlay5" aria-label="light violet">Aa</button>
+                            <button class="overlayBtn overlay6" aria-label="pale yellow">Aa</button>
+                            <div class="clearfix"></div>
+                        </div>
+                        <div class="textSize" role="group" aria-labelledby="accessibilityTextSize">
+                            <h3><span></span> <b id="accessibilityTextSize"> Text Size </b></h3>
+                            <button class="fontBtn fontSmall tipIcon" objid="Small" aria-label="small">Aa</button>
+                            <button class="fontBtn fontRegular tipIcon applied" objid="Regular" aria-label="regular">Aa</button>
+                            <button class="fontBtn fontMedium tipIcon" objid="Medium" aria-label="medium">Aa</button>
+                            <button class="fontBtn fontLarge tipIcon" objid="Large" aria-label="large">Aa</button>
+                        </div>
+                        <div class="clearfix"></div>
+                    </div>
+                </div>
+            </div>
+
+            
+      <!--       <div class="helpTool">
+                <button class="footerButton helpIcon" data-tooltip="tooltip" title="Help"></button>
+                <div class="popMain helpDiv">
+                    <h2 class="popHeading">Help <button class="closePop"></button></h2>
+                    <div class="popContainer">
+                        <div class="helpList howTakeTest"><span></span> <a href="Javascript:void(0)">How to take this test?</a></div>
+                        <div class="helpList somethingWrong"><span></span> <a href="Javascript:void(0)">Ask for help</a></div>
+                        <div class="studentDetails">
+                            <span class="stuIcon"></span>
+                            <div class="studentInfo">
+                                <label>Name</label>
+                                <p>Amaya Johnson</p>
+                                <label>Student ID</label>
+                                <p>098765</p>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+-->
+        </span>
+         <div class="bccopyright" style="display:none;">Â© 2022 British Council</div>
+       
+									<input type="button" tabindex="0" id="underreview" class="normalBtn btn tempBtnClass btn-primary auditlog underreview" value="Mark for Review &amp; Next" style="margin-left: 1%;" aria-describedby="review-ans"> <input type="button" tabindex="0" id="clearResponse" class="normalBtn tempBtnClass btn btn-primary auditlog clearResponse" value="Clear Response" style="">
+										<input type="button" id="ChatWithUs_div" tabindex="0" class="btn btn-primary auditlog" style="display: none;" value="chat">
+										 <input type="button" id="reportissue" tabindex="0" class="btn tempBtnClass btn-primary reportissues" value="Report as issue" style="display:none;
+										 margin-left: 1%">
+										 <!--<a class="btn btn-primary mark_irrelevant" id="reportissue" href="#nogo" ><span>Mark as Irrelevant</span></a> --->
+									<!-- <input type="button" id="clearResponseGroup" onclick = "cnfPop('ClearPopup')" class="groupBtn btn btn-primary auditlog clearResponseGroup" value="" style="display:none;margin-left:5px;"/>  -->
+									<input type="button" tabindex="0" id="compileCodeBtn" class="progrmngBtn tempBtnClass btn btn-primary auditlog compileCodeBtn" value="Compile" style="display: none; margin-left: 1%"> <input type="button" id="submitCodeBtn" tabindex="0" class="progrmngBtn tempBtnClass btn btn-primary btn-primary-blue btnEnabled auditlog submitCodeBtn" value="Submit Code" style="display: none">
+										
+										
+										
+
+								</div>
+								
+								<div class="save_buttoncontainer" style="margin-right: 255px; margin-left: 1px;">                                      
+									<input type="button" id="reset" class="tempBtnClass langLabel progrmngBtn btn btn-primary auditlog reset" value="Reset" style="display: none;" lang="en"> <input type="button" id="saveProgram" class="progrmngBtn langLabel tempBtnClass btn btn-primary auditlogSaveAndNext auditlog saveProgram" value="Next" style="display: none" lang="en"> <input type="button" id="previousBtnGroup" class="tempBtnClass langLabel btn btn-primary auditlog previousBtnGroup" value="Previous" style="display: none; pointer-events: none; opacity: 0.5;" lang="en"> <input type="button" id="previousBtn" class="tempBtnClass langLabel btn btn-primary auditlog previousBtn btnEnabled" value="Previous" style="display: none; pointer-events: none; opacity: 0.5;" lang="en"> <input type="button" id="btnAnalyseNext" class="btn btn-primary btnEnabled" value="Next" style="display: none; margin-left: 5px;"> <a href="result.html" id="btnAnalyseBackResult" class="btn btn-primary btnEnabled" style="display: none; margin-left: 5px; text-decoration: none; line-height: 37px; padding: 0 14px;">Back to Results</a> <input type="button" style="margin-left: 5px; display: none; line-height: 33px" id="savenextGroup" class="groupBtn btn langLabel tempBtnClass btn-primary-save btnEnabled auditlog savenextGroup" value="Save &amp; Next" lang="en"> <input type="button" style="margin-left: 5px; display: none; line-height: 33px" id="optionselectionButton" class="btn tempBtnClass langLabel btnEnabled auditlog optionselectionButton" value="Next" lang="en"> <input type="button" style="margin-left: 5px; display: none; line-height: 33px" class="actionBtn flagButton" id="flagBtn" value=""><input type="button" style="margin-left: 5px; line-height: 33px;" id="savenext" class="normalBtn tempBtnClass btn btn-primary-save langLabel btnEnabled auditlog savenext" value="Save &amp; Next" lang="en">
+									
+										
+										 
+
+								</div>
+								<div id="typingSubmit" class="typingSubmit" style="display: none; text-align: center;">
+									<span id="submitTD" width="100%;"><input type="button" tabindex="0" class="typingTestButtonDisabled tempBtnClass btn btn-primary-blue auditlogButton" id="finalTypingSub" value="Submit" disabled title="You are not required to click on 'Submit' button ; The system will auto submit at the end."></span>
+								</div>
+							
+								
+								<div class="finalSubmit" id="submitTD" align="">
+									<input type="button" tabindex="0" class="btn btn-primary-blue auditlogButton btnEnabled" id="finalSubmit" value="Submit">
+								</div>
+								
+								
+								
+								
+								
+							</div>
+							<div class="clear"></div>
+						</div>
+						<!--</div>
+			</div>-->
+					</div>
+					
+				
+					
+					
+					
+					<div id="sectionSummaryDiv" style="height: 447.667px; display: none;"></div>
+					<div tabindex="-1" id="breakTimeDiv" style="display: none; height: 564px;" align="center">
+						<div id="breakContentDiv" style="">
+							<div aria-label="Break time, showing assessment summary" id="breakTimeCountDiv">
+								<div style="width: 100%;" id="breakTimeCounter"> </div>
+							</div>
+							<div id="breakSummaryDiv" style="height: 90%"></div>
+						</div>
+						<div id="brkPrcdBtnDiv" class="buttonDiv">
+							<input id="proceedToNextGrp" type="button" class="btn btn-primary" value="Proceed to Next Group">
+						</div>
+						<div class="clear"></div>
+					</div>
+					
+					
+				</div>
+				<div id="scoreCardDiv" style="display: none; height: 564px;" align="center">
+					<div id="scoreSummaryDiv"></div>
+					<div id="scoreCardBtnDiv" style="text-align: center;">
+						<input id="scoreCardPrcdBtn" type="button" class="btn btn-primary" value="Proceed">
+					</div>
+					<div class="clear"></div>
+				</div>
+				<div tabindex="-1" role="dialog" aria-label="Scan QR and Capture Responses" id="qrCodeDiv" style="display:none">
+				<div aria-hidden="true" role="img" aria-describedby="scanCopyUrlValue" id="qrCode"></div>
+				
+				<div aria-hidden="true" id="scanCopyUrlValue" style="font-weight:bold">Scan the QR Code or Use the Short URL :</div>
+				<div aria-hidden="true" id="qrCodeMessage"></div>
+				<span id="fileuploadNote" aria-hidden="true" style="font-size: 1.3em;font-weight: bold;">  Note : Files needs to be uploaded with in <span class="timeForQrCode"> </span> of time.</span>
+				<div id="qrCodeButtonDiv" style="text-align: center;display:none">
+						<input id="qrCodeButton" type="button" class="btn btn-primary" value="Capture the Responses">
+					</div>
+				</div>
+				<!-- Buttons for tab -->
+				<section class="mobActionFixedLayer" style="display: none;">
+                <div class="overlayPartMob"></div>
+                <div class="mobSnackMainBottom">
+                    <button class="mobSnackCloseEle"><em></em></button>
+                    <div class="mobSnackActionItem"></div>
+                </div>
+                </section>
+				<div class="buttons-div btntab" style="display: none;">
+					<div id="mob_save_id" class="mob_save">
+						<div id="other_buttoncontainer_mob_id" class="other_buttoncontainer">
+							<input type="button" class="normalBtn btn btn-primary reset-btn auditlog clearResponse" value="Clear Response" id="clearResponseMbl" style="margin-left: 2px; margin-right: 2px;">
+								<input type="button" id="ChatWithUs_div" class="btn btn-primary auditlog" value="chat" style="display: none; margin-left: 2px; margin-right: 2px">
+							<input type="button" class="progrmngBtn btn btn-primary reset-btn auditlog" value="Reset" style="display: none;" id="resetMbl">
+                            <input type="button" id="clearResponseGrpMb1" class="btn btn-primary reset-btn auditlog clearResponseGrp" value="Clear Response" style="display: none;  margin-left: 2px; margin-right: 2px">
+							<input type="button" id="reportissue" class="btn btn-primary reportissues" value="Report as issue" style="display:none;
+										 margin-left: 1%">
+						</div>
+                               
+						<div id="save_buttoncontainer_mob_id" class="save_buttoncontainer" style="margin-right: 255px; margin-left: 1px;">
+							<div class="save_buttoncontainer_prev_grp"><input type="button" tabindex="0" class="btn btn-primary langLabel skip-btn auditlog previousBtnGroup" id="previousBtnGroupMbl" value="Previous" style="display: none" lang="en">
+								<em id="prevBtnGrpIlearn" class="perviousOptionIcon previousBtnGroup btnEnabled" style="display: none;"></em>
+								</div>
+								<div class="save_buttoncontainer_review_grp">
+							    <button tabindex="-1" class="cricleImageMobEle mobTopSaveBtn underreviewGrp" id="mobMoreOptionsBtnActionGrp" value="Mark for Review &amp; Next" style="display: none;"><em class="moreOptionsIcon"></em></button>
+								<input type="button" tabindex="0" id="underreviewGrpMb1" class="btn btn-primary auditlog langLabel underreviewGrp" value="Mark for Review &amp; Next" style="display: none;" lang="en"></div>
+							<div class="save_buttoncontainer_prev"><input type="button" tabindex="0" style="display: none; margin-left: 1%">
+							<input type="button" class="btn btn-primary langLabel skip-btn auditlog previousBtn btnEnabled" id="previousBtnMbl" value="Previous" style="display: none;" lang="en">
+								<em id="prevBtnIlearn" class="perviousOptionIcon previousBtn btnEnabled" style="display: none;"></em>
+								</div><div class="save_buttoncontainer_review"> 
+								<button tabindex="-1" class="cricleImageMobEle mobTopSaveBtn underreview" id="mobMoreOptionsBtnAction" value="Mark for Review &amp; Next"><em class="moreOptionsIcon"></em></button>
+								<input type="button" tabindex="0" class="normalBtn langLabel btn btn-primary auditlog underreview" id="underreviewMbl" value="Mark for Review &amp; Next" style="" lang="en"><input id="optionselectionButtonMb1" tabindex="0" type="button" style="margin-left: 5px; display: none; line-height: 33px" class="btn btnEnabled langLabel auditlog optionselectionButton" value="Next" lang="en">  </div><div class="save_buttoncontainer_compile"><input type="button" tabindex="0" class="progrmngBtn btn langLabel btn-primary reset-btn auditlog compileCodeBtn" value="Compile" style="display: none;" lang="en"></div>
+							<div class="save_buttoncontainer_submit_code"><input type="button" tabindex="0" class="progrmngBtn langLabel btn btn-primary auditlog submitCodeBtn btnEnabled" value="Submit Code" style="display: none;" lang="en"></div>
+						</div>
+					</div>
+					<div id="save_buttoncontainer_2_mob_id" class="save_buttoncontainer_2">
+						<input type="button" class="btn langLabel btn-primary-blue sve_nxt auditlogButton btnEnabled" value="Submit" id="finalSubmitMbl" lang="en"> <input type="button" class="groupBtn langLabel btn btn-primary-blue sve_nxt lst auditlog savenextGroup btnEnabled" style="display: none;" id="savenextGroupMbl" lang="en" value="Save &amp; Next"> <input type="button" class="progrmngBtn langLabel btn btn-primary-orange sve_nxt auditlogSaveAndNext auditlog saveProgram lst" style="display: none; color: #fff" id="saveProgramMbl" lang="en"> <input type="button" class="normalBtn langLabel btn btn-primary-blue sve_nxt lst auditlog savenext btnEnabled" id="savenextMbl" style="" lang="en" value="Save &amp; Next">
+						<div id="typingSubmitMbl" class="typingSubmit" style="display: none; text-align: center;">
+							<input type="button" class="btn btn-primary-blue langLabel sve_nxt lst typing auditlogButton" value="Submit" lang="en" title="Submit Group">
+						</div>
+
+					</div>
+				</div>
+
+				<!-- Buttons for tab -->
+				<div class="overlaymenu"></div>
+			</div>
+		</div>
+	
+            <div id="footer" class="exam-version-footer">
+                <div aria-hidden="false" role="contentinfo" id="footer">Version : 17.07.00</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── MODALS ── -->
+    <!-- Instructions Modal -->
+    <div class="bmt-modal-overlay" id="modal-instructions" style="display:none;">
+        <div class="bmt-modal-box" style="width:700px;">
+            <div class="bmt-modal-header">
+                <h2>General Instructions</h2>
+                <button class="bmt-modal-close" onclick="if (typeof closeAllModals === 'function') closeAllModals(); else document.getElementById('modal-instructions').style.display='none';">&times;</button>
+            </div>
+            <div class="bmt-modal-body" id="modal-instructions-body" style="max-height:450px; overflow-y:auto;"></div>
+            <div class="bmt-modal-footer">
+                <button class="bmt-btn-cancel" onclick="if (typeof closeAllModals === 'function') closeAllModals(); else document.getElementById('modal-instructions').style.display='none';">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Question Paper Modal -->
+    <div class="bmt-modal-overlay" id="modal-qpaper" style="display:none;">
+        <div class="bmt-modal-box" style="width:750px;">
+            <div class="bmt-modal-header">
+                <h2>Question Paper</h2>
+                <button class="bmt-modal-close" onclick="if (typeof closeAllModals === 'function') closeAllModals(); else document.getElementById('modal-qpaper').style.display='none';">&times;</button>
+            </div>
+            <div class="bmt-modal-body" id="modal-qpaper-body" style="max-height:450px; overflow-y:auto;"></div>
+            <div class="bmt-modal-footer">
+                <button class="bmt-btn-cancel" onclick="if (typeof closeAllModals === 'function') closeAllModals(); else document.getElementById('modal-qpaper').style.display='none';">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Submit Confirmation Modal -->
+    <div class="bmt-modal-overlay" id="modal-submit" style="display:none;">
+        <div class="bmt-modal-box">
+            <div class="bmt-modal-header">
+                <h2>Submit Exam</h2>
+                <button class="bmt-modal-close" id="btn-cancel-submit-x">&times;</button>
+            </div>
+            <div class="bmt-modal-body">
+                <p style="margin-bottom:12px; font-weight:bold; color:#d9534f;">
+                    ⚠ Are you sure you want to submit? This action cannot be undone.
+                </p>
+                <div id="submit-summary"></div>
+            </div>
+            <div class="bmt-modal-footer">
+                <button class="bmt-btn-cancel" id="btn-cancel-submit">Cancel</button>
+                <button class="bmt-btn-confirm" id="btn-confirm-submit" style="background:#d9534f;">Submit Exam</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Transition Modal -->
+    <div class="bmt-modal-overlay" id="modal-section-transition" style="display:none; z-index:10000;">
+        <div class="bmt-modal-box" style="max-width: 480px; text-align: center;">
+            <div class="bmt-modal-header" style="justify-content: center;">
+                <h2 id="modal-section-transition-title" style="margin: 0; font-size: 18px; color: #147eb3;">Section Transition</h2>
+            </div>
+            <div class="bmt-modal-body" style="padding: 20px 16px;">
+                <p id="modal-section-transition-msg" style="font-size: 15px; font-weight: 600; color: #333; margin-bottom: 16px; line-height: 1.5;"></p>
+                <p id="modal-section-transition-timer" style="font-size: 13px; color: #666; margin: 0;">Auto-continuing in <span id="transition-countdown" style="font-weight:bold; color:#147eb3;">5</span> seconds...</p>
+            </div>
+            <div class="bmt-modal-footer" style="justify-content: center;">
+                <button type="button" class="btn btn-primary-blue" id="btn-section-transition-ok" style="min-width: 110px; padding: 7px 22px; font-size: 14px; font-weight: 600; cursor: pointer; color: #fff; background: #147eb3; border: 1px solid #147eb3; border-radius: 4px;">OK</button>
+            </div>
+        </div>
+    </div>
+    <!-- Re-attempt Summary Modal -->
+    <div class="bmt-modal-overlay" id="modal-reattempt-summary" style="display:none;">
+        <div class="bmt-modal-box" style="max-width: 500px;">
+            <div class="bmt-modal-header">
+                <h2>Re-attempt Summary</h2>
+                <button class="bmt-modal-close" id="btn-close-reattempt-summary-x">&times;</button>
+            </div>
+            <div class="bmt-modal-body" id="modal-reattempt-summary-body" style="padding: 16px;">
+            </div>
+            <div class="bmt-modal-footer">
+                <button class="bmt-btn-confirm" id="btn-close-reattempt-summary" style="background: #147eb3;">Close</button>
+            </div>
+        </div>
+    </div>
+    <!-- Image Lightbox Modal (Click-to-enlarge) -->
+    <div class="bmt-modal-overlay" id="modal-image-lightbox" style="display:none; z-index: 1000000; background: rgba(0,0,0,0.85); align-items: center; justify-content: center; cursor: zoom-out;">
+        <div style="position: relative; max-width: 92vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: default;" onclick="event.stopPropagation()">
+            <button id="btn-close-image-lightbox" aria-label="Close" style="position: absolute; top: -36px; right: 0; background: none; border: none; color: #fff; font-size: 32px; font-weight: bold; cursor: pointer; line-height: 1; padding: 2px 8px;">&times;</button>
+            <img id="lightbox-img" src="" alt="Enlarged diagram" style="max-width: 92vw; max-height: 85vh; object-fit: contain; border-radius: 4px; box-shadow: 0 4px 24px rgba(0,0,0,0.6);" draggable="false" />
+        </div>
+    </div>
+
+    <!-- Scripts (plain vanilla, no modules) -->
+    <script src="js/sanitiser.js?v=20261018_125625"></script>
+    <script src="js/storage.js?v=20261018_125625"></script>
+    <script src="js/validator.js?v=20261018_125625"></script>
+    <script src="js/timer.js?v=20261018_125625"></script>
+    <script src="js/state.js?v=20261018_125625"></script>
+    <script src="js/renderer.js?v=20261018_125625"></script>
+    <script src="js/security.js?v=20261018_125625"></script>
+    <script src="js/exam.js?v=20261018_125625"></script>
+    <script>
+    (function() {
+      window.addEventListener('DOMContentLoaded', function() {
+        var build = document.documentElement.getAttribute('data-bmt-build-version');
+        var v = window.BMT_FILE_VERSIONS || {};
+        var stale = false;
+        if (build) {
+          ['renderer.js', 'exam.js'].forEach(function(f) {
+            if (v[f] && v[f] !== build) stale = true;
+          });
+        }
+        if (stale) {
+          var w = document.createElement('div');
+          w.id = 'bmt-stale-cache-warning';
+          w.style.cssText = 'position:fixed;bottom:10px;left:10px;z-index:999999;background:#ff4d4f;color:#fff;padding:8px 14px;border-radius:4px;font-weight:bold;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,0.3);';
+          w.textContent = 'Old files loaded, press Ctrl+Shift+R';
+          document.body.appendChild(w);
+        }
+      });
+    })();
+    </script>
+  <script src="js/rrb-mobile-responsive.js?v=20261124"></script>
+  <script src="js/rrb-mobile-question-size.js?v=20261124"></script>
+  <script src="js/rrb-pocketbase-sync.js?v=6"></script>
+</body>
+</html>

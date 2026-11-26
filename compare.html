@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel-Exact Visual Comparison Harness</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #1e1e1e;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+        header.control-bar {
+            position: sticky;
+            top: 0;
+            z-index: 99999;
+            background: #252526;
+            border-bottom: 1px solid #3c3c3c;
+            padding: 10px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+        }
+        .title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .badge {
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: #007acc;
+            color: white;
+            font-weight: normal;
+        }
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: #2d2d2d;
+            padding: 4px 8px;
+            border-radius: 4px;
+            border: 1px solid #3c3c3c;
+        }
+        .control-group label {
+            font-size: 12px;
+            color: #aaa;
+            font-weight: 500;
+        }
+        button.btn {
+            background: #3c3c3c;
+            color: #ddd;
+            border: 1px solid #555;
+            padding: 5px 12px;
+            font-size: 12px;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        button.btn:hover {
+            background: #4a4a4a;
+            color: #fff;
+        }
+        button.btn.active {
+            background: #0e639c;
+            border-color: #1177bb;
+            color: #fff;
+            font-weight: bold;
+        }
+        select.dropdown {
+            background: #3c3c3c;
+            color: #fff;
+            border: 1px solid #555;
+            padding: 4px 8px;
+            font-size: 12px;
+            border-radius: 3px;
+            outline: none;
+            cursor: pointer;
+        }
+        input[type="range"] {
+            width: 90px;
+            cursor: pointer;
+        }
+        .info-pill {
+            font-size: 12px;
+            color: #4ec9b0;
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4ec9b0;
+        }
+
+        /* Frame Viewport Layout */
+        .workspace {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            overflow: auto;
+            min-height: calc(100vh - 60px);
+        }
+
+        /* Stacked Mode (Default Difference) */
+        .frame-container.mode-difference,
+        .frame-container.mode-overlay,
+        .frame-container.mode-clone-only,
+        .frame-container.mode-original-only {
+            position: relative;
+            background: #000;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+            border: 1px solid #444;
+            transition: width 0.2s ease, height 0.2s ease;
+        }
+
+        .frame-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Modes */
+        .mode-difference #cloneFrame {
+            z-index: 1;
+        }
+        .mode-difference #origFrame {
+            z-index: 2;
+            mix-blend-mode: difference;
+            pointer-events: none;
+        }
+
+        .mode-overlay #cloneFrame {
+            z-index: 1;
+        }
+        .mode-overlay #origFrame {
+            z-index: 2;
+            mix-blend-mode: normal;
+            pointer-events: none;
+        }
+
+        .mode-clone-only #cloneFrame {
+            z-index: 2;
+        }
+        .mode-clone-only #origFrame {
+            display: none;
+        }
+
+        .mode-original-only #origFrame {
+            z-index: 2;
+            mix-blend-mode: normal;
+        }
+        .mode-original-only #cloneFrame {
+            display: none;
+        }
+
+        /* Side-by-Side Mode */
+        .frame-container.mode-side-by-side {
+            display: flex;
+            gap: 20px;
+            background: transparent;
+            box-shadow: none;
+            border: none;
+            width: auto !important;
+            height: auto !important;
+        }
+        .frame-container.mode-side-by-side .pane {
+            position: relative;
+            background: #fff;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+            border: 1px solid #555;
+        }
+        .frame-container.mode-side-by-side .pane-label {
+            position: absolute;
+            top: -24px;
+            left: 0;
+            font-size: 12px;
+            font-weight: 600;
+            color: #ddd;
+        }
+        .frame-container.mode-side-by-side iframe {
+            position: static;
+            display: block;
+        }
+    </style>
+  <link rel="stylesheet" href="css/rrb-mobile-responsive.css?v=20261124">
+  <style>html.rrb-auth-pending body { visibility: hidden !important; }</style>
+  <script src="js/rrb-auth-gate.js"></script>
+  <script src="js/rrb-account-isolation.js?v=6"></script>
+</head>
+<body>
+
+<header class="control-bar">
+    <div class="title">
+        <span>TCS iON Visual Difference Compare</span>
+        <span class="badge">Stage 1</span>
+    </div>
+
+    <!-- Resolution Presets -->
+    <div class="control-group">
+        <label>Resolution:</label>
+        <button class="btn active" onclick="setResolution(1366, 768, this)">1366 x 768</button>
+        <button class="btn" onclick="setResolution(1536, 864, this)">1536 x 864</button>
+        <button class="btn" onclick="setResolution(1920, 1080, this)">1920 x 1080</button>
+    </div>
+
+    <!-- Clone Data Switcher -->
+    <div class="control-group">
+        <label>Compare Screen:</label>
+        <select id="cloneSelect" class="dropdown" onchange="changeCompareScreen(this.value)">
+            <option value="exam-live" selected>Exam Screen (exam.html?compare=1)</option>
+            <option value="instructions-live">Instructions Screen (exam.html?compare=instructions)</option>
+            <option value="declaration-live">Declaration Screen (exam.html?compare=declaration)</option>
+            <option value="login-live">Login Screen (index.html?compare=login)</option>
+            <option value="exam-sample">Exam Sample Data (Q6, 5 states)</option>
+            <option value="exam-orig-snap">Exam Stage 1 Snapshot (Q1)</option>
+        </select>
+    </div>
+
+    <!-- View Modes -->
+    <div class="control-group">
+        <label>Mode:</label>
+        <select id="modeSelect" class="dropdown" onchange="setMode(this.value)">
+            <option value="mode-difference">Difference (mix-blend-mode: difference)</option>
+            <option value="mode-overlay">Overlay (Alpha Blend)</option>
+            <option value="mode-side-by-side">Side-by-Side</option>
+            <option value="mode-clone-only">Clone Only</option>
+            <option value="mode-original-only">Original Only</option>
+        </select>
+    </div>
+
+    <!-- Opacity slider for difference / overlay -->
+    <div class="control-group" id="opacityGroup">
+        <label>Top Opacity:</label>
+        <input type="range" id="opacitySlider" min="0" max="100" value="100" oninput="setOpacity(this.value)">
+        <span id="opacityVal" style="font-size: 11px; width: 30px;">100%</span>
+    </div>
+
+    <div class="info-pill">
+        <span class="status-dot"></span>
+        <span id="statusText">Difference Active (Solid Black = Exact Match)</span>
+    </div>
+</header>
+
+<div class="workspace">
+    <!-- Stacked / Side-by-side Frame Container -->
+    <div id="frameContainer" class="frame-container mode-difference" style="width: 1366px; height: 768px;">
+        <div class="pane pane-clone" id="clonePane">
+            <div class="pane-label" style="display: none;">Exam Clone</div>
+            <iframe id="cloneFrame" src="exam.html?compare=1"></iframe>
+        </div>
+        <div class="pane pane-orig" id="origPane">
+            <div class="pane-label" style="display: none;">Saved Original</div>
+            <iframe id="origFrame" src="Sources%20from%20My%20side/Assessment%20Examination%20Center.html"></iframe>
+        </div>
+    </div>
+</div>
+
+<script>
+    let curW = 1366;
+    let curH = 768;
+    const container = document.getElementById('frameContainer');
+    const cloneFrame = document.getElementById('cloneFrame');
+    const origFrame = document.getElementById('origFrame');
+    const opacitySlider = document.getElementById('opacitySlider');
+    const opacityVal = document.getElementById('opacityVal');
+    const statusText = document.getElementById('statusText');
+
+    function setResolution(w, h, btn) {
+        curW = w;
+        curH = h;
+        document.querySelectorAll('.control-group button').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+
+        if (container.classList.contains('mode-side-by-side')) {
+            cloneFrame.style.width = w + 'px';
+            cloneFrame.style.height = h + 'px';
+            origFrame.style.width = w + 'px';
+            origFrame.style.height = h + 'px';
+        } else {
+            container.style.width = w + 'px';
+            container.style.height = h + 'px';
+        }
+    }
+
+    const screenPairs = {
+        'exam-live': { clone: 'exam.html?compare=1', orig: 'Sources%20from%20My%20side/Assessment%20Examination%20Center.html' },
+        'instructions-live': { clone: 'exam.html?compare=instructions', orig: 'instructions-original.html' },
+        'declaration-live': { clone: 'exam.html?compare=declaration', orig: 'declaration-original.html' },
+        'login-live': { clone: 'index.html?compare=login', orig: 'login-original.html' },
+        'exam-sample': { clone: 'exam-clone.html', orig: 'Sources%20from%20My%20side/Assessment%20Examination%20Center.html' },
+        'exam-orig-snap': { clone: 'exam-clone-original.html', orig: 'Sources%20from%20My%20side/Assessment%20Examination%20Center.html' }
+    };
+
+    function changeCompareScreen(key) {
+        const pair = screenPairs[key] || { clone: key, orig: 'Sources%20from%20My%20side/Assessment%20Examination%20Center.html' };
+        cloneFrame.src = pair.clone;
+        origFrame.src = pair.orig;
+    }
+
+    function setMode(mode) {
+        container.className = 'frame-container ' + mode;
+        const labels = document.querySelectorAll('.pane-label');
+        if (mode === 'mode-side-by-side') {
+            labels.forEach(l => l.style.display = 'block');
+            cloneFrame.style.width = curW + 'px';
+            cloneFrame.style.height = curH + 'px';
+            origFrame.style.width = curW + 'px';
+            origFrame.style.height = curH + 'px';
+            origFrame.style.mixBlendMode = 'normal';
+            origFrame.style.pointerEvents = 'auto';
+            origFrame.style.opacity = '1';
+            statusText.textContent = 'Side-by-Side View';
+        } else {
+            labels.forEach(l => l.style.display = 'none');
+            cloneFrame.style.width = '100%';
+            cloneFrame.style.height = '100%';
+            origFrame.style.width = '100%';
+            origFrame.style.height = '100%';
+            container.style.width = curW + 'px';
+            container.style.height = curH + 'px';
+
+            if (mode === 'mode-difference') {
+                origFrame.style.mixBlendMode = 'difference';
+                origFrame.style.pointerEvents = 'none';
+                origFrame.style.opacity = opacitySlider.value / 100;
+                statusText.textContent = 'Difference Active (Solid Black = Exact Match)';
+            } else if (mode === 'mode-overlay') {
+                origFrame.style.mixBlendMode = 'normal';
+                origFrame.style.pointerEvents = 'none';
+                origFrame.style.opacity = opacitySlider.value / 100;
+                statusText.textContent = 'Alpha Overlay Active';
+            } else {
+                origFrame.style.opacity = '1';
+                origFrame.style.pointerEvents = 'auto';
+                origFrame.style.mixBlendMode = 'normal';
+                statusText.textContent = mode.replace('mode-', '').toUpperCase();
+            }
+        }
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('screen')) {
+        const s = urlParams.get('screen');
+        cloneSelect.value = s;
+        changeCompareScreen(s);
+    }
+    if (urlParams.get('src')) {
+        const srcVal = urlParams.get('src');
+        cloneSelect.value = srcVal;
+        cloneFrame.src = srcVal;
+    }
+    if (urlParams.get('orig')) {
+        origFrame.src = urlParams.get('orig');
+    }
+    if (urlParams.get('mode')) {
+        const modeVal = urlParams.get('mode');
+        modeSelect.value = modeVal;
+        setMode(modeVal);
+    }
+    if (urlParams.get('w') && urlParams.get('h')) {
+        setResolution(parseInt(urlParams.get('w')), parseInt(urlParams.get('h')));
+    }
+</script>
+
+</body>
+</html>

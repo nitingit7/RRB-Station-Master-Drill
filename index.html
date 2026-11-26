@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#147eb3">
+  <title>RRB Station Master | Maths, Reasoning & Physics Speed Drills</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/rrb-home.css">
+  <link rel="stylesheet" href="css/rrb-drill-upgrade.css">
+  <link rel="stylesheet" href="css/rrb-account-menu.css?v=7">
+  <link rel="stylesheet" href="css/rrb-mobile-responsive.css?v=20261124">
+  <style>html.rrb-auth-pending body { visibility: hidden !important; }</style>
+  <script src="js/rrb-auth-gate.js"></script>
+  <script src="js/rrb-account-isolation.js?v=6"></script>
+</head>
+<body class="rrb-home">
+  <header class="topbar">
+    <div class="bar-inner">
+      <a href="index.html" class="brand" aria-label="RRB Speed Drill home"><span class="brand-symbol">R</span><span><strong>RRB Speed Drill</strong><small>Station Master • PYQ + Sample Practice</small></span></a>
+      <span class="version-pill"><span class="status-dot"></span> Maths · Reasoning · Physics · Mix any subjects</span>
+      <div class="rrb-account-control" id="rrb-account-control" hidden>
+        <button type="button" id="rrb-account-trigger" class="rrb-account-trigger" aria-expanded="false" aria-controls="rrb-account-panel" aria-label="Student account">
+          <span id="rrb-account-avatar" class="rrb-account-avatar" aria-hidden="true">U</span>
+          <span id="rrb-account-label" class="rrb-account-label">Student account</span>
+          <svg class="rrb-account-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="rrb-account-panel" class="rrb-account-panel" hidden>
+          <span class="rrb-account-caption">Signed in as</span>
+          <strong class="rrb-account-address" id="rrb-account-address"></strong>
+          <a href="cloud-account.html" class="rrb-account-action">Account settings</a>
+          <button type="button" id="rrb-header-sign-out" class="rrb-account-action rrb-account-sign-out">Sign out</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="crumb"><div class="bar-inner"><span>RRB Speed Drill</span><span class="crumb-divider">›</span><strong id="breadcrumb-current">Build a Drill</strong><span class="crumb-note">Mathematics · Reasoning · Physics</span></div></div>
+  <nav class="workspace-nav" aria-label="Main navigation">
+    <div class="workspace-nav-inner">
+      <a href="#practice" class="workspace-nav-item active" data-nav="practice" aria-current="page">Build a Drill</a>
+      <a href="#history" class="workspace-nav-item" data-nav="history">Your Practice History <span id="nav-attempt-count" class="nav-count">0</span></a>
+      <a href="#performance" class="workspace-nav-item" data-nav="performance">Performance</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="practice-view" class="site-view" data-page="practice">
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">TARGETED PRACTICE • RRB STATION MASTER</span>
+        <h1>Build a faster practice routine.</h1>
+        <p>Choose one, two, or all three subjects in a single speed drill. Set topics and question counts for each section; questions are selected randomly across all batches.</p>
+        <div class="hero-tags"><span>✓ Original PDF questions</span><span>✓ Original printed answer keys</span><span>✓ No worked solutions</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true"><div class="orb"><div class="orb-digits">3</div><div class="orb-label">SUBJECTS AVAILABLE</div></div><div class="orbit-one"></div><div class="orbit-two"></div></div>
+    </section>
+
+    <section class="overview" aria-label="Available bank overview">
+      <article class="stat"><span class="stat-icon teal">▦</span><div><small>Questions ready</small><strong id="stat-total">5496</strong><span class="stat-detail">2,180 Maths + 2,093 Reasoning + 1223 syllabus-only Physics</span></div></article>
+      <article class="stat"><span class="stat-icon blue">◫</span><div><small>Topics available</small><strong id="stat-topics">26</strong><span class="stat-detail">Custom combinations</span></div></article>
+      <article class="stat"><span class="stat-icon orange">⌁</span><div><small>Saved attempts</small><strong id="stat-attempts">0</strong><span class="stat-detail">Synced across browsers when signed in</span></div></article>
+      <article class="stat"><span class="stat-icon violet">◉</span><div><small>Best accuracy</small><strong id="stat-best">—</strong><span class="stat-detail">From completed drills</span></div></article>
+    </section>
+
+    <div class="content-grid">
+      <section class="panel chooser" aria-labelledby="topics-heading">
+        <div class="panel-top"><div><div class="overline">BUILD YOUR DRILL</div><h2 id="topics-heading">Choose your subjects</h2><p>Select any combination of subjects (at least one), then choose topics and a separate number of questions for each. All batches are included.</p></div><span class="panel-icon">∑</span></div>
+        <div id="subject-picker" class="subject-picker" role="group" aria-label="Select at least one subject; all three can be combined"></div>
+        <p id="subject-error" class="field-error" role="alert" aria-live="polite"></p>
+        <div id="subject-configs" class="subject-configs"></div>
+      </section>
+      <aside class="side-panels">
+        <section class="panel setup">
+          <div class="overline">DRILL SETTINGS</div><h2>Ready your drill</h2>
+          <label for="candidate-name">Candidate name <span class="muted">(optional)</span></label>
+          <input id="candidate-name" type="text" class="form-control" placeholder="Your name" maxlength="50" autocomplete="name">
+          <div id="drill-summary" class="drill-summary" aria-live="polite"></div>
+          <div class="marking"><div><span>Correct</span><strong>+1</strong></div><span class="mark-sep">·</span><div><span>Wrong</span><strong>−⅓</strong></div><span class="mark-sep">·</span><div><span>Skipped</span><strong>0</strong></div></div>
+          <p id="drill-error" class="field-error" role="alert" aria-live="polite"></p>
+          <button id="start-drill" type="button" class="primary-action"><span>Start Speed Drill</span><span aria-hidden="true">→</span></button>
+          <button id="resume-drill" type="button" class="resume-action" hidden>Resume your unfinished drill →</button>
+          <p class="privacy-note">Your timer is set automatically after choosing a mode. Attempts stay in this browser; only source-marked correct options are shown after submission, without solutions.</p>
+        </section>
+        <section class="panel integrity"><div class="integrity-icon">✓</div><div><h3>Source fidelity first</h3><p>Questions and all four options retain the original wording, sequence and notation. The answer keys are taken from the PDFs, never calculated or rewritten.</p></div></section>
+      </aside>
+    </div>
+
+    </div><!-- /practice-view -->
+    <div id="history-view" class="site-view" data-page="history" hidden>
+    <section class="panel history" id="attempts-section"><div class="history-heading"><div><div class="overline">YOUR PRACTICE HISTORY</div><h2>Track your improvement</h2><p>Compare Normal and Challenge attempts, view scores, and revisit past tests.</p></div><span id="history-count" class="muted">0 completed drills</span></div><div id="history-content"><div class="empty-state"><div class="empty-icon">◫</div><h3>Start your first speed drill</h3><p>Your attempts, accuracy and scores will appear here after you finish.</p></div></div></section>
+    <section class="panel backup-panel" id="backup-panel"><div><div class="overline">PROTECT YOUR PROGRESS</div><h2>Save your attempt history</h2><p>Export a backup before extracting a new website ZIP into another folder. You can restore the same completed attempts here.</p></div>
+      <div class="backup-actions"><button type="button" id="export-progress">Export attempts</button><button type="button" id="import-progress">Import attempts</button><input id="backup-input" type="file" accept="application/json,.json" hidden><span id="backup-message" role="status" aria-live="polite"></span></div></section>
+    </div><!-- /history-view -->
+    <div id="performance-view" class="site-view" data-page="performance" hidden>
+    <section class="panel performance" id="performance-section" aria-labelledby="performance-heading">
+      <div class="performance-heading"><div><div class="overline">PROGRESS INSIGHTS</div><h2 id="performance-heading">Your drill performance</h2><p>Overall progress or performance by subject, based on completed attempts.</p></div>
+        <label class="period-control" for="performance-period">Period
+          <select id="performance-period" class="form-control" aria-label="Performance period"><option value="7">Last 7 days</option><option value="30" selected>Last 1 month</option><option value="180">Last 6 months</option><option value="365">Last 1 year</option></select>
+        </label>
+      </div>
+      <div id="performance-views" class="performance-views" role="group" aria-label="Performance by subject">
+        <button type="button" data-view="all" class="active" aria-pressed="true">Overall</button>
+        <button type="button" data-view="quant" aria-pressed="false">Mathematics</button>
+        <button type="button" data-view="reasoning" aria-pressed="false">Reasoning</button>
+        <button type="button" data-view="physics" aria-pressed="false">Physics</button>
+      </div>
+      <div id="performance-content" aria-live="polite"></div>
+    </section>
+    </div><!-- /performance-view -->
+    <footer class="home-footer"><span>RRB Speed Drill • Mathematics Batches 1–5 + Reasoning Batches 1–5 + Physics</span><span>Based on your provided Mock Examination UI • Offline practice version</span></footer>
+  </main>
+  <div id="mode-dialog" class="mode-overlay" hidden>
+    <div class="mode-dialog" role="dialog" aria-modal="true" aria-labelledby="mode-title" aria-describedby="mode-description">
+      <button type="button" id="mode-close" class="mode-close" aria-label="Close mode selection">×</button>
+      <span class="overline">ONE MORE THING</span><h2 id="mode-title">Choose your drill mode</h2>
+      <p id="mode-description" class="mode-description">The time limit is calculated from your question counts.</p>
+      <div class="mode-choices">
+        <button type="button" class="mode-choice normal" data-mode="normal"><span class="mode-choice-title"><span class="mode-symbol">✓</span> Normal mode</span><span class="mode-seconds">50 seconds per question</span><strong id="normal-duration">—</strong><small>Consistent practice at a balanced pace</small></button>
+        <button type="button" class="mode-choice challenge" data-mode="challenge"><span class="mode-choice-title"><span class="mode-symbol">🔥</span> Challenge mode</span><span class="mode-seconds">40 seconds per question</span><strong id="challenge-duration">—</strong><small>Push speed under tighter time pressure</small></button>
+      </div>
+      <p class="mode-footer-note">Each subject appears in its own test section, with one shared countdown. Choose a mode to begin.</p>
+    </div>
+  </div>
+  <script src="js/storage.js"></script>
+  <script src="js/validator.js"></script>
+  <script src="data/quant-batch-1.js"></script>
+  <script src="data/quant-batch-2.js"></script>
+  <script src="data/quant-batch-3.js"></script>
+  <script src="data/quant-batch-4.js"></script>
+  <script src="data/quant-batch-5.js"></script>
+  <script src="data/reasoning-batch-1.js"></script>
+  <script src="data/reasoning-batch-2.js"></script>
+  <script src="data/reasoning-batch-3.js"></script>
+  <script src="data/reasoning-batch-4.js"></script>
+  <script src="data/reasoning-batch-5.js"></script>
+  <script src="data/physics-batch-1.js"></script>
+  <script src="data/physics-batch-2.js"></script>
+  <script src="data/physics-rrc-group-d-2022.js"></script>
+  <script src="data/physics-rrc-early-2022.js"></script>
+  <script src="data/physics-rrb-group-d-2025.js"></script>
+    <script src="data/physics-alp-cbt2-2025.js"></script>
+  <script src="data/physics-group-d-dec-2025.js"></script>
+  <script src="data/physics-group-d-aug-2026.js"></script>
+  <script src="data/physics-technician-2024.js"></script>
+  <script src="data/physics-group-d-part3-2025-26.js"></script>
+  <script src="data/physics-technician-part3-2026.js"></script>
+  <script src="data/physics-rrc-part3-2022.js"></script>
+  <script src="data/physics-rrc-group-d-part5-2022.js"></script>
+  <script src="data/physics-rrb-group-d-part5-2026.js"></script>
+  <script src="data/physics-part6-rrc-2022.js"></script>
+  <script src="data/physics-part6-groupd-2026.js"></script>
+  <script src="data/physics-part6-alp-2025.js"></script>
+  <script src="data/physics-part6-alp-2026.js"></script>
+  <script src="js/rrb-home.js"></script>
+  <script src="js/rrb-home-cloud-resume.js"></script>
+  <script src="js/rrb-pocketbase-sync.js?v=6"></script>
+  <script src="js/rrb-account-menu.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "releaseDate": "2026-11-24",
+  "existingAuditedMaths": 2180,
+  "reasoningBatch1": 500,
+  "reasoningBatch2Added": 500,
+  "reasoningTotal": 1000,
+  "totalQuestionEntries": 3180,
+  "reasoningBatch2SourceYears": {
+    "2025": 350,
+    "2026": 150
+  },
+  "reasoningBatch2TopicCounts": {
+    "Alphabet, Word & Letter Test": 2,
+    "Analogy & Pattern Matching": 103,
+    "Blood Relations": 50,
+    "Coding–Decoding": 66,
+    "Direction & Distance": 39,
+    "Mathematical Operations": 21,
+    "Number & Symbol Arrangements": 44,
+    "Number, Letter & Mixed Series": 69,
+    "Odd One Out & Classification": 24,
+    "Order, Ranking & Comparison": 9,
+    "Seating Arrangement & Puzzles": 53,
+    "Syllogism & Venn Diagrams": 20
+  },
+  "reasoningBatch2DistinctPapers": 71,
+  "answerKeyPolicy": "Original green-marked correct option from supplied PDFs only; never solved or independently changed",
+  "originalContentPolicy": "Original PDF text, notation, tables and diagrams are displayed as image crops; all four original choices remain in source order; source markings suppressed to prevent preview",
+  "duplicatePolicy": "No exact source-paper-question reference repeated across Maths, Reasoning Batch 1 and Reasoning Batch 2; no duplicate normalized Reasoning stems within the two batches",
+  "topicChanges": [
+    {
+      "id": 60377,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60378,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60379,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60381,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60408,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60409,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60412,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60421,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60429,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    },
+    {
+      "id": 60430,
+      "from": "Syllogism & Venn Diagrams",
+      "to": "Number & Symbol Arrangements",
+      "reason": "stem explicitly refers to a letter/number/symbol series"
+    }
+  ],
+  "remainingReasoningNotYetAudited": true
+}

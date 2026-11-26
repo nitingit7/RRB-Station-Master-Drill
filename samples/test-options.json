@@ -1,0 +1,45 @@
+{
+  "testTitle": "Options Hit Target Verification Test",
+  "totalDurationMinutes": 60,
+  "sectionTimed": false,
+  "sections": [
+    {
+      "name": "General Awareness & Banking",
+      "durationMinutes": 60,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which of the following statements correctly identifies the primary mandate of the Reserve Bank of India regarding liquidity adjustments?",
+          "options": [
+            "Short answer",
+            "Under the modern financial architecture and statutory liquidity framework, banking institutions must maintain high quality liquid assets to withstand severe liquidity stress periods across standard regulatory reporting horizons, as mandated by the central supervisory authority for operational stability.",
+            "Option three statement here",
+            "Option four statement here",
+            "Option five statement here"
+          ],
+          "correct": 2,
+          "marks": 1,
+          "negative": 0.25,
+          "explanation": "High quality liquid assets under Basel III ensure liquidity resilience."
+        },
+        {
+          "id": 2,
+          "groupId": "passage-grp-1",
+          "passage": "A leading public sector commercial bank conducted its quarterly asset quality and portfolio performance review across multiple regional branches.<br><br>The committee observed significant improvements in recovery mechanisms, reduced gross non-performing assets, and expanded digital onboarding channels across semi-urban clusters.<br><br>Furthermore, enhanced credit monitoring tools and automated early warning systems facilitated proactive risk mitigation across major corporate lending portfolios.",
+          "question": "Based on the passage above, what was the principal observation regarding regional portfolio performance?",
+          "options": [
+            "Active recovery",
+            "Significant systemic improvements across branch recovery mechanisms and reduced non-performing advances combined with expanded digital onboarding channels across domestic semi-urban operational zones under strategic oversight and executive audit controls.",
+            "Moderate branch consolidation",
+            "Marginal reduction in staff allocation",
+            "None of these observations"
+          ],
+          "correct": 2,
+          "marks": 1,
+          "negative": 0.25,
+          "explanation": "The committee noted significant improvements in recovery and reduced NPAs."
+        }
+      ]
+    }
+  ]
+}

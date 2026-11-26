@@ -1,0 +1,36 @@
+{
+  "releaseDate": "2026-11-24",
+  "auditedMathematicsRetained": 2180,
+  "priorReasoningBatchesRetained": 2000,
+  "reasoningBatch5Added": 93,
+  "reasoningTotal": 2093,
+  "cumulativeQuestionBank": 4273,
+  "newQuestionsByYear": {
+    "2025": 61,
+    "2026": 32
+  },
+  "newQuestionsByPaperType": {
+    "CBT-1": 84,
+    "CBT-2": 9
+  },
+  "batch5Topics": {
+    "Analogy & Pattern Matching": 3,
+    "Blood Relations": 1,
+    "Coding\u2013Decoding": 5,
+    "Data Sufficiency": 1,
+    "Direction & Distance": 11,
+    "Mathematical Operations": 11,
+    "Number & Symbol Arrangements": 4,
+    "Number, Letter & Mixed Series": 5,
+    "Odd One Out & Classification": 2,
+    "Order, Ranking & Comparison": 2,
+    "Seating Arrangement & Puzzles": 46,
+    "Syllogism & Venn Diagrams": 2
+  },
+  "sourcePapersScanned": 75,
+  "excludedCandidateCount": 24,
+  "correctAnswerPolicy": "Only marked correct options in supplied PDF source; no answers derived or solved",
+  "originalQuestionPolicy": "All printed questions and options are original source PDF image crops, with answer markers excluded; no rewriting or added explanations",
+  "duplicatePolicy": "No repeated source paper/question reference across Maths and Reasoning; no repeated normalized stem against prior Reasoning batches",
+  "completionCaveat": "Exhaustive recovery from every PDF cannot be certified: source content with missing markers, unrecoverable images or uncertain classification is excluded. This is the final confirmed smaller batch, not a guarantee all possible reasoning questions are captured."
+}

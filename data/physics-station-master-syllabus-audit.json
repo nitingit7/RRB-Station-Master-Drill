@@ -1,0 +1,4044 @@
+{
+  "scope": "Strictly the Basic Science / Physics topics named in user-provided RRB Station Master 2026 CBT syllabus",
+  "explicitlyIncludedTopics": [
+    "Units & Measurements",
+    "Mass, Weight & Density",
+    "Work, Power & Energy",
+    "Friction",
+    "Speed & Velocity",
+    "Heat & Temperature",
+    "Basic Electricity",
+    "Levers & Simple Machines"
+  ],
+  "excludedTopicExamples": [
+    "Light & Optics",
+    "Mirrors & Lenses",
+    "Sound & Waves",
+    "Magnetism & Electromagnetism",
+    "Atomic & Nuclear Physics",
+    "Standalone Newtonian dynamics and inertia",
+    "Standalone acceleration",
+    "Fluid pressure, Pascal law and buoyancy",
+    "Universal gravitational force and celestial/orbital motion"
+  ],
+  "originalPhysicsQuestions": 1077,
+  "retainedPhysicsQuestions": 514,
+  "removedPhysicsQuestions": 563,
+  "mathsQuestionsUnchanged": 2180,
+  "reasoningQuestionsUnchanged": 2093,
+  "totalWebsiteQuestionsAfter": 4787,
+  "physicsPYQsRetained": 503,
+  "physicsSampleQuestionsRetained": 11,
+  "countsByExistingFile": [
+    {
+      "file": "physics-alp-cbt2-2025.js",
+      "before": 116,
+      "retained": 111,
+      "removed": 5
+    },
+    {
+      "file": "physics-batch-1.js",
+      "before": 81,
+      "retained": 32,
+      "removed": 49
+    },
+    {
+      "file": "physics-batch-2.js",
+      "before": 15,
+      "retained": 11,
+      "removed": 4
+    },
+    {
+      "file": "physics-group-d-aug-2026.js",
+      "before": 190,
+      "retained": 83,
+      "removed": 107
+    },
+    {
+      "file": "physics-group-d-dec-2025.js",
+      "before": 61,
+      "retained": 21,
+      "removed": 40
+    },
+    {
+      "file": "physics-rrb-group-d-2025.js",
+      "before": 51,
+      "retained": 21,
+      "removed": 30
+    },
+    {
+      "file": "physics-rrc-early-2022.js",
+      "before": 114,
+      "retained": 39,
+      "removed": 75
+    },
+    {
+      "file": "physics-rrc-group-d-2022.js",
+      "before": 172,
+      "retained": 63,
+      "removed": 109
+    },
+    {
+      "file": "physics-technician-2024.js",
+      "before": 277,
+      "retained": 133,
+      "removed": 144
+    }
+  ],
+  "retainedCountsByTopic": {
+    "Basic Electricity": 213,
+    "Friction": 4,
+    "Heat & Temperature": 55,
+    "Levers & Simple Machines": 13,
+    "Mass, Weight & Density": 12,
+    "Speed & Velocity": 53,
+    "Units & Measurements": 34,
+    "Work, Power & Energy": 130
+  },
+  "removalLog": [
+    {
+      "id": 160048,
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "sourceQuestion": 30,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160052,
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "sourceQuestion": 71,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Velocity-time slope asks about retardation/acceleration, not listed"
+    },
+    {
+      "id": 160056,
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-06-May-2025-Shift-2-English.pdf",
+      "sourceQuestion": 27,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160109,
+      "sourcePaper": "RRB-ALP-CBT-II-Mechanic-Diesel-Official-Paper-Held-On-02-May-2025-Shift-2-English.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160116,
+      "sourcePaper": "RRB-ALP-CBT-II-Refrigeration-Air-Conditioning-Mechanic-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "sourceQuestion": 62,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 110002,
+      "sourcePaper": "RRB_NTPC_G_Paper_Compilation_English-10-6-2025-Shift-I.pdf",
+      "sourceQuestion": 45,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110003,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-12-6-2025-Shift-II.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 110005,
+      "sourcePaper": "RRB_NTPC_G_Paper_Compilation_English-9-6-2025-Shift-III.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 110006,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-13-06-2025-Shift-III.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110008,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-24-06-2025-Shift-II.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 110010,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-20-06-2025-Shift-I.pdf",
+      "sourceQuestion": 57,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110013,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-23-06-2025-Shift-II.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110014,
+      "sourcePaper": "RRB_NTPC_G_Paper_Compilation_English-5-6-2025-Shift-III.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 110016,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-18-06-2025-Shift-I.pdf",
+      "sourceQuestion": 51,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110017,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-21-06-2025-Shift-III.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 110019,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-20-06-2025-Shift-III.pdf",
+      "sourceQuestion": 56,
+      "previousTopic": "Units, Dimensions & Measurement",
+      "reason": "Sound, waves or oscillations are not listed"
+    },
+    {
+      "id": 110020,
+      "sourcePaper": "RRB_NTPC_G_Paper_Compilation_English-9-6-2025-Shift-I.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110022,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-16-06-2025-Shift-III.pdf",
+      "sourceQuestion": 64,
+      "previousTopic": "Heat & Thermodynamics",
+      "reason": "Specialized or historical content outside the specified basic science topics"
+    },
+    {
+      "id": 110025,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-17-06-2025-Shift-I.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110026,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-17-06-2025-Shift-II.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110027,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-18-06-2025-Shift-III.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Electricity & Circuits",
+      "reason": "Specialized electronics or electrical machinery beyond basic electricity"
+    },
+    {
+      "id": 110028,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-19-06-2025-Shift-II.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110031,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-24-06-2025-Shift-III.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110032,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-16-06-2025-Shift-I.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Units, Dimensions & Measurement",
+      "reason": "Units question centered on an unlisted standalone physics concept"
+    },
+    {
+      "id": 110033,
+      "sourcePaper": "RRB_NTPC_G_Answer_Key_Compilation_English-16-06-2025-Shift-I.pdf",
+      "sourceQuestion": 52,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110034,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–16-03-2026–S2.pdf",
+      "sourceQuestion": 40,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110035,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–27-03-2026–S1.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110036,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–17-03-2026–S1.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Free-fall acceleration, not listed as a separate topic"
+    },
+    {
+      "id": 110037,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–17-03-2026–S1.pdf",
+      "sourceQuestion": 93,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110038,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–27-03-2026–S3.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 110039,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–27-03-2026–S2.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110043,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–16-03-2026–S1-2.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 110044,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–17-03-2026–S3.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110046,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–19-03-2026–S1.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110048,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–22-03-2026–S1.pdf",
+      "sourceQuestion": 85,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110049,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–22-03-2026–S1.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Units, Dimensions & Measurement",
+      "reason": "Units question centered on an unlisted standalone physics concept"
+    },
+    {
+      "id": 110051,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–25-03-2026–S1.pdf",
+      "sourceQuestion": 59,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110053,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–18-03-2026–S3.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Atomic & Nuclear Physics",
+      "reason": "Atomic and nuclear physics are not listed"
+    },
+    {
+      "id": 110054,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–18-03-2026–S3.pdf",
+      "sourceQuestion": 46,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Turning a vehicle demonstrates inertia, not listed"
+    },
+    {
+      "id": 110055,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–18-03-2026–S3.pdf",
+      "sourceQuestion": 87,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110057,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–16-03-2026–S3.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Heat & Thermodynamics",
+      "reason": "General states of matter without heat or temperature"
+    },
+    {
+      "id": 110058,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–16-03-2026–S3.pdf",
+      "sourceQuestion": 29,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "The question asks fluid pressure, not density"
+    },
+    {
+      "id": 110060,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–18-03-2026–S1.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 110061,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–18-03-2026–S1.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Atomic & Nuclear Physics",
+      "reason": "Atomic and nuclear physics are not listed"
+    },
+    {
+      "id": 110062,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–25-03-2026–S3.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Inertia is not listed as a topic"
+    },
+    {
+      "id": 110064,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–25-03-2026–S3.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Atomic & Nuclear Physics",
+      "reason": "Atomic and nuclear physics are not listed"
+    },
+    {
+      "id": 110066,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–19-03-2026–S2.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Atomic & Nuclear Physics",
+      "reason": "Atomic and nuclear physics are not listed"
+    },
+    {
+      "id": 110068,
+      "sourcePaper": "RRB-NTPC-Graduate-2025-CBT-I-Question-Paper-–19-03-2026–S3.pdf",
+      "sourceQuestion": 76,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110069,
+      "sourcePaper": "RRB-NTPC-CBT-2-Question-Paper-Held-on-13-Oct-2025-S2-Eng.pdf",
+      "sourceQuestion": 32,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110070,
+      "sourcePaper": "RRB-NTPC-CBT-2-Question-Paper-Held-on-13-Oct-2025-S2-Eng.pdf",
+      "sourceQuestion": 45,
+      "previousTopic": "Atomic & Nuclear Physics",
+      "reason": "Atomic and nuclear physics are not listed"
+    },
+    {
+      "id": 110073,
+      "sourcePaper": "RRB-NTPC-CBT-2-Question-Paper-Held-on-13-Oct-2025-S1-Eng.pdf.pdf",
+      "sourceQuestion": 80,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110074,
+      "sourcePaper": "RRB-NTPC-CBT-2-Question-Paper-Held-on-13-Oct-2025-S1-Eng.pdf.pdf",
+      "sourceQuestion": 91,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 110076,
+      "sourcePaper": "RRB-NTPC-CBT-2-Question-Paper-Held-on-13-Oct-2025-S1-Eng.pdf.pdf",
+      "sourceQuestion": 107,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 110080,
+      "sourcePaper": "RRB-NTPC-Graduate-CBT-II-Question-Paper-10-July-2026-S1-English-exam-1.pdf",
+      "sourceQuestion": 109,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 120007,
+      "sourcePaper": "RRB Station Master 2026 Basic Science & Mathematics Sample Paper.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Standalone forces or advanced inductance/capacitance, not listed"
+    },
+    {
+      "id": 120008,
+      "sourcePaper": "RRB Station Master 2026 Basic Science & Mathematics Sample Paper.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Mechanics, Motion & Forces",
+      "reason": "Standalone forces or advanced inductance/capacitance, not listed"
+    },
+    {
+      "id": 120009,
+      "sourcePaper": "RRB Station Master 2026 Basic Science & Mathematics Sample Paper.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Electricity & Circuits",
+      "reason": "Standalone forces or advanced inductance/capacitance, not listed"
+    },
+    {
+      "id": 120013,
+      "sourcePaper": "RRB Station Master 2026 Basic Science & Mathematics Sample Paper.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160178,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160179,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160180,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160181,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160182,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160187,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160194,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160195,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160196,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160197,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160201,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-13-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160204,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160205,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160206,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160208,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160212,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160213,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160214,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160216,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160217,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-14-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160222,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160226,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160228,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160229,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160230,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160231,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160232,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160234,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160235,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160236,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160237,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160238,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160242,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160244,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160246,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160247,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160249,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160253,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160254,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160255,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160258,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Circular motion is not listed as a topic"
+    },
+    {
+      "id": 160259,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160261,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160262,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Work, Power & Energy",
+      "reason": "Optics, lenses, mirrors or vision are not listed"
+    },
+    {
+      "id": 160263,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160264,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Circular motion is not listed as a topic"
+    },
+    {
+      "id": 160268,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160270,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160271,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160272,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Sound, waves or oscillations are not listed"
+    },
+    {
+      "id": 160274,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160276,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160277,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160278,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160280,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160282,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160285,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160287,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160289,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160290,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160291,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160292,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160293,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160295,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160298,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160301,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160304,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160308,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160309,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160312,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160313,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160314,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160315,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160316,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone force and acceleration (Newton second law)"
+    },
+    {
+      "id": 160319,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160322,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160323,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160324,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone force and acceleration (Newton second law)"
+    },
+    {
+      "id": 160326,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160327,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160328,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160332,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160333,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160334,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160336,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Velocity-time graph slope asks acceleration, not listed"
+    },
+    {
+      "id": 160338,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160339,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160341,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160343,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160345,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160346,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160347,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160348,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160349,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160350,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160352,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160354,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160356,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160357,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160358,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160360,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160362,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160363,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160364,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160365,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160366,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160367,
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160117,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160118,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone force and acceleration (Newton second law)"
+    },
+    {
+      "id": 160119,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160121,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160122,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Thrown-object height calculation using gravitational acceleration, not listed"
+    },
+    {
+      "id": 160125,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160126,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160127,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160129,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160130,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160131,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Newton first-law inertia, not listed"
+    },
+    {
+      "id": 160133,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S3.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160137,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S3.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160140,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_1-12-2025_S3.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Newton first-law inertia, not listed"
+    },
+    {
+      "id": 160141,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Braking force and acceleration are not listed"
+    },
+    {
+      "id": 160142,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160143,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160144,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160145,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "General particle states without heat/temperature"
+    },
+    {
+      "id": 160147,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160148,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160149,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160151,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160152,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160154,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160156,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160157,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160160,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Circular motion is not listed as a topic"
+    },
+    {
+      "id": 160161,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160164,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Braking force and acceleration are not listed"
+    },
+    {
+      "id": 160165,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160166,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160167,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160168,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160170,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160171,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 160173,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone force and acceleration (Newton second law)"
+    },
+    {
+      "id": 160174,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160176,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160177,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150003,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 150004,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150008,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150009,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Motion, Force & Gravity",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 150010,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150012,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S3.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150014,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S3.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150015,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S3.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150019,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S3.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150020,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S3.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 150024,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150025,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 150026,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Motion, Force & Gravity",
+      "reason": "Gun recoil/Newton third law, not listed"
+    },
+    {
+      "id": 150027,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 150028,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150029,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S1.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150030,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Motion, Force & Gravity",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 150032,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 150033,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Properties of Matter",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 150035,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150036,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 150038,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150039,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150040,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S2.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 150046,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S3.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150047,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S3.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 150048,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S3.pdf",
+      "sourceQuestion": 21,
+      "previousTopic": "Motion, Force & Gravity",
+      "reason": "No identifiable listed core topic in this standalone motion/force question"
+    },
+    {
+      "id": 150049,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S3.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 150050,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_4-12-2025_S3.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Sound & Waves",
+      "reason": "Sound and wave topics are not listed"
+    },
+    {
+      "id": 150051,
+      "sourcePaper": "RRB-Grop-D-CBT-1-Paper_3-12-2025_S2.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Motion, Force & Gravity",
+      "reason": "Satellite circular-orbit motion, not listed"
+    },
+    {
+      "id": 140001,
+      "sourcePaper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S1.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140005,
+      "sourcePaper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S1.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140006,
+      "sourcePaper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S1.pdf",
+      "sourceQuestion": 60,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140007,
+      "sourcePaper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S1.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140008,
+      "sourcePaper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S1.pdf",
+      "sourceQuestion": 100,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140009,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140010,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140011,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 34,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140012,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 49,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140014,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 54,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140015,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-15-Sep-2022-S3.pdf",
+      "sourceQuestion": 60,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140018,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S1.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140019,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S1.pdf",
+      "sourceQuestion": 42,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140020,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S1.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140022,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S1.pdf",
+      "sourceQuestion": 70,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140023,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S1.pdf",
+      "sourceQuestion": 77,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140027,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S2.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140028,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S2.pdf",
+      "sourceQuestion": 46,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140029,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S2.pdf",
+      "sourceQuestion": 65,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140030,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S2.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140032,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S2.pdf",
+      "sourceQuestion": 100,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140033,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S3.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140034,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S3.pdf",
+      "sourceQuestion": 62,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140035,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S3.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140036,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S3.pdf",
+      "sourceQuestion": 66,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140038,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-16-Sep-2022-S3.pdf",
+      "sourceQuestion": 76,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140040,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S1.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140042,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S1.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140043,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S1.pdf",
+      "sourceQuestion": 70,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140044,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S1.pdf",
+      "sourceQuestion": 79,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140045,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S1.pdf",
+      "sourceQuestion": 80,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140046,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S2.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140047,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S2.pdf",
+      "sourceQuestion": 7,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140048,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S2.pdf",
+      "sourceQuestion": 34,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140050,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S2.pdf",
+      "sourceQuestion": 50,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140052,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S2.pdf",
+      "sourceQuestion": 85,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140058,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S3.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140059,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S3.pdf",
+      "sourceQuestion": 47,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140060,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S3.pdf",
+      "sourceQuestion": 71,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140062,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-17-Sep-2022-S3.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140063,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 11,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140064,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140065,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140068,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 71,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140069,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140070,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S1.pdf",
+      "sourceQuestion": 97,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140073,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S2.pdf",
+      "sourceQuestion": 30,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140074,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S2.pdf",
+      "sourceQuestion": 56,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140075,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S2.pdf",
+      "sourceQuestion": 78,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140076,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S2.pdf",
+      "sourceQuestion": 82,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140078,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 16,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140080,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 49,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140081,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140082,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140083,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140084,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-18-Sep-2022-S3.pdf",
+      "sourceQuestion": 96,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140086,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140090,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140091,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 49,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140092,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 81,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140093,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 83,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140094,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S1.pdf",
+      "sourceQuestion": 85,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140095,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S2.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140096,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S2.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140097,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S2.pdf",
+      "sourceQuestion": 27,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140098,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S2.pdf",
+      "sourceQuestion": 30,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140101,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S2.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140104,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S3.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140105,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S3.pdf",
+      "sourceQuestion": 32,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140106,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S3.pdf",
+      "sourceQuestion": 73,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140108,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-19-Sep-2022-S3.pdf",
+      "sourceQuestion": 100,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140109,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S1.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140112,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S1.pdf",
+      "sourceQuestion": 91,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 140113,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S1.pdf",
+      "sourceQuestion": 94,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 140114,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S1.pdf",
+      "sourceQuestion": 100,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130001,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130003,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+      "sourceQuestion": 29,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130004,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+      "sourceQuestion": 35,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130006,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+      "sourceQuestion": 57,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130008,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130010,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130011,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130015,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130016,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+      "sourceQuestion": 86,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130017,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+      "sourceQuestion": 89,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130018,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+      "sourceQuestion": 39,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130019,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+      "sourceQuestion": 59,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130020,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130022,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+      "sourceQuestion": 72,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130025,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130028,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+      "sourceQuestion": 42,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130029,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+      "sourceQuestion": 45,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130030,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+      "sourceQuestion": 64,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130031,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130033,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130035,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130036,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130037,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 30,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130039,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Fluids & Pressure",
+      "reason": "Fluid pressure is not listed"
+    },
+    {
+      "id": 130042,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 85,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130043,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+      "sourceQuestion": 97,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130044,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130045,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 27,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130046,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 28,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130047,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130049,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130051,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 83,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130052,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130054,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130056,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+      "sourceQuestion": 50,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130057,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+      "sourceQuestion": 52,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130058,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+      "sourceQuestion": 62,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130059,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130062,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 23,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130063,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130064,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 53,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130066,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130068,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 93,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130069,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+      "sourceQuestion": 97,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130070,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130072,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 36,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130073,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130075,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 54,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130076,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 91,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130077,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+      "sourceQuestion": 96,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130078,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130080,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130081,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+      "sourceQuestion": 34,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130082,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+      "sourceQuestion": 59,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130083,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+      "sourceQuestion": 66,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130089,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130090,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourceQuestion": 46,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130091,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourceQuestion": 57,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130093,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourceQuestion": 79,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130094,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+      "sourceQuestion": 97,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130096,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130099,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+      "sourceQuestion": 78,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130100,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+      "sourceQuestion": 79,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130103,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130104,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130106,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130109,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130110,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130111,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 72,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130112,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+      "sourceQuestion": 73,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130113,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130114,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 14,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130117,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 41,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130119,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 85,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130120,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 89,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130121,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+      "sourceQuestion": 93,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130122,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+      "sourceQuestion": 31,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130123,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+      "sourceQuestion": 36,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130125,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+      "sourceQuestion": 56,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130127,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+      "sourceQuestion": 89,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130131,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130132,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 25,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130133,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 33,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130135,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 52,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130136,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 73,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130137,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130138,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130140,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130141,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+      "sourceQuestion": 39,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130143,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+      "sourceQuestion": 49,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130146,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130148,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 32,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130149,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130150,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 46,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130151,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 57,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130153,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 78,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130154,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130155,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130156,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130158,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130160,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130161,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 87,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130163,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+      "sourceQuestion": 96,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130164,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 130165,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 17,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130167,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130168,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 69,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130170,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 90,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 130172,
+      "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160370,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone force and acceleration (Newton second law)"
+    },
+    {
+      "id": 160371,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 37,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160372,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 44,
+      "previousTopic": "Units & Measurements",
+      "reason": "Optics, lenses, mirrors or vision are not listed"
+    },
+    {
+      "id": 160373,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 48,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160377,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 89,
+      "previousTopic": "Electricity & Circuits",
+      "reason": "Source options concern a magnetic field around a current-carrying wire"
+    },
+    {
+      "id": 160379,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 93,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160380,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160381,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration is not listed"
+    },
+    {
+      "id": 160382,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 9,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160383,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 15,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160384,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 19,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160385,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160386,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 39,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160389,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160391,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160392,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160393,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 97,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160394,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 1,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160395,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160408,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 24,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Newton third-law gravitational force, not Mass and Weight"
+    },
+    {
+      "id": 160409,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160410,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 34,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160413,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 59,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160414,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 74,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Circular motion is not listed as a topic"
+    },
+    {
+      "id": 160415,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 78,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160419,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 90,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160422,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 96,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160424,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 18,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160429,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 74,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160430,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160431,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 76,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160432,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 77,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160433,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 87,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Gravity and acceleration alone, not Mass and Weight"
+    },
+    {
+      "id": 160434,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160436,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 29,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160438,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 46,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160439,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160443,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 87,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160445,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 4,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160447,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160448,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 51,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160449,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 55,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160450,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160451,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160454,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 94,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160455,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160457,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160458,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160462,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 91,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160463,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160464,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "No identifiable listed core topic in this standalone motion/force question"
+    },
+    {
+      "id": 160466,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160467,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 67,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160469,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 75,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160470,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 78,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160471,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 79,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160472,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 82,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160474,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160475,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 3,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160476,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160477,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 8,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160480,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 36,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160482,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 53,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160483,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 73,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160484,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 83,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160485,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 95,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160488,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160491,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 22,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160492,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 33,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Formula for gravitational acceleration, not Mass and Weight"
+    },
+    {
+      "id": 160493,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 41,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160495,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160496,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Standalone free-fall acceleration formula, not Mass and Weight"
+    },
+    {
+      "id": 160501,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160502,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 51,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160503,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 63,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160504,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 73,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160505,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 77,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160506,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 81,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160507,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 86,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160510,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160512,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 28,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160514,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 34,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160516,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160517,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 59,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160518,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 62,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160519,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 68,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160520,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 86,
+      "previousTopic": "Units & Measurements",
+      "reason": "Units question centered on an unlisted standalone physics concept"
+    },
+    {
+      "id": 160522,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 94,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Inertia is not listed"
+    },
+    {
+      "id": 160524,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 10,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160525,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160528,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 52,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160530,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 70,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160531,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 76,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160544,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 61,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160545,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 70,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160547,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_2-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 99,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160550,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 31,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160551,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 40,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160554,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 48,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160555,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 65,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160556,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 69,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160557,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 79,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Vehicle-turn inertia, not listed"
+    },
+    {
+      "id": 160558,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf",
+      "sourceQuestion": 84,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Thrown-object maximum height using gravitational acceleration, not listed"
+    },
+    {
+      "id": 160561,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160564,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 42,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone forces/Newton laws outside listed Physics topics"
+    },
+    {
+      "id": 160565,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 50,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160567,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 57,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160568,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 66,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160569,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 69,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160572,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf",
+      "sourceQuestion": 83,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160576,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 27,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160577,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 28,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160578,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 43,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160581,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-24-12-2024-Paper-English.pdf",
+      "sourceQuestion": 86,
+      "previousTopic": "Electricity & Circuits",
+      "reason": "Magnetism or electromagnetic induction is not listed"
+    },
+    {
+      "id": 160584,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 20,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160585,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160589,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 67,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160593,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 87,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160594,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Acceleration is not explicitly listed in the syllabus"
+    },
+    {
+      "id": 160595,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 5,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160596,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 6,
+      "previousTopic": "Magnetism & Electromagnetism",
+      "reason": "Magnetism and electromagnetism are not listed"
+    },
+    {
+      "id": 160600,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 38,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160602,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 58,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160604,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 65,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160605,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 67,
+      "previousTopic": "Units & Measurements",
+      "reason": "Units question centered on an unlisted standalone physics concept"
+    },
+    {
+      "id": 160606,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf",
+      "sourceQuestion": 77,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Standalone thrust/pressure, not Mass and Weight"
+    },
+    {
+      "id": 160608,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 12,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160609,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 13,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160613,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 54,
+      "previousTopic": "Density, Pressure & Fluids",
+      "reason": "Fluid pressure, buoyancy, Pascal law or other unlisted properties of matter"
+    },
+    {
+      "id": 160614,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 74,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160616,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 77,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160618,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 82,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Standalone Newtonian dynamics, inertia, momentum or circular motion are not named"
+    },
+    {
+      "id": 160620,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 86,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160621,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Free-fall acceleration, not Mass and Weight, Work or Energy"
+    },
+    {
+      "id": 160622,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 2,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160625,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 26,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160629,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 65,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Tidal forces and universal gravitation are not listed"
+    },
+    {
+      "id": 160630,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 66,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160631,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 67,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160633,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf",
+      "sourceQuestion": 92,
+      "previousTopic": "Motion, Forces & Friction",
+      "reason": "Circular motion is not listed as a topic"
+    },
+    {
+      "id": 160638,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 45,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160639,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 67,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    },
+    {
+      "id": 160643,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 88,
+      "previousTopic": "Gravitation, Mass & Weight",
+      "reason": "Universal gravitation, celestial motion or radiation beyond Mass and Weight"
+    },
+    {
+      "id": 160644,
+      "sourcePaper": "RRB_Tech_Grade_3_Shift_3-30-12-2024-Paper-English.pdf",
+      "sourceQuestion": 98,
+      "previousTopic": "Light & Optics",
+      "reason": "Light, optics, mirror and lens topics are not listed"
+    }
+  ],
+  "contentPreservation": "Question, options, correct answer, original image references and source provenance of every retained entry preserved. Only topic metadata was reclassified.",
+  "importNotes": "No new questions were imported. All original bank data files for Mathematics and Reasoning remain unchanged. Original source images are retained in the ZIP for existing saved attempt-history compatibility.",
+  "pastManifests": "Earlier import manifests are historical records. Only the active physics-*.js question banks control new speed drills."
+}

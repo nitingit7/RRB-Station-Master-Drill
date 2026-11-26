@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "examName": "IBPS PO Special Mains",
+    "testName": "Scrollbar Test Suite (40 Questions)",
+    "testType": "full",
+    "durationMinutes": 120,
+    "marksPerQuestion": 1,
+    "negativeMarking": 0.25,
+    "sectionTimed": false,
+    "allowReattempt": true
+  },
+  "sections": [
+    {
+      "name": "General & Financial Awareness",
+      "durationMinutes": 120,
+      "cutoff": 15,
+      "groups": [
+        {
+          "id": "group-long-passage",
+          "passage": "<b>Directions:</b> Read the following extensive case study and answer the questions that follow.<br><br>\nParagraph 1: In the contemporary landscape of banking and financial services, algorithmic risk modeling has revolutionized the assessment of creditworthiness. Institutions deploy complex multi-layered neural networks to forecast default probabilities across diverse demographic segments.<br><br>\nParagraph 2: The advent of decentralized finance and real-time gross settlement architectures has drastically curtailed cross-border remittance overheads. Simultaneously, it has heightened supervisory complexities for central regulatory authorities worldwide.<br><br>\nParagraph 3: Capital adequacy requirements mandated under Basel III frameworks oblige commercial lenders to preserve robust Tier-1 equity buffers against unforeseen macroeconomic contractions and liquidity crunches.<br><br>\nParagraph 4: Asset-liability committees convene periodically to reconcile maturity mismatches between short-term demand liabilities and long-duration mortgage assets. Duration gap analysis remains an indispensable instrument in mitigating interest rate risk sensitivity.<br><br>\nParagraph 5: Furthermore, the proliferation of non-banking financial companies (NBFCs) has expanded grassroots credit penetration in agrarian and semi-urban corridors. However, systemic interconnectedness necessitates stringent asset classification norms.<br><br>\nParagraph 6: Cybersecurity paradigms have correspondingly transitioned from perimeter defense models to zero-trust architecture frameworks. Continuous biometric verification and cryptographic transaction signing form the vanguard of digital fraud prevention.<br><br>\nParagraph 7: Eight individuals \u2014 A, B, C, D, E, F, G and H \u2014 scheduled their quarterly compliance reviews across consecutive days from Monday to Sunday.<br><br>\nParagraph 8: Exactly two persons scheduled reviews between A and D. C attended the review immediately prior to G. H attended on Wednesday.<br><br>\nParagraph 9: F attended after E, but not on Saturday or Sunday. D's review occurred immediately following H's review.<br><br>\nParagraph 10: <b>B went to the movie one of the days before Sunday. [FINAL_LINE_PASSAGE_VERIFIED]</b>"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "groupId": "group-long-passage",
+          "passage": "<b>Directions:</b> Read the following extensive case study and answer the questions that follow.<br><br>\nParagraph 1: In the contemporary landscape of banking and financial services, algorithmic risk modeling has revolutionized the assessment of creditworthiness. Institutions deploy complex multi-layered neural networks to forecast default probabilities across diverse demographic segments.<br><br>\nParagraph 2: The advent of decentralized finance and real-time gross settlement architectures has drastically curtailed cross-border remittance overheads. Simultaneously, it has heightened supervisory complexities for central regulatory authorities worldwide.<br><br>\nParagraph 3: Capital adequacy requirements mandated under Basel III frameworks oblige commercial lenders to preserve robust Tier-1 equity buffers against unforeseen macroeconomic contractions and liquidity crunches.<br><br>\nParagraph 4: Asset-liability committees convene periodically to reconcile maturity mismatches between short-term demand liabilities and long-duration mortgage assets. Duration gap analysis remains an indispensable instrument in mitigating interest rate risk sensitivity.<br><br>\nParagraph 5: Furthermore, the proliferation of non-banking financial companies (NBFCs) has expanded grassroots credit penetration in agrarian and semi-urban corridors. However, systemic interconnectedness necessitates stringent asset classification norms.<br><br>\nParagraph 6: Cybersecurity paradigms have correspondingly transitioned from perimeter defense models to zero-trust architecture frameworks. Continuous biometric verification and cryptographic transaction signing form the vanguard of digital fraud prevention.<br><br>\nParagraph 7: Eight individuals \u2014 A, B, C, D, E, F, G and H \u2014 scheduled their quarterly compliance reviews across consecutive days from Monday to Sunday.<br><br>\nParagraph 8: Exactly two persons scheduled reviews between A and D. C attended the review immediately prior to G. H attended on Wednesday.<br><br>\nParagraph 9: F attended after E, but not on Saturday or Sunday. D's review occurred immediately following H's review.<br><br>\nParagraph 10: <b>B went to the movie one of the days before Sunday. [FINAL_LINE_PASSAGE_VERIFIED]</b>",
+          "question": "Based on the comprehensive compliance review schedule and banking risk management passage, identify the exact sequence and determine which individual attended the review immediately following individual B? Make sure to analyze all paragraph constraints before selecting your choice from the detailed option set below. [FINAL_LINE_QUESTION_VERIFIED]",
+          "options": [
+            "Individual C attended immediately after B on Thursday afternoon following compliance clearance.",
+            "Individual D attended immediately after B on Friday morning subject to supervisory approval.",
+            "Individual E attended immediately after B on Tuesday morning under Basel III guidelines.",
+            "Individual F attended immediately after B on Wednesday evening prior to audit signoff.",
+            "None of the above individuals attended immediately after B according to the verified schedule."
+          ],
+          "correct": 1,
+          "explanation": "Detailed explanation of compliance review sequence: B went before Sunday, and C followed immediately. <b>[FINAL_LINE_SOLUTION_VERIFIED]</b>"
+        },
+        {
+          "id": 2,
+          "question": "Question 2: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 2",
+            "Option B for Question 2",
+            "Option C for Question 2",
+            "Option D for Question 2",
+            "Option E for Question 2"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 2. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 3,
+          "question": "Question 3: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 3",
+            "Option B for Question 3",
+            "Option C for Question 3",
+            "Option D for Question 3",
+            "Option E for Question 3"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 3. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 4,
+          "question": "Question 4: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 4",
+            "Option B for Question 4",
+            "Option C for Question 4",
+            "Option D for Question 4",
+            "Option E for Question 4"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 4. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 5,
+          "question": "Question 5: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 5",
+            "Option B for Question 5",
+            "Option C for Question 5",
+            "Option D for Question 5",
+            "Option E for Question 5"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 5. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 6,
+          "question": "Question 6: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 6",
+            "Option B for Question 6",
+            "Option C for Question 6",
+            "Option D for Question 6",
+            "Option E for Question 6"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 6. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 7,
+          "question": "Question 7: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 7",
+            "Option B for Question 7",
+            "Option C for Question 7",
+            "Option D for Question 7",
+            "Option E for Question 7"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 7. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 8,
+          "question": "Question 8: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 8",
+            "Option B for Question 8",
+            "Option C for Question 8",
+            "Option D for Question 8",
+            "Option E for Question 8"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 8. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 9,
+          "question": "Question 9: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 9",
+            "Option B for Question 9",
+            "Option C for Question 9",
+            "Option D for Question 9",
+            "Option E for Question 9"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 9. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 10,
+          "question": "Question 10: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 10",
+            "Option B for Question 10",
+            "Option C for Question 10",
+            "Option D for Question 10",
+            "Option E for Question 10"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 10. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 11,
+          "question": "Question 11: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 11",
+            "Option B for Question 11",
+            "Option C for Question 11",
+            "Option D for Question 11",
+            "Option E for Question 11"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 11. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 12,
+          "question": "Question 12: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 12",
+            "Option B for Question 12",
+            "Option C for Question 12",
+            "Option D for Question 12",
+            "Option E for Question 12"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 12. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 13,
+          "question": "Question 13: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 13",
+            "Option B for Question 13",
+            "Option C for Question 13",
+            "Option D for Question 13",
+            "Option E for Question 13"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 13. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 14,
+          "question": "Question 14: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 14",
+            "Option B for Question 14",
+            "Option C for Question 14",
+            "Option D for Question 14",
+            "Option E for Question 14"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 14. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 15,
+          "question": "Question 15: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 15",
+            "Option B for Question 15",
+            "Option C for Question 15",
+            "Option D for Question 15",
+            "Option E for Question 15"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 15. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 16,
+          "question": "Question 16: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 16",
+            "Option B for Question 16",
+            "Option C for Question 16",
+            "Option D for Question 16",
+            "Option E for Question 16"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 16. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 17,
+          "question": "Question 17: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 17",
+            "Option B for Question 17",
+            "Option C for Question 17",
+            "Option D for Question 17",
+            "Option E for Question 17"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 17. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 18,
+          "question": "Question 18: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 18",
+            "Option B for Question 18",
+            "Option C for Question 18",
+            "Option D for Question 18",
+            "Option E for Question 18"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 18. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 19,
+          "question": "Question 19: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 19",
+            "Option B for Question 19",
+            "Option C for Question 19",
+            "Option D for Question 19",
+            "Option E for Question 19"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 19. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 20,
+          "question": "Question 20: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 20",
+            "Option B for Question 20",
+            "Option C for Question 20",
+            "Option D for Question 20",
+            "Option E for Question 20"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 20. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 21,
+          "question": "Question 21: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 21",
+            "Option B for Question 21",
+            "Option C for Question 21",
+            "Option D for Question 21",
+            "Option E for Question 21"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 21. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 22,
+          "question": "Question 22: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 22",
+            "Option B for Question 22",
+            "Option C for Question 22",
+            "Option D for Question 22",
+            "Option E for Question 22"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 22. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 23,
+          "question": "Question 23: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 23",
+            "Option B for Question 23",
+            "Option C for Question 23",
+            "Option D for Question 23",
+            "Option E for Question 23"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 23. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 24,
+          "question": "Question 24: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 24",
+            "Option B for Question 24",
+            "Option C for Question 24",
+            "Option D for Question 24",
+            "Option E for Question 24"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 24. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 25,
+          "question": "Question 25: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 25",
+            "Option B for Question 25",
+            "Option C for Question 25",
+            "Option D for Question 25",
+            "Option E for Question 25"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 25. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 26,
+          "question": "Question 26: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 26",
+            "Option B for Question 26",
+            "Option C for Question 26",
+            "Option D for Question 26",
+            "Option E for Question 26"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 26. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 27,
+          "question": "Question 27: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 27",
+            "Option B for Question 27",
+            "Option C for Question 27",
+            "Option D for Question 27",
+            "Option E for Question 27"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 27. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 28,
+          "question": "Question 28: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 28",
+            "Option B for Question 28",
+            "Option C for Question 28",
+            "Option D for Question 28",
+            "Option E for Question 28"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 28. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 29,
+          "question": "Question 29: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 29",
+            "Option B for Question 29",
+            "Option C for Question 29",
+            "Option D for Question 29",
+            "Option E for Question 29"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 29. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 30,
+          "question": "Question 30: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 30",
+            "Option B for Question 30",
+            "Option C for Question 30",
+            "Option D for Question 30",
+            "Option E for Question 30"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 30. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 31,
+          "question": "Question 31: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 31",
+            "Option B for Question 31",
+            "Option C for Question 31",
+            "Option D for Question 31",
+            "Option E for Question 31"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 31. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 32,
+          "question": "Question 32: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 32",
+            "Option B for Question 32",
+            "Option C for Question 32",
+            "Option D for Question 32",
+            "Option E for Question 32"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 32. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 33,
+          "question": "Question 33: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 33",
+            "Option B for Question 33",
+            "Option C for Question 33",
+            "Option D for Question 33",
+            "Option E for Question 33"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 33. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 34,
+          "question": "Question 34: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 34",
+            "Option B for Question 34",
+            "Option C for Question 34",
+            "Option D for Question 34",
+            "Option E for Question 34"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 34. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 35,
+          "question": "Question 35: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 35",
+            "Option B for Question 35",
+            "Option C for Question 35",
+            "Option D for Question 35",
+            "Option E for Question 35"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 35. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 36,
+          "question": "Question 36: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 36",
+            "Option B for Question 36",
+            "Option C for Question 36",
+            "Option D for Question 36",
+            "Option E for Question 36"
+          ],
+          "correct": 1,
+          "explanation": "Explanation for question 36. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 37,
+          "question": "Question 37: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 37",
+            "Option B for Question 37",
+            "Option C for Question 37",
+            "Option D for Question 37",
+            "Option E for Question 37"
+          ],
+          "correct": 2,
+          "explanation": "Explanation for question 37. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 38,
+          "question": "Question 38: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 38",
+            "Option B for Question 38",
+            "Option C for Question 38",
+            "Option D for Question 38",
+            "Option E for Question 38"
+          ],
+          "correct": 3,
+          "explanation": "Explanation for question 38. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 39,
+          "question": "Question 39: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 39",
+            "Option B for Question 39",
+            "Option C for Question 39",
+            "Option D for Question 39",
+            "Option E for Question 39"
+          ],
+          "correct": 4,
+          "explanation": "Explanation for question 39. Full solution notes available in reference PDF."
+        },
+        {
+          "id": 40,
+          "question": "Question 40: What is the statutory reserve ratio requirement under Section 42 of the Reserve Bank of India Act?",
+          "options": [
+            "Option A for Question 40",
+            "Option B for Question 40",
+            "Option C for Question 40",
+            "Option D for Question 40",
+            "Option E for Question 40"
+          ],
+          "correct": 5,
+          "explanation": "Explanation for question 40. Full solution notes available in reference PDF."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+/* Mobile-only question/option scaling. Exam chrome, timer, palette and controls never scale. */
+.rrb-question-size-controls{display:none!important}
+@media (max-width:879px){
+  body.exam-page #rrb-question-size-controls{
+    position:absolute!important;left:0!important;right:0!important;top:0!important;
+    height:45px!important;display:flex!important;align-items:center!important;
+    justify-content:flex-end!important;gap:9px!important;box-sizing:border-box!important;
+    z-index:5!important;padding:4px 12px!important;background:#f6fafb!important;
+    border-bottom:1px solid #d9e6eb!important;font:600 12px/1.2 Arial,sans-serif!important;
+  }
+  body.exam-page #rrb-question-size-controls .rrb-question-size-label{
+    flex:1 1 auto;min-width:0;color:#37586a;white-space:nowrap;
+  }
+  body.exam-page #rrb-question-size-controls button{
+    flex:0 0 43px!important;display:inline-flex!important;align-items:center!important;
+    justify-content:center!important;box-sizing:border-box!important;
+    min-width:43px!important;min-height:35px!important;padding:0!important;
+    font:bold 15px/1 Arial,sans-serif!important;color:#0b6f80!important;
+    background:#fff!important;border:1px solid #a7cbd4!important;
+    border-radius:7px!important;cursor:pointer!important;touch-action:manipulation!important;
+  }
+  body.exam-page #rrb-question-size-controls button:disabled{
+    opacity:.35!important;cursor:not-allowed!important;
+  }
+  body.exam-page #rrb-question-size-controls output{
+    flex:0 0 43px!important;font:bold 12px Arial,sans-serif!important;
+    color:#24475a!important;text-align:center!important;font-variant-numeric:tabular-nums!important;
+  }
+  /* Reserve the toolbar's height without changing bottom action buttons. */
+  body.exam-page #Questn_Area #currentQues,
+  body.exam-page.is-palette-collapsed #Questn_Area #currentQues{
+    margin-top:45px!important;height:calc(100% - 45px)!important;
+  }
+  body.exam-page #quesAnsContent .textHighlighter,
+  body.exam-page #quesAnsContent .passage-content,
+  body.exam-page #quesAnsContent .groupInstructionsContextBlk,
+  body.exam-page #quesAnsContent .gs-source-text{
+    font-size:calc(15px * var(--rrb-mobile-question-scale,1))!important;
+    line-height:1.5!important;
+  }
+  body.exam-page #quesAnsContent .optionLabel,
+  body.exam-page #quesAnsContent .labelForOptText,
+  body.exam-page #quesAnsContent .opt-prefix,
+  body.exam-page #quesAnsContent .opt-text-wrap,
+  body.exam-page #quesAnsContent .opt-text{
+    font-size:calc(14px * var(--rrb-mobile-question-scale,1))!important;
+    line-height:1.5!important;
+  }
+  /* Allow individual source image crops to enlarge inside their own scroll areas. */
+  body.exam-page #quesAnsContent .textHighlighter,
+  body.exam-page #quesAnsContent .passage-content,
+  body.exam-page #quesAnsContent .opt-text-wrap,
+  body.exam-page #quesAnsContent .groupInstructionsContextBlk{
+    overflow-x:auto!important;overscroll-behavior-x:contain!important;
+  }
+  body.exam-page #quesAnsContent img.rrb-question-size-scaled{
+    max-width:none!important;height:auto!important;object-fit:contain!important;
+  }
+}
+@media (max-width:359px){
+  body.exam-page #rrb-question-size-controls{gap:6px!important;padding:4px 8px!important}
+  body.exam-page #rrb-question-size-controls button{min-width:39px!important;flex-basis:39px!important}
+  body.exam-page #rrb-question-size-controls output{flex-basis:39px!important}
+}

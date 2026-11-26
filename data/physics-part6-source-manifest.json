@@ -1,0 +1,1478 @@
+[
+  {
+    "id": 200001,
+    "paper": "RRB_Group_D_Answer_Key-04-08-2026-S1-Paper-exam.pdf",
+    "sourceQuestion": 12,
+    "page": 7,
+    "sourceQuestionID": "4410092046255",
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200002,
+    "paper": "RRB_Group_D_Answer_Key-04-08-2026-S1-Paper-exam.pdf",
+    "sourceQuestion": 16,
+    "page": 9,
+    "sourceQuestionID": "4410092046094",
+    "markedCorrectOption": 3,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200003,
+    "paper": "RRB_Group_D_Answer_Key-04-08-2026-S1-Paper-exam.pdf",
+    "sourceQuestion": 18,
+    "page": 9,
+    "sourceQuestionID": "4410092046270",
+    "markedCorrectOption": 4,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200004,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S3-Paper-exam.pdf",
+    "sourceQuestion": 4,
+    "page": 4,
+    "sourceQuestionID": "4410091667681",
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200005,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S3-Paper-exam.pdf",
+    "sourceQuestion": 10,
+    "page": 6,
+    "sourceQuestionID": "4410091560488",
+    "markedCorrectOption": 4,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200006,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S3-Paper-exam.pdf",
+    "sourceQuestion": 16,
+    "page": 8,
+    "sourceQuestionID": "4410092046253",
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200007,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S3-Paper-exam.pdf",
+    "sourceQuestion": 18,
+    "page": 9,
+    "sourceQuestionID": "4410092046285",
+    "markedCorrectOption": 2,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200008,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S3-Paper-exam.pdf",
+    "sourceQuestion": 24,
+    "page": 11,
+    "sourceQuestionID": "4410092045853",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200009,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S2-Paper-exam.pdf",
+    "sourceQuestion": 1,
+    "page": 1,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200010,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S2-Paper-exam.pdf",
+    "sourceQuestion": 14,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200011,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S2-Paper-exam.pdf",
+    "sourceQuestion": 16,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200012,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S2-Paper-exam.pdf",
+    "sourceQuestion": 17,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200013,
+    "paper": "RRB_Group_D_Answer_Key-03-08-2026-S2-Paper-exam.pdf",
+    "sourceQuestion": 21,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200014,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 1,
+    "page": 1,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200015,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 4,
+    "page": 1,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200016,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 12,
+    "page": 4,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200017,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 24,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200018,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 25,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200019,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 31,
+    "page": 7,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200020,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 53,
+    "page": 11,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Mass, Weight & Density"
+  },
+  {
+    "id": 200021,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 72,
+    "page": 14,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200022,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 73,
+    "page": 14,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200023,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 79,
+    "page": 15,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200024,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 87,
+    "page": 16,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200025,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 95,
+    "page": 18,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200026,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 97,
+    "page": 18,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200027,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 32,
+    "page": 7,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200028,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 25,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200029,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 28,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200030,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 35,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200031,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 42,
+    "page": 25,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200032,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 47,
+    "page": 25,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200033,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 69,
+    "page": 28,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200034,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 71,
+    "page": 31,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200035,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Millwright-Mechanic-Machine-Tool-Maintenance.pdf",
+    "sourceQuestion": 12,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200036,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 8,
+    "page": 20,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200037,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 16,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200038,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 19,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200039,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 35,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200040,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 68,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200041,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 70,
+    "page": 30,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200042,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 17,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200043,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 37,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200044,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 66,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200045,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 70,
+    "page": 30,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200046,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Machinist.pdf",
+    "sourceQuestion": 33,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200047,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Machinist.pdf",
+    "sourceQuestion": 55,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200048,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Machinist.pdf",
+    "sourceQuestion": 57,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Mass, Weight & Density"
+  },
+  {
+    "id": 200049,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 3,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200050,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 31,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200051,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 55,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200052,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 58,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200053,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 69,
+    "page": 28,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200054,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 4,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200055,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 20,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200056,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 37,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200057,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 68,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200058,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 7,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200059,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 11,
+    "page": 20,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200060,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 25,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200061,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 41,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200062,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 43,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200063,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S2-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 61,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200064,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 2,
+    "page": 1,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200065,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 6,
+    "page": 4,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200066,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 14,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200067,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 15,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200068,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 19,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200069,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 36,
+    "page": 9,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200070,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 50,
+    "page": 11,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200071,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 53,
+    "page": 11,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200072,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 57,
+    "page": 12,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200073,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 58,
+    "page": 12,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200074,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 61,
+    "page": 12,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200075,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 63,
+    "page": 12,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Mass, Weight & Density"
+  },
+  {
+    "id": 200076,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 65,
+    "page": 13,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200077,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 84,
+    "page": 16,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200078,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 93,
+    "page": 17,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200079,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 94,
+    "page": 17,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200080,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 99,
+    "page": 18,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Speed & Velocity"
+  },
+  {
+    "id": 200081,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 3,
+    "page": 1,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200082,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 13,
+    "page": 5,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200083,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 11,
+    "page": 20,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200084,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 14,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200085,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 25,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200086,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 27,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200087,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 32,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200088,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 33,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200089,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 40,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200090,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 60,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200091,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Wiremen.pdf",
+    "sourceQuestion": 69,
+    "page": 28,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200092,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+    "sourceQuestion": 4,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200093,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+    "sourceQuestion": 7,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200094,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+    "sourceQuestion": 42,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200095,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Tractor.pdf",
+    "sourceQuestion": 58,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200096,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 43,
+    "page": 24,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200097,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Motor-Vehicle.pdf",
+    "sourceQuestion": 73,
+    "page": 30,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200098,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 6,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200099,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 49,
+    "page": 25,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200100,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Mechanic-Diesel.pdf",
+    "sourceQuestion": 56,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Mass, Weight & Density"
+  },
+  {
+    "id": 200101,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Machinist.pdf",
+    "sourceQuestion": 58,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200102,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 4,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200103,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 5,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200104,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 21,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200105,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 22,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200106,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 52,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200107,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 55,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200108,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 57,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200109,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Heat-Engine.pdf",
+    "sourceQuestion": 75,
+    "page": 31,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200110,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 6,
+    "page": 20,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200111,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 22,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200112,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 33,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200113,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Fitter.pdf",
+    "sourceQuestion": 51,
+    "page": 25,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Levers & Simple Machines"
+  },
+  {
+    "id": 200114,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 1,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200115,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 4,
+    "page": 19,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200116,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 17,
+    "page": 21,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200117,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 57,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200118,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 72,
+    "page": 31,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200119,
+    "paper": "RRB_ALP_CBT_02_Answer_Key-Paper-28-07-2026-S1-English-ALP-Stage-2-Electronics-Mechanic.pdf",
+    "sourceQuestion": 73,
+    "page": 31,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200120,
+    "paper": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 9,
+    "page": 3,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200121,
+    "paper": "ALP-CBT_02-Answer-Key-English-6-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 12,
+    "page": 4,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200122,
+    "paper": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 75,
+    "page": 15,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200123,
+    "paper": "ALP-CBT_02-Answer-Key-English-6-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 58,
+    "page": 27,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200124,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 23,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200125,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 59,
+    "page": 12,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200126,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 94,
+    "page": 18,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200127,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 20,
+    "page": 22,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200128,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 28,
+    "page": 23,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200129,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 40,
+    "page": 25,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200130,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 69,
+    "page": 29,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200131,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 74,
+    "page": 29,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200132,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 43,
+    "page": 10,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 4,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200133,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Morning-Shift-Paper.pdf",
+    "sourceQuestion": 92,
+    "page": 18,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Heat & Temperature"
+  },
+  {
+    "id": 200134,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 8,
+    "page": 3,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 2,
+    "topic": "Units & Measurements"
+  },
+  {
+    "id": 200135,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 14,
+    "page": 4,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200136,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 25,
+    "page": 6,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200137,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 52,
+    "page": 26,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200138,
+    "paper": "ALP-CBT_02-Answer-Key-English-2-5-2025-Afternoon-Shift-Paper.pdf",
+    "sourceQuestion": 75,
+    "page": 29,
+    "sourceQuestionID": null,
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200139,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-14-Sep-2022-S1.pdf",
+    "sourceQuestion": 14,
+    "page": 6,
+    "sourceQuestionID": "7518979542",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200140,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-14-Sep-2022-S1.pdf",
+    "sourceQuestion": 31,
+    "page": 13,
+    "sourceQuestionID": "7518978144",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200141,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-12-Sep-2022-S2.pdf",
+    "sourceQuestion": 10,
+    "page": 5,
+    "sourceQuestionID": "7518979570",
+    "markedCorrectOption": 3,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200142,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-12-Sep-2022-S2.pdf",
+    "sourceQuestion": 44,
+    "page": 17,
+    "sourceQuestionID": "7518976669",
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200143,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-12-Sep-2022-S2.pdf",
+    "sourceQuestion": 48,
+    "page": 18,
+    "sourceQuestionID": "7518979545",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200144,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-8-Sep-2022-S3.pdf",
+    "sourceQuestion": 47,
+    "page": 20,
+    "sourceQuestionID": "7518976703",
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200145,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-8-Sep-2022-S3.pdf",
+    "sourceQuestion": 56,
+    "page": 24,
+    "sourceQuestionID": "7518976717",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200146,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-8-Sep-2022-S3.pdf",
+    "sourceQuestion": 63,
+    "page": 26,
+    "sourceQuestionID": "7518976689",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200147,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-5-Sep-2022-S1.pdf",
+    "sourceQuestion": 39,
+    "page": 15,
+    "sourceQuestionID": "7518976702",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200148,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-5-Sep-2022-S1.pdf",
+    "sourceQuestion": 54,
+    "page": 20,
+    "sourceQuestionID": "7518978130",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200149,
+    "paper": "RRC-Group-D-Level-1-PYP-Held-on-5-Sep-2022-S1.pdf",
+    "sourceQuestion": 62,
+    "page": 23,
+    "sourceQuestionID": "7518978146",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200150,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-29-Aug-2022-S2.pdf",
+    "sourceQuestion": 31,
+    "page": 13,
+    "sourceQuestionID": "7518976697",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200151,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-29-Aug-2022-S2.pdf",
+    "sourceQuestion": 71,
+    "page": 27,
+    "sourceQuestionID": "7518976675",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200152,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-29-Aug-2022-S2.pdf",
+    "sourceQuestion": 82,
+    "page": 30,
+    "sourceQuestionID": "7518976714",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200153,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-25-Aug-2022-S3.pdf",
+    "sourceQuestion": 12,
+    "page": 6,
+    "sourceQuestionID": "7518975456",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200154,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-25-Aug-2022-S3.pdf",
+    "sourceQuestion": 32,
+    "page": 13,
+    "sourceQuestionID": "7518975485",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200155,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-25-Aug-2022-S3.pdf",
+    "sourceQuestion": 60,
+    "page": 24,
+    "sourceQuestionID": "7518975501",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200156,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-24-Aug-2022-S1.pdf",
+    "sourceQuestion": 6,
+    "page": 4,
+    "sourceQuestionID": "7518975495",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200157,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-24-Aug-2022-S1.pdf",
+    "sourceQuestion": 30,
+    "page": 13,
+    "sourceQuestionID": "7518975451",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200158,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-24-Aug-2022-S1.pdf",
+    "sourceQuestion": 67,
+    "page": 28,
+    "sourceQuestionID": "7518975497",
+    "markedCorrectOption": 1,
+    "topic": "Work, Power & Energy"
+  },
+  {
+    "id": 200159,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-22-Aug-2022-S1.pdf",
+    "sourceQuestion": 32,
+    "page": 12,
+    "sourceQuestionID": "7518973392",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200160,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-22-Aug-2022-S1.pdf",
+    "sourceQuestion": 63,
+    "page": 25,
+    "sourceQuestionID": "7518975483",
+    "markedCorrectOption": 4,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200161,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-22-Aug-2022-S1.pdf",
+    "sourceQuestion": 85,
+    "page": 33,
+    "sourceQuestionID": "7518975466",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200162,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-22-Aug-2022-S1.pdf",
+    "sourceQuestion": 91,
+    "page": 36,
+    "sourceQuestionID": "7518975450",
+    "markedCorrectOption": 3,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200163,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S2.pdf",
+    "sourceQuestion": 34,
+    "page": 16,
+    "sourceQuestionID": "7518975475",
+    "markedCorrectOption": 1,
+    "topic": "Basic Electricity"
+  },
+  {
+    "id": 200164,
+    "paper": "RRC-Group-D-Level-1-2019-PYP-17-Aug-2022-S2.pdf",
+    "sourceQuestion": 80,
+    "page": 34,
+    "sourceQuestionID": "7518975459",
+    "markedCorrectOption": 2,
+    "topic": "Basic Electricity"
+  }
+]

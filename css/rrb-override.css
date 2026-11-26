@@ -1,0 +1,28 @@
+/* RRB source PDF snippets rendered into the uploaded examination UI.
+   The source text is kept as original pixels, without math/text reconstruction. */
+.rrb-source-stem{display:block;max-width:100%;width:auto;height:auto;max-height:330px;object-fit:contain;object-position:left top;image-rendering:auto;}
+.rrb-source-option{display:inline-block;max-width:min(95%,720px);height:auto;max-height:150px;object-fit:contain;object-position:left center;vertical-align:middle;}
+.optionLabel .opt-prefix:empty{display:none!important;}
+.optionLabel .opt-text img{max-width:100%;}
+#quesAnsContent img.rrb-source-stem{margin:3px 0 15px;}
+#quesAnsContent img.rrb-source-option{margin:1px 0;}
+@media(max-width:750px){.rrb-source-stem{width:100%;}.rrb-source-option{max-width:100%;}}
+
+/* The 2026 source samples have their original question and choices printed together.
+   Keep the entire bilingual source image readable rather than capping its height. */
+.rrb-source-stem[src*="rrb_physics_sample2026_"]{max-width:min(100%,780px);max-height:none;width:auto;height:auto;object-fit:contain;}
+
+/* Batch 3 clean source text and cropped original image assets */
+#quesAnsContent .gs-source-text{line-height:1.55;font-size:16px;overflow-wrap:anywhere;}
+#quesAnsContent .gs-source-text img{max-width:100%;height:auto;vertical-align:middle;}
+#quesAnsContent img.rrb-source-stem{max-height:none;width:auto;max-width:min(100%,840px);}
+#quesAnsContent img.rrb-source-option{width:auto;max-width:100%;max-height:none;}
+
+/* Part 3: clean native source text + isolated original PDF mathematical/diagram images */
+#quesAnsContent img.rrb-source-stem,#quesAnsContent img.rrb-source-option{max-width:100%;height:auto;vertical-align:middle;}
+
+/* Part 5: native text or tight original embedded PDF question/option images only. */
+#quesAnsContent img.rrb-source-stem,#quesAnsContent img.rrb-source-option{max-width:100%;height:auto;vertical-align:middle;}
+
+/* Part 6 PDF embedded question/option graphics, no source page screenshot. */
+#quesAnsContent img.rrb-source-stem,#quesAnsContent img.rrb-source-option{max-width:100%;height:auto;vertical-align:middle;}

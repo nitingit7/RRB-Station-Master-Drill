@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "mathematicsRetained": 2180,
+  "reasoningBatch1": 500,
+  "reasoningBatch2": 500,
+  "reasoningBatch3": 500,
+  "reasoningBatch4Added": 500,
+  "reasoningTotal": 2000,
+  "cumulativeTotal": 4180,
+  "batch4ByYear": {
+    "2025": 269,
+    "2026": 231
+  },
+  "batch4CBT1": 425,
+  "batch4CBT2": 75,
+  "batch4Topics": {
+    "Alphabet, Word & Letter Test": 2,
+    "Analogy & Pattern Matching": 88,
+    "Blood Relations": 5,
+    "Coding–Decoding": 7,
+    "Data Sufficiency": 8,
+    "Direction & Distance": 2,
+    "Mathematical Operations": 56,
+    "Number & Symbol Arrangements": 150,
+    "Number, Letter & Mixed Series": 59,
+    "Odd One Out & Classification": 2,
+    "Order, Ranking & Comparison": 3,
+    "Seating Arrangement & Puzzles": 114,
+    "Statements, Conclusions & Assumptions": 1,
+    "Syllogism & Venn Diagrams": 3
+  },
+  "sourceKeyPolicy": "Original green-marked correct answer option only; no questions solved or answer calculations performed",
+  "sourceContentPolicy": "Question text, symbols, diagrams and four options reproduced as PDF-derived images; source answer markers removed from display; original answer/order retained",
+  "duplicateCheck": "No repeated exact source paper+question reference or identical normalized question text with preceding Reasoning batches; no source overlaps with Maths entries",
+  "coverage": "Batch 4 completed; original source bank not yet certified exhaustive"
+}

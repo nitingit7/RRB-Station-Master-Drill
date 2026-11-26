@@ -1,0 +1,33 @@
+{
+  "releaseDate": "2026-11-24",
+  "existingAuditedMaths": 2180,
+  "reasoningBatch1": 500,
+  "reasoningBatch2": 500,
+  "reasoningBatch3Added": 500,
+  "reasoningTotal": 1500,
+  "totalQuestionEntries": 3680,
+  "reasoningBatch3SourceYears": {
+    "2025": 175,
+    "2026": 325
+  },
+  "reasoningBatch3TopicCounts": {
+    "Alphabet, Word & Letter Test": 1,
+    "Analogy & Pattern Matching": 95,
+    "Blood Relations": 24,
+    "Coding–Decoding": 49,
+    "Data Sufficiency": 20,
+    "Direction & Distance": 24,
+    "Mathematical Operations": 8,
+    "Number & Symbol Arrangements": 75,
+    "Number, Letter & Mixed Series": 91,
+    "Odd One Out & Classification": 15,
+    "Seating Arrangement & Puzzles": 59,
+    "Syllogism & Venn Diagrams": 39
+  },
+  "reasoningBatch3DistinctSourcePapers": 71,
+  "correctKeyPolicy": "Use only the PDF-provided green-marked correct option, as verified in source; no answer calculated or changed",
+  "originalQuestionPolicy": "All Batch 3 questions and options shown as original-source PDF image crops, option order unchanged, with externally printed answer indicators excluded from crop; no solutions or explanations",
+  "duplicatePolicy": "No repeated source paper+question+page between B3 and prior Maths/Reasoning banks; no repeated normalized Reasoning question stem across all 3 batches",
+  "classificationPolicy": "Topics assigned by reading question wording; not by solving",
+  "remainingReasoningNotFullyAudited": true
+}

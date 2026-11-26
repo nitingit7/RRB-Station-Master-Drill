@@ -1,0 +1,3958 @@
+[
+  {
+    "id": 130001,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 5,
+    "questionNumber": 9,
+    "sourceQuestionID": "75189712233",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712233_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712233_o1.png",
+      "images/pyq/rrc22_75189712233_o2.png",
+      "images/pyq/rrc22_75189712233_o3.png",
+      "images/pyq/rrc22_75189712233_o4.png"
+    ],
+    "pixelHashes": [
+      "2139c9e290cf5f861bc953cf233b011e599d0eb03d180cdfdc37c384dd0ba79a",
+      "0dbaf4f7b5b550ba45751b4ee5ecae8e8ae81c87de2a4842e896f6a0be50f7e3",
+      "066d955c7c2ccbe809f99233e40be072963324e4157b186a5fe11b2166e0b8c6",
+      "71cc7315453c9dc74da279dcbd28e158a8635aedc4fdf64d9ba1c34d35d81604",
+      "1d753afa662fec07414519dadbd2411b8e5e49d23ab458ca093bed0ee89cbd8b"
+    ]
+  },
+  {
+    "id": 130002,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 11,
+    "questionNumber": 27,
+    "sourceQuestionID": "7518979557",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_7518979557_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979557_o1.png",
+      "images/pyq/rrc22_7518979557_o2.png",
+      "images/pyq/rrc22_7518979557_o3.png",
+      "images/pyq/rrc22_7518979557_o4.png"
+    ],
+    "pixelHashes": [
+      "6648240dc9b368f6931e5c6f88c29dc0ef0017164215a9bfd6c51c55933028ca",
+      "4b556c084bcfabdcc6b7d2864ae8a7af67d33a950d95f2bfb507bd651bd47f1a",
+      "b52a87958a2d1a7aa6b89fb184af7e03e63358de1ad4148c2287e347a0b72624",
+      "7d5875083e2089f353796bd3d13374db8293cef79dee884c7573a60aa8a04614",
+      "b1d6b9e509e81dd9263dac440d23fc366afac47767a84f2918304e90bea360a4"
+    ]
+  },
+  {
+    "id": 130003,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 12,
+    "questionNumber": 29,
+    "sourceQuestionID": "75189711308",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711308_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711308_o1.png",
+      "images/pyq/rrc22_75189711308_o2.png",
+      "images/pyq/rrc22_75189711308_o3.png",
+      "images/pyq/rrc22_75189711308_o4.png"
+    ],
+    "pixelHashes": [
+      "45ab4042af291b4702a91d2f2fd4f30c52183737ea3136678a592bc83c36eada",
+      "8e1599d95a5bf3f08cd63bf9ae8f574f0b3e58e70883e01ffb391d026e5f038e",
+      "32711138fc150091c14f2b6ebd9d9cf1465a203d0040a0f7efa7c1cf4263e8af",
+      "630ed90d6f97f430a08e96f7fedf19b037782f0d49d8fe16b4241c7da836c486",
+      "356b0201a43c0c9ca4555ea726fead8af1fbecc30b3f6a657f0816f41e336919"
+    ]
+  },
+  {
+    "id": 130004,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 14,
+    "questionNumber": 35,
+    "sourceQuestionID": "7518979499",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979499_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979499_o1.png",
+      "images/pyq/rrc22_7518979499_o2.png",
+      "images/pyq/rrc22_7518979499_o3.png",
+      "images/pyq/rrc22_7518979499_o4.png"
+    ],
+    "pixelHashes": [
+      "aaea401b578d066b08d6596752a77ff81f8ca65d04b1044ab6069febaa8a01b9",
+      "7d6e5edcd79ad2125fd2c6a87fe1a73891d1d0ba6005a2ab319f0eabcc6fd05c",
+      "c0a85334ec75973c6640d7d86e4585d3f92e5638ec9585418938ea04c6b4be0f",
+      "e28d0a0cdfe5c98eb9dd68abd5ec289ca946be5ccbfae9f82e610b54e4f82871",
+      "5a719ce2591709519e1561bc60eeb91128110ee7462ff365844e4aa70cf39882"
+    ]
+  },
+  {
+    "id": 130005,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 17,
+    "questionNumber": 43,
+    "sourceQuestionID": "75189712221",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712221_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712221_o1.png",
+      "images/pyq/rrc22_75189712221_o2.png",
+      "images/pyq/rrc22_75189712221_o3.png",
+      "images/pyq/rrc22_75189712221_o4.png"
+    ],
+    "pixelHashes": [
+      "f544303ea579567ba686924acbc5e537d41fb09a36e261dac02c6f942ef4f853",
+      "1a9a3fd8b1c71963ae5a028376fe255c8c8c48108b97ab6bdfb365e831537de2",
+      "50622c0900e3229232ba9df9aef70a0d981666b856dba666e1bcfaa54f3667a7",
+      "f4505d43deb51cd2d9411c35c8281ae87981e75a2d844623c75740bb85ccca9e",
+      "e719ad9a32a03034b8a820bdc2701bcf5344b29ab2fe11233eda10d9027a0e48"
+    ]
+  },
+  {
+    "id": 130006,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 22,
+    "questionNumber": 57,
+    "sourceQuestionID": "7518979513",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979513_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979513_o1.png",
+      "images/pyq/rrc22_7518979513_o2.png",
+      "images/pyq/rrc22_7518979513_o3.png",
+      "images/pyq/rrc22_7518979513_o4.png"
+    ],
+    "pixelHashes": [
+      "bd48bd20ea15d50f2edf4f593586eb0536b07fec54678ea5f2c765412f78a21e",
+      "90272202cd1302aeda862ce338c5d52afbea1a9a4cad0ce9390a09bb4a82b24b",
+      "5199b575e83e94f5bd9095831461a5ce34e4ec3efd2c0cc0b371e67d126110b1",
+      "f98ebb1c473fddb1eb20f21b33d8bd3b7a21922c1dba1148f7937cbdbe40961b",
+      "73e174005bc5d855cff3544d72e248121d9e02adf3758f89fe665163743f144f"
+    ]
+  },
+  {
+    "id": 130007,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 34,
+    "questionNumber": 87,
+    "sourceQuestionID": "75189711349",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711349_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711349_o1.png",
+      "images/pyq/rrc22_75189711349_o2.png",
+      "images/pyq/rrc22_75189711349_o3.png",
+      "images/pyq/rrc22_75189711349_o4.png"
+    ],
+    "pixelHashes": [
+      "4eeb2e0a9eeb9d821f4ac2b8eb886cc5c1efd09047f50e670e9b5be1e6ae1bee",
+      "5f6b8dc960ef6c8429feb8e2b42d64d33c265f717e1737cc117d578f317df713",
+      "8ec58781f540c9fafcfcc62070c4387afd254e9682cb188b2ca916035c73e82e",
+      "b95e84de5782852b75dc4a9f82eb96f1135e06ee33486f0f9d743cccf46ee421",
+      "136ca100aa056c82d3393747877b9c09ef4d69506dce9cc58ae263a2f8a4c5ae"
+    ]
+  },
+  {
+    "id": 130008,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S2.pdf",
+    "sourcePage": 36,
+    "questionNumber": 92,
+    "sourceQuestionID": "7518979577",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_7518979577_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979577_o1.png",
+      "images/pyq/rrc22_7518979577_o2.png",
+      "images/pyq/rrc22_7518979577_o3.png",
+      "images/pyq/rrc22_7518979577_o4.png"
+    ],
+    "pixelHashes": [
+      "8d56c72b757e11f169ace2a8fae1d7ba8223366e52fe49ff2fafe6d098aad724",
+      "981c6a07ebadf32e23e0487ac7e0e6cce5da9acd716bafbd2f29c2cfc4e69bae",
+      "c079e159221a61a4db365346652b3634133822e281826476eca019b494e4cff8",
+      "57df8e7329a3e95e655ce2e0dbb421a4f39c5cd29e433491757bde8106108902",
+      "c8fa74ef2f5b8c5a1558673c0f95d5e5cae93a5b3ce52b51428960ca52717ba3"
+    ]
+  },
+  {
+    "id": 130009,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 1,
+    "questionNumber": 2,
+    "sourceQuestionID": "75189711342",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711342_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711342_o1.png",
+      "images/pyq/rrc22_75189711342_o2.png",
+      "images/pyq/rrc22_75189711342_o3.png",
+      "images/pyq/rrc22_75189711342_o4.png"
+    ],
+    "pixelHashes": [
+      "43e4de3908bc3123aa17c0eac91a46aed81739de344f7e8d5f6bfd5f4ab77fe1",
+      "df1433166b0f8429f72b2f0e107e2cd902f1a285313657bf8703e7070facb476",
+      "80bed32a951b41289e794afd66815ed13db177a60015f2548e2264ea31d952c0",
+      "1a3cf0e846b59d21c3a15055e64053d7f6712b36f8f247809830ae28348beca3",
+      "e3d5fed57d872c111e99a393e850f7fe5e83df5b5d24697f6df1b76205cb2cb0"
+    ]
+  },
+  {
+    "id": 130010,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 7,
+    "questionNumber": 15,
+    "sourceQuestionID": "7518979502",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979502_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979502_o1.png",
+      "images/pyq/rrc22_7518979502_o2.png",
+      "images/pyq/rrc22_7518979502_o3.png",
+      "images/pyq/rrc22_7518979502_o4.png"
+    ],
+    "pixelHashes": [
+      "49bd770b4749102d86c2743bd2fbc2c9324a7e5d90349f363c955a7e2c112a7a",
+      "e27084bcfcab078dd110b767e004edc4c5b483eacffcd313bf7689b81a2c8eaa",
+      "edbd15e2625ed045c806f25c49962b2db2b8c3293039d6defe72494a6d266d73",
+      "5f4087e7e3f593791f3fd9e374d426954f2fd1a87cc26a92343e68c8eade5229",
+      "57421889735d297e24a3ec429cf7aa37b1d670676efb0378efa8419050e03684"
+    ]
+  },
+  {
+    "id": 130011,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 8,
+    "questionNumber": 18,
+    "sourceQuestionID": "75189712194",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712194_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712194_o1.png",
+      "images/pyq/rrc22_75189712194_o2.png",
+      "images/pyq/rrc22_75189712194_o3.png",
+      "images/pyq/rrc22_75189712194_o4.png"
+    ],
+    "pixelHashes": [
+      "74391c6540ca5caaf6d44e7c65b252d985b2cfce617a8e22666eedb810f3d445",
+      "18ddf6e6820df371dd160fb2187194a5d7974e3f8623e04bc320d36572686612",
+      "4b83b6cf9d2e1f780f39dd31d17e0115c2991aa038adaac9f04fb6335b54cad2",
+      "1ce9457bc9dcc57b275d94bff4825475367e9a6fe9f20b418bfe6b977afc4f83",
+      "68ac0186a0ec250b1aa1f4bcdb4939bb248736fbbca6108cd773c281ab596e07"
+    ]
+  },
+  {
+    "id": 130012,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 16,
+    "questionNumber": 37,
+    "sourceQuestionID": "75189711155",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711155_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711155_o1.png",
+      "images/pyq/rrc22_75189711155_o2.png",
+      "images/pyq/rrc22_75189711155_o3.png",
+      "images/pyq/rrc22_75189711155_o4.png"
+    ],
+    "pixelHashes": [
+      "403b6456cf952fce2b66afc7213544858cfab526fb4537cad2161c2fe9064e00",
+      "8db63f829adf1e4790f78151c509a2f6228563377141147af4c1fd011e2c5af1",
+      "e58fd8581bc3e5d3c1c1e12fc07804b84a53dbbc7ac721d953401099cd195b49",
+      "d57097c72b66bcdf61530a6d3b0f51627f9be6b1b6a155c99ca083a5c4334dd3",
+      "a566da0030c7462bd1e2ac78c2b1e32a0700f5025546a285c2ec6b88e656e1a6"
+    ]
+  },
+  {
+    "id": 130013,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 25,
+    "questionNumber": 60,
+    "sourceQuestionID": "75189712220",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712220_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712220_o1.png",
+      "images/pyq/rrc22_75189712220_o2.png",
+      "images/pyq/rrc22_75189712220_o3.png",
+      "images/pyq/rrc22_75189712220_o4.png"
+    ],
+    "pixelHashes": [
+      "3ab0d67a3c47009c82e3754af0b9c8c87aa076bad4dc1a1ec151326f519a749c",
+      "dcc5003969e92695eb0ddf445769fbbec4b6973aa0455fa9473da06b2434080e",
+      "b7e5549891f8a761cd2fcf2813b6de156a13752dcbe0df4bc21218ab2373643a",
+      "d2b3092a3efbaaca907421d9c7490f85772ec564df7f86d68306b5f89fcaa3b2",
+      "92f672db6039c4cd3b701fbfaee661b3069e95a32cbf8a7db7c0f17ade2473ea"
+    ]
+  },
+  {
+    "id": 130014,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 29,
+    "questionNumber": 72,
+    "sourceQuestionID": "75189712227",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712227_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712227_o1.png",
+      "images/pyq/rrc22_75189712227_o2.png",
+      "images/pyq/rrc22_75189712227_o3.png",
+      "images/pyq/rrc22_75189712227_o4.png"
+    ],
+    "pixelHashes": [
+      "ac4aeb857a9bcf501894b2ed73de182d5bf85def5e45782539a71e52144cc79b",
+      "d0cf987cbb4dad590ab1371e0dea6001aa6d64c1eb8850406cfcbb7d66905450",
+      "8640c81af7fdb6b720e996f7da57e85566d23b991e7d009f9ad9eb139cdc28df",
+      "aa3d6e6e754b074b8ac2a7cdd2c6ef17ee9379b697bf4b954f6d188de6791453",
+      "936a4f85bdd7efeb8cce59a012d84ae035bd81e2adfbc334ffbe2172ae64f3ed"
+    ]
+  },
+  {
+    "id": 130015,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 33,
+    "questionNumber": 84,
+    "sourceQuestionID": "75189711358",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189711358_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711358_o1.png",
+      "images/pyq/rrc22_75189711358_o2.png",
+      "images/pyq/rrc22_75189711358_o3.png",
+      "images/pyq/rrc22_75189711358_o4.png"
+    ],
+    "pixelHashes": [
+      "d96fb158351f4f3a7dfe7903673c3994eaeb66560bd872e0d64cdf61b41c6dbc",
+      "25de241a039626bc8725ba8f39fd525350e8da212563c87c5a2747cd3a086d9f",
+      "6eec66d866ef64d479c7eb1b48378d7df6748d9a9d230f7e73e43bf7ae6c36f7",
+      "94d4235e7f92d1f9468dfe10c3815ebc7c83e7bf0dab8b4df1a17891d393a993",
+      "e6d0fd7cab478cc51386ef6eed236ec62127fc902b07d08816cad4e5e83cd2bf"
+    ]
+  },
+  {
+    "id": 130016,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 34,
+    "questionNumber": 86,
+    "sourceQuestionID": "75189712180",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712180_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712180_o1.png",
+      "images/pyq/rrc22_75189712180_o2.png",
+      "images/pyq/rrc22_75189712180_o3.png",
+      "images/pyq/rrc22_75189712180_o4.png"
+    ],
+    "pixelHashes": [
+      "3c23b5c083fba76e58c5c3b7b86ad54fabfde7f9a91747c446a77a0015f1d3db",
+      "4c28f083d41e62a8caec529cb84274a4adf85d63d0604bfae279ad939153dc5e",
+      "d1cb300178c2495e6195004e58d16356dbf2f732d7b4a2e52b845ed75364f72b",
+      "096e53679b67b2b687b8d67de797a1c73c486449a1cce55767a9257a5f196d6c",
+      "e586e3b46ba10f05a96566edcde3e2c7a6b9fca4cef981d1d565c8eb48fd2f6d"
+    ]
+  },
+  {
+    "id": 130017,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-20-Sep-2022-S3.pdf",
+    "sourcePage": 35,
+    "questionNumber": 89,
+    "sourceQuestionID": "7518979526",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979526_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979526_o1.png",
+      "images/pyq/rrc22_7518979526_o2.png",
+      "images/pyq/rrc22_7518979526_o3.png",
+      "images/pyq/rrc22_7518979526_o4.png"
+    ],
+    "pixelHashes": [
+      "fed3dd1dc4de156e7f779666ae6b6d2887a04f11d5d8460b38c2b91cca656eab",
+      "0ecde1e6ae5e297ef17cdfc38a38a6e2cbb6aba6a7ded0f5a2d0cb2e9cf976f2",
+      "db0563ba023b682431679f02fb3720b8db998434cb96c95ae0df8cb281d21e4e",
+      "666cc0f1e656f4055aab3858eb99beaed31777d1c929d3cc5dd32d16801f86b1",
+      "742745a0c018323f64c439da17808ce88398299c57f390a2bce6688cc0c1bc93"
+    ]
+  },
+  {
+    "id": 130018,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 16,
+    "questionNumber": 39,
+    "sourceQuestionID": "75189712184",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712184_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712184_o1.png",
+      "images/pyq/rrc22_75189712184_o2.png",
+      "images/pyq/rrc22_75189712184_o3.png",
+      "images/pyq/rrc22_75189712184_o4.png"
+    ],
+    "pixelHashes": [
+      "ce4ef4fe90f8439670b8a490f84ef0dc5cd43236615430a57baa16d36f9a5697",
+      "c248de4b80e9b137e95dfcfd023e74503135c520514cf661cba1dbf219d60f43",
+      "02768320209fff3c27bc7ffd5848015f15109767d543ad75c4f4caf1a8a5849c",
+      "d5862297f7ba964e33099e89e07383ab8480afac2604ab8ef87c65da9a01e6e8",
+      "4f69da7dcc50f6b8401ac3a42d9020fa56828d06334d484440eb09a54e217ad6"
+    ]
+  },
+  {
+    "id": 130019,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 23,
+    "questionNumber": 59,
+    "sourceQuestionID": "75189712236",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712236_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712236_o1.png",
+      "images/pyq/rrc22_75189712236_o2.png",
+      "images/pyq/rrc22_75189712236_o3.png",
+      "images/pyq/rrc22_75189712236_o4.png"
+    ],
+    "pixelHashes": [
+      "0186acbfb1c3ff4fe363f8a9cce81c8bb8271227b1631db7da1bee3fd2a67073",
+      "ff83f4156d90131214b818cd85e44c6e7c6674f3aa402ead06ea6f3475c800d4",
+      "e7b61884b5fd73861f94b0f2afb026ede65d92da515d176f710fc1796a216a30",
+      "6ee9578e7f67a5019c17dbe30385d1b0ad2e54495645455578b4fc2c1e8aed4f",
+      "508745c30269b9bacb491e79db2800dec1ae745fb6fdbeee3d841a13825eb1db"
+    ]
+  },
+  {
+    "id": 130020,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 27,
+    "questionNumber": 68,
+    "sourceQuestionID": "75189711309",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711309_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711309_o1.png",
+      "images/pyq/rrc22_75189711309_o2.png",
+      "images/pyq/rrc22_75189711309_o3.png",
+      "images/pyq/rrc22_75189711309_o4.png"
+    ],
+    "pixelHashes": [
+      "926427df501c90cd8d868645fa59fe1426244fa9e0179d8eb8347b04b5935ed7",
+      "d75bbba6c4dd029956e2e755db4118e436844deacf2a8a9f14c6fbe98d19c196",
+      "2f2c3be4ea6c00dc31035807e63502f049e83e42f9e47337820bda0409752252",
+      "a2e761fd86450125c56fbda091129d8937a9a9de60fc02ab9f43d8ba40f5ed51",
+      "52b5e2591515884d095d4de3eb3b6b7f292afa194ac4fd9b405c89071c5370d6"
+    ]
+  },
+  {
+    "id": 130021,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 28,
+    "questionNumber": 71,
+    "sourceQuestionID": "75189712224",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712224_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712224_o1.png",
+      "images/pyq/rrc22_75189712224_o2.png",
+      "images/pyq/rrc22_75189712224_o3.png",
+      "images/pyq/rrc22_75189712224_o4.png"
+    ],
+    "pixelHashes": [
+      "54dd8acd5f85679a3190a34c765a98483134f64d9904a50ea3020dcf08de7ba6",
+      "09ca6f7dab4ed7e7478794d52a410b7ef697e360aa2d9d5a7d8cd60ce82b5d54",
+      "e1de54e69ced0929a3a97cff2574443965ac832a4e9d7d65fb68ffd435abde5e",
+      "1249f0a1db5014d5c9c543e4f6a30286b07df8a0996cacc0a65680921d850a89",
+      "149cb960cd2022b1f1907774fa3911ca3ea809efba046beb2f5426bef34f071d"
+    ]
+  },
+  {
+    "id": 130022,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 28,
+    "questionNumber": 72,
+    "sourceQuestionID": "75189712198",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712198_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712198_o1.png",
+      "images/pyq/rrc22_75189712198_o2.png",
+      "images/pyq/rrc22_75189712198_o3.png",
+      "images/pyq/rrc22_75189712198_o4.png"
+    ],
+    "pixelHashes": [
+      "6a3d696933ab43ce7ab4d0f073c15b0a4ac58b8d9eaac5290a2ad2eec3e11980",
+      "613ac7f2276a01b29a5c0ad59cb7c3f2ffe5347d4b89c5fb13c9d207830c4650",
+      "cf8537b7ffa95c8624541809825aa87eba8df0b0ad3f9c70723f134ea1d26624",
+      "acb9cd8325ecb6237dd6205003ca9cf789add78b0cc74f3d96f3345078ac81f3",
+      "2e511ecc782b3e4aab5675b6e295c4087035852b1d35ea515694d0728f4b35a4"
+    ]
+  },
+  {
+    "id": 130023,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 30,
+    "questionNumber": 77,
+    "sourceQuestionID": "75189712217",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712217_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712217_o1.png",
+      "images/pyq/rrc22_75189712217_o2.png",
+      "images/pyq/rrc22_75189712217_o3.png",
+      "images/pyq/rrc22_75189712217_o4.png"
+    ],
+    "pixelHashes": [
+      "332c685ffcfb64f29468c912c2f2e3ac63d8e2938eb810ddeb3314c42244880a",
+      "8a5a010b3d4adeeefb5a390984e7db01c3b79c02322a1ff78a9f715c87363152",
+      "73e492bed488b3840396c610b62e4c20ae661cd46951414a6077f4038a5490d7",
+      "bc6bd0b2bcec22db92893e7f0bb9e3c391b873b9f5212d92bae095327143373a",
+      "b0b68017dc97a48981cab01dea55903e83cf19835206ffdd798d32390e593131"
+    ]
+  },
+  {
+    "id": 130024,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 38,
+    "questionNumber": 97,
+    "sourceQuestionID": "75189711336",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711336_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711336_o1.png",
+      "images/pyq/rrc22_75189711336_o2.png",
+      "images/pyq/rrc22_75189711336_o3.png",
+      "images/pyq/rrc22_75189711336_o4.png"
+    ],
+    "pixelHashes": [
+      "af81350939c3274d1120c84b3967c39272b60153665b254c874d0b3e85812ed7",
+      "30c88ff60372abbcd11478b01731fc95a25e4d084a2d280cc29ef0607fb164ad",
+      "c4760fa8619e58f004d8ac6f41a080c06c1e3e5084fe4121206a0d20415641e9",
+      "178c7e8a32af3c98da8c9db818d3d1c60111739556f5e5a26e53081fd8396cf8",
+      "3fd1e9b0eff2e8f61433c2588f2e85d5a103eba5a534a57a05d8ff927766273f"
+    ]
+  },
+  {
+    "id": 130025,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S1.pdf",
+    "sourcePage": 38,
+    "questionNumber": 98,
+    "sourceQuestionID": "75189711359",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189711359_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711359_o1.png",
+      "images/pyq/rrc22_75189711359_o2.png",
+      "images/pyq/rrc22_75189711359_o3.png",
+      "images/pyq/rrc22_75189711359_o4.png"
+    ],
+    "pixelHashes": [
+      "5064d07cbcd9fccd1449a98d150e4299cba29d18cb7513e748d33495c2d6fb3e",
+      "8c2adecbd53571fec58d7e5a5d230d3ef0b3d8e323cdd9362df73cb52f8ecbe0",
+      "5bceb6afc64a0c952c933a328594426bd7f83daf745f99500f2e12d0dd31fe88",
+      "f86773c361b292bc610da6756d9eeff23070831a90a1d94c4b5a05880976c744",
+      "5cb6083e715f2242124a2261f46097397d6535dd4de830b4d25d62a076414999"
+    ]
+  },
+  {
+    "id": 130026,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 4,
+    "questionNumber": 6,
+    "sourceQuestionID": "75189711329",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711329_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711329_o1.png",
+      "images/pyq/rrc22_75189711329_o2.png",
+      "images/pyq/rrc22_75189711329_o3.png",
+      "images/pyq/rrc22_75189711329_o4.png"
+    ],
+    "pixelHashes": [
+      "bb0a33314903919e21cfc5672ad6706e95ccd9a22ef7abae673dcc8253d098c5",
+      "4419c1fae23169f3adcc460fd2876ed3cff0ba7b34717438e2567a727caf77c3",
+      "b5a5c4376d7882c26eef533c219a6299c84abe88fd9cac2abc8dd72ff3953675",
+      "8483da42179b717f109b1bf96ba045718df9dbf678f1a705e9c428c447a0feee",
+      "f5c2c41394b4dbf1c78f57bee7ebe0f725408d53d867e2a49d20b78a6fdc845e"
+    ]
+  },
+  {
+    "id": 130027,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 9,
+    "questionNumber": 16,
+    "sourceQuestionID": "75189712235",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712235_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712235_o1.png",
+      "images/pyq/rrc22_75189712235_o2.png",
+      "images/pyq/rrc22_75189712235_o3.png",
+      "images/pyq/rrc22_75189712235_o4.png"
+    ],
+    "pixelHashes": [
+      "501ff4aef50abe91e243fb21e361a0ad23702b9e4f00c7fed467db723bca790d",
+      "fd1481e0d8fc07ced60ceac1762a06c1b2260c131aaaaab03a0420f219e19b4a",
+      "1a9c2d5506233a0b1890b24dc03514733f0cd0c7e357ba42d2c586a7db4b245c",
+      "f5db2f959138b17758bd0f7a5b3719d7d4697dfb26f52e81a2fe8379b9115ea7",
+      "ceb6638d7b598c621954c606327ca2d56d758436a76e8cb1b3607a2ed4df3d56"
+    ]
+  },
+  {
+    "id": 130028,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 18,
+    "questionNumber": 42,
+    "sourceQuestionID": "7518979511",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979511_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979511_o1.png",
+      "images/pyq/rrc22_7518979511_o2.png",
+      "images/pyq/rrc22_7518979511_o3.png",
+      "images/pyq/rrc22_7518979511_o4.png"
+    ],
+    "pixelHashes": [
+      "0e1a11a6fa697155f24992574c6bc0a44adce8bf8580a0c064532f2b60dfa1e0",
+      "c12d46f30085599bb23c4a2c538be663bd0211d2182f501ffe7cea2894d41dea",
+      "851341d2cc5d693a0bb10381789306830b8b32584741dc245bf60d1b48f07e84",
+      "58c22622a655de2ee6b202125b96904f1d1983530787a6b7f270b9d22a959392",
+      "7f64aa63d543fa6fca2432051d7fd3bcdcf4fca3afa89b6e6ff094f9510c917d"
+    ]
+  },
+  {
+    "id": 130029,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 19,
+    "questionNumber": 45,
+    "sourceQuestionID": "75189711277",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711277_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711277_o1.png",
+      "images/pyq/rrc22_75189711277_o2.png",
+      "images/pyq/rrc22_75189711277_o3.png",
+      "images/pyq/rrc22_75189711277_o4.png"
+    ],
+    "pixelHashes": [
+      "fa8b8a64920ab0118117c1a1eb95963a316224f9e6e830700c80ff6a5755add8",
+      "84e0636cf25ffd90f012719c3224074a05e5e88cab37f61e2aab1df93e18fd4d",
+      "8fff359b3c5538f69b20dd92e8acff45a0f5b08b830f0a92b52ee2ce02a9130d",
+      "f5a11a87ad7ad17af77059cb64a9ce7b902393d4b0009691b88f81e138902b4d",
+      "d1e8a45c9c94796d2f680f7a6144b1ce7c1804ae452031e6c38812c55a2709cd"
+    ]
+  },
+  {
+    "id": 130030,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 26,
+    "questionNumber": 64,
+    "sourceQuestionID": "7518979468",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979468_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979468_o1.png",
+      "images/pyq/rrc22_7518979468_o2.png",
+      "images/pyq/rrc22_7518979468_o3.png",
+      "images/pyq/rrc22_7518979468_o4.png"
+    ],
+    "pixelHashes": [
+      "7eaff5fb2a7ecef2fe8ca5d5807f00d1d120aa2cde5b7abb3711a53611864fd9",
+      "851341d2cc5d693a0bb10381789306830b8b32584741dc245bf60d1b48f07e84",
+      "7f64aa63d543fa6fca2432051d7fd3bcdcf4fca3afa89b6e6ff094f9510c917d",
+      "c5c6225a35628b8a3479b36a2b34b5d255c3abfe4811359f98018a54804e22d8",
+      "9d527b0bbac61d50ee2f0d9bd649eae13c86a430778424b58b487a9590bba3d2"
+    ]
+  },
+  {
+    "id": 130031,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 28,
+    "questionNumber": 68,
+    "sourceQuestionID": "75189712230",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712230_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712230_o1.png",
+      "images/pyq/rrc22_75189712230_o2.png",
+      "images/pyq/rrc22_75189712230_o3.png",
+      "images/pyq/rrc22_75189712230_o4.png"
+    ],
+    "pixelHashes": [
+      "f37d7b8a8da27f75e0f57801389388f9e37725d99ec15bbdba8851432b18e343",
+      "0fac0db30f0e5bc1b9571f59987e5e5efd8daad2c1909d2301a1c7189762e5e1",
+      "9abcca189264ea944096b885cacc04b37c6e0d1a121a97196e75503a0527e299",
+      "dd7d22f1f5edd448bde69e5a951c3b6492c517ca1579a2ef1a423737d078addd",
+      "363ecc1597a6987cbb3c895ad7f5d0be4c55404db7ed3ea29b3a64ef091e38f9"
+    ]
+  },
+  {
+    "id": 130032,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 32,
+    "questionNumber": 81,
+    "sourceQuestionID": "75189711156",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711156_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711156_o1.png",
+      "images/pyq/rrc22_75189711156_o2.png",
+      "images/pyq/rrc22_75189711156_o3.png",
+      "images/pyq/rrc22_75189711156_o4.png"
+    ],
+    "pixelHashes": [
+      "5a0fbd587d6722d90a11f815a5085ad0da20fe1ed0525192b80aa62f25b58232",
+      "ccf7f494a19cd0c2919006db1f241a602518ad45092aefbddfcd8704cf4b63c4",
+      "75077cc57742313da53d0966cfd9de840bcc1dfdb0b821e84477d3ac77c1ad70",
+      "0019d4d24da4e52bfc9f511da1f454d6e5426983029e993baab37d0b0c8e35c9",
+      "df9072e1504d91b735bc73a6bead6b63b43e24ec6d82745efe4d4b6a3ed8b2be"
+    ]
+  },
+  {
+    "id": 130033,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 37,
+    "questionNumber": 95,
+    "sourceQuestionID": "7518979486",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979486_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979486_o1.png",
+      "images/pyq/rrc22_7518979486_o2.png",
+      "images/pyq/rrc22_7518979486_o3.png",
+      "images/pyq/rrc22_7518979486_o4.png"
+    ],
+    "pixelHashes": [
+      "f219aa1b2ecb620a4ba995fb4906f38c45cec8e5df99ee8e0d3e027f922d1916",
+      "805223b5966b191c8270bd8b4ec31c82cbbcfc3a3216ba0f305618639fbe4d4d",
+      "5310a7f2e93b3fac6dafa30815850a5a326ff3e244339d17be7cfad08de27f52",
+      "e7f8328b2456083f189976ed1e31d9350cb46f128716b01e48de317f24480900",
+      "c8532a7e94bf491354523beb794c7b47997d4280e4466ae6f537636058b7105e"
+    ]
+  },
+  {
+    "id": 130034,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S2.pdf",
+    "sourcePage": 38,
+    "questionNumber": 98,
+    "sourceQuestionID": "75189711312",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711312_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711312_o1.png",
+      "images/pyq/rrc22_75189711312_o2.png",
+      "images/pyq/rrc22_75189711312_o3.png",
+      "images/pyq/rrc22_75189711312_o4.png"
+    ],
+    "pixelHashes": [
+      "e1c3e4970d98f01df941fae3fc01574fe819d5925eeb1bca5edb7b7cc0ab092d",
+      "c754e102aa97fcd0e152d46028c20037872357771b1723e43e6042d35953d8ad",
+      "8d3a14a316ea4508a49854577b609e234d2f85f79d739b38f01f0fef7a60ee46",
+      "ee68765ee02801b20225638a8bd9360e0c95f3d9cee043ab7df50102aaf84b85",
+      "57bd11fcd9079e2ce58bb407601842dde16fa2694d0352ee83da12bcf38c1350"
+    ]
+  },
+  {
+    "id": 130035,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 3,
+    "questionNumber": 3,
+    "sourceQuestionID": "75189711300",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711300_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711300_o1.png",
+      "images/pyq/rrc22_75189711300_o2.png",
+      "images/pyq/rrc22_75189711300_o3.png",
+      "images/pyq/rrc22_75189711300_o4.png"
+    ],
+    "pixelHashes": [
+      "0af59dcbf8ded52bdb36d23a36b12b01f418473ccd51d0a0504f635b31dc2ffd",
+      "ca2b059a990ddeddec518f72da753f2f0a1bd786b2dbd26c6cfa4336dfa18e75",
+      "32952f00458b0c4396df0fbba9474d6ea91eae6827b20dca36606fe0a8b9e16c",
+      "fc073b640af9c6bf93c3c4a4b5ec2a2d490421a50f3543f636bfa2c062395089",
+      "196a93bbfe0c0fae931b3732facb953c9a39e20bfd680dfc97d6f8e1db7f4847"
+    ]
+  },
+  {
+    "id": 130036,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 10,
+    "questionNumber": 23,
+    "sourceQuestionID": "75189711297",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711297_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711297_o1.png",
+      "images/pyq/rrc22_75189711297_o2.png",
+      "images/pyq/rrc22_75189711297_o3.png",
+      "images/pyq/rrc22_75189711297_o4.png"
+    ],
+    "pixelHashes": [
+      "98e2b886c1416f340ad0ccf34e2ca6f05e3d2a71a4a71dea9df6ba25a0eac18d",
+      "cdab3118f9778c9cd13731e3aa58528e828baa81b60461e92404645685da9619",
+      "8f2a12542f39d44f9dd4dfa7d3e21f7bfc0d1bc7e8442d4f485f7afe4977be48",
+      "548a82af8aafda9de18db28b3da50372af2c90a96d53e9b687fee0a5e5fa1d90",
+      "8dd3a81ee69daa498e249e504c82737217afb2254376d0a157d712df00b3da3f"
+    ]
+  },
+  {
+    "id": 130037,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 13,
+    "questionNumber": 30,
+    "sourceQuestionID": "75189711141",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711141_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711141_o1.png",
+      "images/pyq/rrc22_75189711141_o2.png",
+      "images/pyq/rrc22_75189711141_o3.png",
+      "images/pyq/rrc22_75189711141_o4.png"
+    ],
+    "pixelHashes": [
+      "9fe0aead9934c87bf8f472572494a5147668ad0e9800de555ea64c06cb77d2e2",
+      "f3443e3e49d3d9f300d25918496409c856c8dd1768c004e636749b675d5a1d6b",
+      "684a50a996b6bf8ccf014ddf9be24d7b22eb938305bd73165ffb8e6679efe06f",
+      "cc524c477ef60d7feab9d7430176bca47f4db1bcaa29603fa0694c37e0cd5dff",
+      "c27131661f98eaab736b455b1776e22845798f5b729257b3befa6161bad9f70f"
+    ]
+  },
+  {
+    "id": 130038,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 24,
+    "questionNumber": 60,
+    "sourceQuestionID": "75189711315",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711315_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711315_o1.png",
+      "images/pyq/rrc22_75189711315_o2.png",
+      "images/pyq/rrc22_75189711315_o3.png",
+      "images/pyq/rrc22_75189711315_o4.png"
+    ],
+    "pixelHashes": [
+      "b1b46aa90e1bf6dd0a058522d91420a774cd715ce76314830686d4b9f5ca54a0",
+      "3cc2788e0c828cadbdf0f9053d4c6b4fb8feafe78a769dd479c9a36e36bfd230",
+      "b288a8e61dc81fa110789d8fb9685a44a553b2a29c7ef713cc003bb1d62b1b3e",
+      "cff7bfeb56b61459a3b966863d0adf0dba3fa2ee789c38e4453b3f15999fe670",
+      "7347a0ec2d4799cbffbc38f5e316c15d5ecee2d8e1e4a27f14d6ed4883b2d4af"
+    ]
+  },
+  {
+    "id": 130039,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 25,
+    "questionNumber": 63,
+    "sourceQuestionID": "75189712269",
+    "correctOption": 4,
+    "topic": "Fluids & Pressure",
+    "stemFile": "images/pyq/rrc22_75189712269_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712269_o1.png",
+      "images/pyq/rrc22_75189712269_o2.png",
+      "images/pyq/rrc22_75189712269_o3.png",
+      "images/pyq/rrc22_75189712269_o4.png"
+    ],
+    "pixelHashes": [
+      "06eeef0b5e86626a667772af9f9cc8aeb2502470976d033a0e2d98a39a28b4f7",
+      "6a6b3313c0a2289fdd5d479ec4d938d069c399248f1d0d6857321a9621b82878",
+      "27fe24630aee06b849cd2fa838be56665333715a01f31ba2916184f3e0bce3d9",
+      "0de267c4b500aa86958ccced7489e9fbe8c62e1d016d75904afd093fb1240855",
+      "4ccf156c8a4421f537b0d9345f964878f71737e8962d58dfbecd72848802b47e"
+    ]
+  },
+  {
+    "id": 130040,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 29,
+    "questionNumber": 73,
+    "sourceQuestionID": "75189711344",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711344_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711344_o1.png",
+      "images/pyq/rrc22_75189711344_o2.png",
+      "images/pyq/rrc22_75189711344_o3.png",
+      "images/pyq/rrc22_75189711344_o4.png"
+    ],
+    "pixelHashes": [
+      "f2b86b4d7e13460d983d8bdbd03ffaa02f64ee25dd634b4ec513b3b3d84936e7",
+      "236870760a45d68745ece620858ac369098911c29cb220a50614d11ae0fa8c83",
+      "b5c29c6f71cf93d3ad480b26c94388926be346bbce2fc8ac42a1d73b31662c28",
+      "c66ef15c8f31759c613264183392d7acb5b409555c2f56d71894517813a71e59",
+      "d62ebcfe783bb410dfe6498f02f49ab53808c797ff986f07e25b907ae754d235"
+    ]
+  },
+  {
+    "id": 130041,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 32,
+    "questionNumber": 79,
+    "sourceQuestionID": "75189711322",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711322_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711322_o1.png",
+      "images/pyq/rrc22_75189711322_o2.png",
+      "images/pyq/rrc22_75189711322_o3.png",
+      "images/pyq/rrc22_75189711322_o4.png"
+    ],
+    "pixelHashes": [
+      "e306999f84fa118865922c2979bde324ec56027aa7e374d8a765e213cc634749",
+      "a052b720a63d4514248fe3369c46eb3251765037af891232a04df96dc3cb9bb5",
+      "71499e1848782d8dc2e1aba333d7510ad33d82c93d1b47a1e4040de0fabb51a9",
+      "52cc7b4f195d2feaeee7867818c02e3f1f59086d73bb3c3e66c2a625f34ae4af",
+      "186fcaa518d3602bd8cc7083691f520194aaa3fba27bb750d3b58fa695edc349"
+    ]
+  },
+  {
+    "id": 130042,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 34,
+    "questionNumber": 85,
+    "sourceQuestionID": "75189712177",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712177_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712177_o1.png",
+      "images/pyq/rrc22_75189712177_o2.png",
+      "images/pyq/rrc22_75189712177_o3.png",
+      "images/pyq/rrc22_75189712177_o4.png"
+    ],
+    "pixelHashes": [
+      "da70c774525bbb0dac3f1dbf30f67970970533cf4b39d364b146352d91eccec2",
+      "1248db14fb821e7e5cc6aec2e5842c47ca233b95d8a1f13f60d98bbec2ed08ba",
+      "99b395d60c993c7c6778035edcf6ceb6b96cdfc1b1af7aa7cf0bf50ef389544c",
+      "66cd6276300759c9e5d109f8aef7731b13eb57136adf1133e010168fa94ebbbe",
+      "f9bfda0023fbc638e8b848e49eeaab7900e4f1c8611f8153e23494c03e08813a"
+    ]
+  },
+  {
+    "id": 130043,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-22-Sep-2022-S3.pdf",
+    "sourcePage": 38,
+    "questionNumber": 97,
+    "sourceQuestionID": "75189711375",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189711375_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711375_o1.png",
+      "images/pyq/rrc22_75189711375_o2.png",
+      "images/pyq/rrc22_75189711375_o3.png",
+      "images/pyq/rrc22_75189711375_o4.png"
+    ],
+    "pixelHashes": [
+      "7188cdbf08f6233ab76385ad6063c6076874f5cbe3a5380c6f3236e233fd7ae5",
+      "3e91de226a1d742bb7c6af05041204de94f4c4356427b752482982c0e3b50285",
+      "dca2caf40ad4917a5ae5ff20ff63786c9264be7a27cf869543844865cc543623",
+      "8eea9cfe357945ac7465014d176df54cdadbb041915fee8c99fc013695ffafa4",
+      "11c077ad8516246d17b3ac6fb338cd48258715ffb421d5d65c2c0bd7f0b0ed00"
+    ]
+  },
+  {
+    "id": 130044,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 1,
+    "questionNumber": 2,
+    "sourceQuestionID": "75189711138",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711138_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711138_o1.png",
+      "images/pyq/rrc22_75189711138_o2.png",
+      "images/pyq/rrc22_75189711138_o3.png",
+      "images/pyq/rrc22_75189711138_o4.png"
+    ],
+    "pixelHashes": [
+      "cc297f46c80f152cc75c945ede16513a6e2331cd9c3b06597569d2e59b57d586",
+      "dcc7efcba116a853e8653613077573ea8484ddfa5190807f978b7006806702cc",
+      "333db94a93d220611ecad219aaf53fff22c67fc1d0f5e6a281ed4db1682bf3a7",
+      "4b4e86b70c45009765b3da6ebcc24a397a09ba0a62b8c3d4fbce2ef6046e9dc4",
+      "b5b4ed71a4684028ac79b12a8c1c4d75fda23401f6472b689fba7053be08765a"
+    ]
+  },
+  {
+    "id": 130045,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 11,
+    "questionNumber": 27,
+    "sourceQuestionID": "75189714117",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189714117_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714117_o1.png",
+      "images/pyq/rrc22_75189714117_o2.png",
+      "images/pyq/rrc22_75189714117_o3.png",
+      "images/pyq/rrc22_75189714117_o4.png"
+    ],
+    "pixelHashes": [
+      "38f9dee1ac1b073259c9e305a9ee14252050a9e43e740ad13e9804a624e5a63b",
+      "736b76f99b8a8aed786e3ad4329c1f4f1b083958cf5855f841a3330eb093e675",
+      "e91990b3fba9e8de589b3a54186bd876f8491cecb8747fdb1cc1d2f0bbd2368b",
+      "685a18b36e6e4918763f43795cd14f42066ace1507930b93ebd8e5ad5bb43a61",
+      "ada1c6f6b3f057514bd40b30606436c8d577a1cb70fa445efa2c4e5cd5f0e4a3"
+    ]
+  },
+  {
+    "id": 130046,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 11,
+    "questionNumber": 28,
+    "sourceQuestionID": "75189711285",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711285_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711285_o1.png",
+      "images/pyq/rrc22_75189711285_o2.png",
+      "images/pyq/rrc22_75189711285_o3.png",
+      "images/pyq/rrc22_75189711285_o4.png"
+    ],
+    "pixelHashes": [
+      "bc400493fd5550c35e62c7deb25c1cba22053b336a97268b69e44a6bde06dfff",
+      "d736a6fb95a9736dfa552fcb16f05e5b0a51874ae1e1b33d23e272d87d06221e",
+      "95576ea6dbdead8047114b7500215e4b528374db8cce5e4daa2bcd37205c8a47",
+      "f6582aff2489bc6d14a12a5e77015ad11ad0187a21231832f0920f6ad956e886",
+      "d428aac6f3edf924de1a1dee553cc03b9ef0fa06b4d32615e35696c392ef2a05"
+    ]
+  },
+  {
+    "id": 130047,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 15,
+    "questionNumber": 37,
+    "sourceQuestionID": "75189712188",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712188_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712188_o1.png",
+      "images/pyq/rrc22_75189712188_o2.png",
+      "images/pyq/rrc22_75189712188_o3.png",
+      "images/pyq/rrc22_75189712188_o4.png"
+    ],
+    "pixelHashes": [
+      "5ebb8fabe1d44897ae7c6b49eee5e282b54511481c93e02a85a11df6b3dae4cc",
+      "5b2c564a2ab9d829673de2f255aae2649fd53254d35458310de9f5dab33af539",
+      "951b4dc507094ec11d927e3e04b0a63ed95c9c8653e9c18be8fc0374619db3a0",
+      "181e83ee937c5775a0a6aa899933f13483fa9408c94159338e59185ea53a693f",
+      "10bb17a82bdc79a7b54921de715717b161c4e1240668c22f692cf8716b498c50"
+    ]
+  },
+  {
+    "id": 130048,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 18,
+    "questionNumber": 46,
+    "sourceQuestionID": "75189713822",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713822_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713822_o1.png",
+      "images/pyq/rrc22_75189713822_o2.png",
+      "images/pyq/rrc22_75189713822_o3.png",
+      "images/pyq/rrc22_75189713822_o4.png"
+    ],
+    "pixelHashes": [
+      "7e9d8305abbe57cc2ce5e34fd8cd4ac0bbaac481098aecfc47ad8d981cd56455",
+      "d8c1de4c63acb11d2b30d48a487ff705dea8acf49c49ad9e63a750d9d90726a3",
+      "be07957c32ecf5b55ca495237660830d019f8763294771e6105bb9adaf2afedd",
+      "39cb2862e68f1bc313a326ce7bfb67516b72ea4859e121f7af42134e5d6aa608",
+      "103b1c9fb77b86c6c05356c2b8e3f49eef1563c9a06119b5cfd557368c481b9b"
+    ]
+  },
+  {
+    "id": 130049,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 24,
+    "questionNumber": 61,
+    "sourceQuestionID": "75189713820",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713820_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713820_o1.png",
+      "images/pyq/rrc22_75189713820_o2.png",
+      "images/pyq/rrc22_75189713820_o3.png",
+      "images/pyq/rrc22_75189713820_o4.png"
+    ],
+    "pixelHashes": [
+      "4099c3fe26b265b76d99f15d5ca60b20a908012279afd47187c5ca533fbd23af",
+      "1888a8da58b6139dba24712cde38bba92f839e418178f8a3bab12a5485cb57ae",
+      "fa3ac4f6a33b63a8b66776fd3d27c0250856eef2adb6a7afff878c3269044c22",
+      "242580a50e0637cb416d9aaee54412e18a86331175ac03b06f127d9ff3d6a6df",
+      "b7f1ef1e8822cb8e1a8e4113f73754f9e56b612f978f0b30588783a8170d58c9"
+    ]
+  },
+  {
+    "id": 130050,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 31,
+    "questionNumber": 80,
+    "sourceQuestionID": "75189713778",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713778_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713778_o1.png",
+      "images/pyq/rrc22_75189713778_o2.png",
+      "images/pyq/rrc22_75189713778_o3.png",
+      "images/pyq/rrc22_75189713778_o4.png"
+    ],
+    "pixelHashes": [
+      "d58a6b19180b8675e9f42bd3236e58d237652c6d587946f294c979f97570e46a",
+      "8089478fe91982c98d564c17aa956c1a27cf3856ec67da881abec4bf57cb2166",
+      "17a102e3ccf28e4ef03ac50383b725161a2b16c6198b2a5fde8571fedbb00040",
+      "e97b3ed95c8e7441cb8c7ba78ab7217394800d45477fb56212d548ea60881c31",
+      "a8d32c5bdbef69780e401a1f96101f13c6006d1c627e6b1db3b42e2320c1ff51"
+    ]
+  },
+  {
+    "id": 130051,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 32,
+    "questionNumber": 83,
+    "sourceQuestionID": "75189711291",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711291_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711291_o1.png",
+      "images/pyq/rrc22_75189711291_o2.png",
+      "images/pyq/rrc22_75189711291_o3.png",
+      "images/pyq/rrc22_75189711291_o4.png"
+    ],
+    "pixelHashes": [
+      "334854afba5b447069b1dd7ba33cff4812be5f42057a70e1d9fe5df3b5328ce8",
+      "dfbb333d4d16c030ee30318ff97640a56a7784a563f39fff500e8244b6b14b98",
+      "4c52d38066e3223d1e86bf9fdefa88db07c56ea56cf521c51829ab79d0eb6b89",
+      "c582aaf4422387c57954e674fa4ec5fc282d83073ec9f37aca9d19ceb137509e",
+      "404495a8f6df2a81c2de2980c93eeb1faa691a418b6bfaeb942f152dc420c292"
+    ]
+  },
+  {
+    "id": 130052,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S1.pdf",
+    "sourcePage": 38,
+    "questionNumber": 98,
+    "sourceQuestionID": "75189713867",
+    "correctOption": 4,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713867_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713867_o1.png",
+      "images/pyq/rrc22_75189713867_o2.png",
+      "images/pyq/rrc22_75189713867_o3.png",
+      "images/pyq/rrc22_75189713867_o4.png"
+    ],
+    "pixelHashes": [
+      "a14f3c95de3305fa599ad9380986978e3bd539b33ee48224cf464ab3b85855bf",
+      "53a3068b7037738a7fa256799825cb92e166639b1d1d98dfba79a8ebae080fb8",
+      "ef99957a45db13a6043fe920696b76a0aa687a03b8bb0143f238ba19add5e972",
+      "a7adf3ccd8463052d3a48c85786bdd05a7887cff06163eb9a00db1ed3250334a",
+      "f95c0dd53a53dc71397cc5dc1e318ed2547d64053fe6342c322d769348a061c7"
+    ]
+  },
+  {
+    "id": 130053,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 3,
+    "questionNumber": 4,
+    "sourceQuestionID": "75189713830",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713830_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713830_o1.png",
+      "images/pyq/rrc22_75189713830_o2.png",
+      "images/pyq/rrc22_75189713830_o3.png",
+      "images/pyq/rrc22_75189713830_o4.png"
+    ],
+    "pixelHashes": [
+      "80c6363104d682dce0ec57dc735a1bc5e333c36c312b72844008617d3614bb2d",
+      "b1af9f8f32c79529d8b8a7725483b58234f9b7d292a3bdd4f9ab86beedb662da",
+      "e8974e76b01b2421110556ebd7d6d133e3970a35d94f06dfbdc72240befb95a3",
+      "0d2f155fc2a4f478502b489d166103caf328d9e0eed1514496efcbfc9f8cf79b",
+      "f32284d0142637ffb54c5293242c082f545f52e1035d4ea6ab1d944b11f27f19"
+    ]
+  },
+  {
+    "id": 130054,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 6,
+    "questionNumber": 13,
+    "sourceQuestionID": "75189713743",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713743_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713743_o1.png",
+      "images/pyq/rrc22_75189713743_o2.png",
+      "images/pyq/rrc22_75189713743_o3.png",
+      "images/pyq/rrc22_75189713743_o4.png"
+    ],
+    "pixelHashes": [
+      "4b385a1ecce7765c5b32fb7dab1d297ca3702b005c7fdbad048467b04aa5aa4b",
+      "2970cbb0670c69909859125eb4331446a2d8cf30b69e015f8d32a27d14e4fe84",
+      "d09bdca3e7cb1bf10a45330c6fca8c8e29855a303f1574a8bdb9d1939eebf13f",
+      "24982438d4039951b2d63d89678ef408af3ee06257c6008e3f8dd4c3ad85611e",
+      "8d0fd2b3f92eee178287f55c4b19f6f9cb03152dae47049179e1d835b04b1c37"
+    ]
+  },
+  {
+    "id": 130055,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 8,
+    "questionNumber": 20,
+    "sourceQuestionID": "75189713825",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713825_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713825_o1.png",
+      "images/pyq/rrc22_75189713825_o2.png",
+      "images/pyq/rrc22_75189713825_o3.png",
+      "images/pyq/rrc22_75189713825_o4.png"
+    ],
+    "pixelHashes": [
+      "c61c8bd86201bb245732f84d923b5418697bc7bad774bbb3b55798edb9178d7c",
+      "5677458176d825aa697acc4059b3f1b42c4f7b821c71255178a0ba8cd31a967d",
+      "c5662581b7136b8302fad3564343d19cfdf252ec81f9b2d2f5264259905e36a8",
+      "0d5b7b11dcec780fda836da54df5aa84da0a1a0fd8eb4f7f12218013e1bec4bd",
+      "1dc798206c05f0a13a0abc62af133136cd7203eff57c461399fd42615da0cac7"
+    ]
+  },
+  {
+    "id": 130056,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 20,
+    "questionNumber": 50,
+    "sourceQuestionID": "75189713853",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713853_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713853_o1.png",
+      "images/pyq/rrc22_75189713853_o2.png",
+      "images/pyq/rrc22_75189713853_o3.png",
+      "images/pyq/rrc22_75189713853_o4.png"
+    ],
+    "pixelHashes": [
+      "1adf31515d8c3005075b92394d30dab86b15fb2da8525dab2468420426e7e286",
+      "dbdffc62f4e2fa1638847ba4a72180a66678a67960786772df139e4e28d583f5",
+      "ed0875b3c139eba82a477a079d9c7fb828b748c135e20f1f16d494371fb8e261",
+      "b049cfe1f6da6584c4c8212b8c5f6545a5ab3d08c4e413af45c2fe2fc2968ba5",
+      "6a6f49380c410de219414ed7f578fc56f9ddd1795871b66e6739f4fb26a8108a"
+    ]
+  },
+  {
+    "id": 130057,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 21,
+    "questionNumber": 52,
+    "sourceQuestionID": "7518979475",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979475_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979475_o1.png",
+      "images/pyq/rrc22_7518979475_o2.png",
+      "images/pyq/rrc22_7518979475_o3.png",
+      "images/pyq/rrc22_7518979475_o4.png"
+    ],
+    "pixelHashes": [
+      "11bb8a79df4cbe62d7b5c9669a4e8ad9ac19fd3480b48577beeb2aaeb5455d5a",
+      "44a21e0e1182e528f6e893d2983193c47343796d4be1ff7de65c84486e863d10",
+      "fe70fe2ba1c737516ea84b3082fe79b68040b330d33a8e392ca4deb4680d10d3",
+      "c12d46f30085599bb23c4a2c538be663bd0211d2182f501ffe7cea2894d41dea",
+      "126d99223cfa0f36e2a99e98a90b0a4e61bc21ce06feffb229b3e32e94130572"
+    ]
+  },
+  {
+    "id": 130058,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 24,
+    "questionNumber": 62,
+    "sourceQuestionID": "75189711275",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711275_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711275_o1.png",
+      "images/pyq/rrc22_75189711275_o2.png",
+      "images/pyq/rrc22_75189711275_o3.png",
+      "images/pyq/rrc22_75189711275_o4.png"
+    ],
+    "pixelHashes": [
+      "fb0c82db552954585ff16e2a7f0fa8403cd931d6e85acc6ffa99d5cd6c291ccc",
+      "610728f61aca1ccec82b8b336e11c9ca6dfcbb26ff4a85b9183d384104f2866f",
+      "01f304f630d8cfa736e52fdcc0bcced2dd71fbde0365a39fb64b75ee3b2e78c8",
+      "8779b371fa6552cc203b637f7d8392f2158b76b59a88cb43a99ec1bc03bd6eba",
+      "b278afae9f8edfc4463c8fb7aaf88bd5a38c0a362ca83b2e9d427da6f4189269"
+    ]
+  },
+  {
+    "id": 130059,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 37,
+    "questionNumber": 99,
+    "sourceQuestionID": "75189712231",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712231_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712231_o1.png",
+      "images/pyq/rrc22_75189712231_o2.png",
+      "images/pyq/rrc22_75189712231_o3.png",
+      "images/pyq/rrc22_75189712231_o4.png"
+    ],
+    "pixelHashes": [
+      "9ff87d4704814ca88dd64ca0a158d2d483c5378cf4f8bffd9f3fee35ab0a68f0",
+      "884969debd63e3b0044a13a0b2f9f6edc7e7e917cbe2460957b3157ae9a82714",
+      "2512adb96cf6e07bffa2df437fb064b51644dcb09a653b26c612ff30d4035ec7",
+      "a99d94e00b974ab3c44478e0a2a5d494b5aed37e0144945b1b6c94eb9e6914f8",
+      "4057af7892eef065a40047692b3b79db91c96c1e2a4520d78dd47629b98100e9"
+    ]
+  },
+  {
+    "id": 130060,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S2.pdf",
+    "sourcePage": 37,
+    "questionNumber": 100,
+    "sourceQuestionID": "75189713811",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713811_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713811_o1.png",
+      "images/pyq/rrc22_75189713811_o2.png",
+      "images/pyq/rrc22_75189713811_o3.png",
+      "images/pyq/rrc22_75189713811_o4.png"
+    ],
+    "pixelHashes": [
+      "dc3c6f02ec5cdf05174631525508455ac27fdbd69031c2ad160d52a3b4d3db55",
+      "eaf87d814e253ad8c424c6bc42555c4e9d08264c3ca791a3eb2f5bc9aa74ed4c",
+      "7daf1da900a7827fe3fbf39de0c0d7cec38152668bf29dae6df7226bb7d76990",
+      "1ef54cb562f74e41cc0d57ec03e4a0ae290e824cc23bbf11c2b1e8be11965fd8",
+      "a6021281edb4cef1776285a985847c2026bb45248442c06c9b3af087ba9b6cf3"
+    ]
+  },
+  {
+    "id": 130061,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 9,
+    "questionNumber": 15,
+    "sourceQuestionID": "75189713793",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713793_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713793_o1.png",
+      "images/pyq/rrc22_75189713793_o2.png",
+      "images/pyq/rrc22_75189713793_o3.png",
+      "images/pyq/rrc22_75189713793_o4.png"
+    ],
+    "pixelHashes": [
+      "ff6b8d4a53e4e10e7c6a0a59c1383b82ac75209b8b0ebbd4d29353ea786356f5",
+      "0d1081d03f2d2922aef026f5ad63f13cc62336d007441f4a7e41d8288e8a12b1",
+      "f0041eba5d9f5a9eb6ac0085b73991dd4b1aab4107a13a18cb3ec65903a62b32",
+      "4baecd2d8edc392affe4c04e28f8fa2ae7e486b776acc4ecd74c9f6b3348413c",
+      "7349b812590fdab44ba5afedf791c3a5d966edfcd9d20632e457ebf8ca585362"
+    ]
+  },
+  {
+    "id": 130062,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 12,
+    "questionNumber": 23,
+    "sourceQuestionID": "75189714502",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714502_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714502_o1.png",
+      "images/pyq/rrc22_75189714502_o2.png",
+      "images/pyq/rrc22_75189714502_o3.png",
+      "images/pyq/rrc22_75189714502_o4.png"
+    ],
+    "pixelHashes": [
+      "30f89c72d4d08227cecd5bb56c03b95dde37a911d436c8289cc37313a2926335",
+      "65bbeac6a19cc310fb2ab027c969c91898065e38bcc489fa5aba834628f4447f",
+      "38c3ee84570fcc988d2fe0969aa70675b6e6eaa4b40f5b6185ade4c443910a07",
+      "db22f30d3cce05eb22ca159d5bc8ae2fe21a33b886eba28a030ba9be995c1081",
+      "2433c530867008553b25b3a93f33dfaa3741fab5914f25661415ea0f6486fbf1"
+    ]
+  },
+  {
+    "id": 130063,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 12,
+    "questionNumber": 24,
+    "sourceQuestionID": "75189711274",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711274_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711274_o1.png",
+      "images/pyq/rrc22_75189711274_o2.png",
+      "images/pyq/rrc22_75189711274_o3.png",
+      "images/pyq/rrc22_75189711274_o4.png"
+    ],
+    "pixelHashes": [
+      "943ac637e10d0a107f29bde6f18650c6274738f3211664556929f39c5749c311",
+      "358e0f419cef9e335f55aa1ad4da6cc21e19f5d515c804abab99f66d8c2cdf31",
+      "2ba554655ed0b969e349be2200a04d1b1bda4c40e6a5f5d1d6e6d1a787b27923",
+      "1a5c0c55bd71003c6f82e148e4e74e9129332b74c012b3e4193d94f2cba98b6a",
+      "85ced9c067abc670e2e05b673b8acf09360f225c290c79e295d1b930ce04ca1e"
+    ]
+  },
+  {
+    "id": 130064,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 23,
+    "questionNumber": 53,
+    "sourceQuestionID": "75189711150",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711150_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711150_o1.png",
+      "images/pyq/rrc22_75189711150_o2.png",
+      "images/pyq/rrc22_75189711150_o3.png",
+      "images/pyq/rrc22_75189711150_o4.png"
+    ],
+    "pixelHashes": [
+      "16209bb30319ac3447f4f02d37a8639b44000baddafd73ee32b18ed87d9626fc",
+      "78c724c5a59d7ec2320513352c11c7556ab2148ba613e0e8e53faf247ea90e79",
+      "3201fab176bd081c8654fe0259888189a3ed43a828d0d0f41d4d22c5cf041d4f",
+      "c5caf4d1e777d1768107a4bce25436f84c20929f40580a67e9ae1ede08108730",
+      "86bc189abf1213d60e655c5429c9d25f500f9488e4ff9deba4752ca9bee56a25"
+    ]
+  },
+  {
+    "id": 130065,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 25,
+    "questionNumber": 60,
+    "sourceQuestionID": "75189713847",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713847_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713847_o1.png",
+      "images/pyq/rrc22_75189713847_o2.png",
+      "images/pyq/rrc22_75189713847_o3.png",
+      "images/pyq/rrc22_75189713847_o4.png"
+    ],
+    "pixelHashes": [
+      "80f7a232b39e976f5c2d925c568acde7a6d27a67fdd089f2ba5b5a9aa20cc9a1",
+      "f035c43932275556d48591ac073e0a03d424e8e736c16d661e5e5161b683e236",
+      "acf483f8bedfc9180fd5a520229f831d695c1e0a5e408564bb206c5e0277aaef",
+      "8dda831b614821d789e3457ed2319018056a1dc99bbc06fb038b842152a85543",
+      "16b9012e9c12f61a658c933bf971039b9e14a9eb6838e43a4bba61e46795b7f7"
+    ]
+  },
+  {
+    "id": 130066,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 26,
+    "questionNumber": 61,
+    "sourceQuestionID": "75189713890",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713890_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713890_o1.png",
+      "images/pyq/rrc22_75189713890_o2.png",
+      "images/pyq/rrc22_75189713890_o3.png",
+      "images/pyq/rrc22_75189713890_o4.png"
+    ],
+    "pixelHashes": [
+      "6946af2b1b36624fb77c22c5f4b2ce393757afa8c4728a4cc8eb2528f259a258",
+      "70f66975399d53ac7bb7206b2307f858de910d9d647912c9d80bf033b772ad13",
+      "e3cf6804c8358f5239537e2442530d37f4bffdd925fd56a051089f240b78189e",
+      "969564d4a4f3f908d548f0618ba012c19a7283280524f79269fac26dce98e1df",
+      "702acb4cdb1f9bf21fc7a2dfe61fe231a3fee1dea7f47ee3ae07694adfb3d927"
+    ]
+  },
+  {
+    "id": 130067,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 32,
+    "questionNumber": 77,
+    "sourceQuestionID": "75189711346",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711346_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711346_o1.png",
+      "images/pyq/rrc22_75189711346_o2.png",
+      "images/pyq/rrc22_75189711346_o3.png",
+      "images/pyq/rrc22_75189711346_o4.png"
+    ],
+    "pixelHashes": [
+      "7efc2eb805c6defdb8426e2d138351af99630ca8d03bfb2004f1faff010431f3",
+      "05f4ad6c1d72e65366c22840f64c02c06e8f7cd4634903f033a7f2b744085805",
+      "5ecf71fb88a2dc676f567f226a27831c29359044bc321762a88ac6c6d97118b1",
+      "8ae6cd32805d171fa2ad73e4aacc914ee352039338a7db1c6a8a3a5dee958922",
+      "e4028db35108ca50b1d1ede5395ee5493a482655f05e54b270ae065bb4d3407d"
+    ]
+  },
+  {
+    "id": 130068,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 38,
+    "questionNumber": 93,
+    "sourceQuestionID": "75189712662",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712662_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712662_o1.png",
+      "images/pyq/rrc22_75189712662_o2.png",
+      "images/pyq/rrc22_75189712662_o3.png",
+      "images/pyq/rrc22_75189712662_o4.png"
+    ],
+    "pixelHashes": [
+      "a334f9fd423b06f59d23de5075cc9576dd700b6ac29c7284f061b60db11d493b",
+      "70d916eb4d3f3f21399a984a3329b97ea111eb5f89d9fc2948dd4f2bae81bcd5",
+      "f18d86e3a68031ac34cdae542cc5718f77613ef81be39f9887edd48d8980269d",
+      "45a8cfacce4911b5605928c484de6177833f34660328c35280a44040a450b12d",
+      "9f4411ef0766d1e286eb22907bd0039ec93fe9e752d33d3c7bce6fe207e2cfc0"
+    ]
+  },
+  {
+    "id": 130069,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-26-Sep-2022-S3.pdf",
+    "sourcePage": 39,
+    "questionNumber": 97,
+    "sourceQuestionID": "75189711144",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711144_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711144_o1.png",
+      "images/pyq/rrc22_75189711144_o2.png",
+      "images/pyq/rrc22_75189711144_o3.png",
+      "images/pyq/rrc22_75189711144_o4.png"
+    ],
+    "pixelHashes": [
+      "c4a433823ebc346ce378b792ed3ee4fefda7ac0a7d6ad6a134e38f33aa07c326",
+      "2f13774e6ffd48c905dfdd727b9abe7f13a648e4b40d311806fae0439542d957",
+      "6e005b85f9a7b7c7237d70e9a713e3aedc7fb0fe0fe92c05b2e2b290c4836211",
+      "98f018d2fa6f2a543980273bd182f8154c781c05fec2982cd5128ea98e897abb",
+      "5c1edce6cb3ee6a3f9233e370aa3fd067247f6eddb1785639fd4438a10ca1c38"
+    ]
+  },
+  {
+    "id": 130070,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 6,
+    "questionNumber": 10,
+    "sourceQuestionID": "75189711298",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711298_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711298_o1.png",
+      "images/pyq/rrc22_75189711298_o2.png",
+      "images/pyq/rrc22_75189711298_o3.png",
+      "images/pyq/rrc22_75189711298_o4.png"
+    ],
+    "pixelHashes": [
+      "ac246ca234b73ab89b6c1f3ad6f75aebb2be46d4a055c550a0e2496f472451a4",
+      "9948420fbb0dc01f6b682e05e10be91c646eb4ad4b114134d0dedaa41cf9ce95",
+      "8aa70df482fbd2c1e27202f053c16aa1c5165a1ff47da0a2345449bedd120dbb",
+      "a603a6fe53063112af5dbfdcd2da1206c495d32712adf7befcc3a862109ffbcd",
+      "1549168ce6e03a9783db14d913b6917255d11204c8865aac4f5fa036cd8b2b82"
+    ]
+  },
+  {
+    "id": 130071,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 6,
+    "questionNumber": 11,
+    "sourceQuestionID": "75189713823",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713823_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713823_o1.png",
+      "images/pyq/rrc22_75189713823_o2.png",
+      "images/pyq/rrc22_75189713823_o3.png",
+      "images/pyq/rrc22_75189713823_o4.png"
+    ],
+    "pixelHashes": [
+      "947b143f5ec89df46eaa7793030b9920840e4bb1295d7a354781d770fad98484",
+      "17379ebff93eac6bdf3851deb9da82f8c5da37be24d4f9c78e9fe6abfbe3fe0d",
+      "5e26f7e8118f775aae4193d5998945067225558b9cfd4c229c973ea583190bca",
+      "168b5bf9c6fdbe8ecf42475276b34096bb3fba99213ad64057ab925dc6cfa07a",
+      "4a6370f290b5779ef03c5f5b75fb0533bdb7a153ff96ad65c45ff46a9c0f6481"
+    ]
+  },
+  {
+    "id": 130072,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 16,
+    "questionNumber": 36,
+    "sourceQuestionID": "7518979461",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979461_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979461_o1.png",
+      "images/pyq/rrc22_7518979461_o2.png",
+      "images/pyq/rrc22_7518979461_o3.png",
+      "images/pyq/rrc22_7518979461_o4.png"
+    ],
+    "pixelHashes": [
+      "8b80fb973caa6b8cd799cdfa1358916b3b7d87cf40c49f0da29697026b4cc097",
+      "aaaf9c0e6bdc8dd5647982df2c180b695c0e84e213c70e736635e157e15c5d00",
+      "d7ff1caca9bb817c96a217b678c43a3303bcdc93d91afe00ab9f05ae8f1ba459",
+      "1d634075541cc710bc29f9392fc8b1a5c8e1b7e5adca7476232d166fc479d245",
+      "83a5627879e46caf7a75443cbcee168f9f34d520ce7ec7959cbf64cffa172c6d"
+    ]
+  },
+  {
+    "id": 130073,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 16,
+    "questionNumber": 38,
+    "sourceQuestionID": "75189713878",
+    "correctOption": 4,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713878_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713878_o1.png",
+      "images/pyq/rrc22_75189713878_o2.png",
+      "images/pyq/rrc22_75189713878_o3.png",
+      "images/pyq/rrc22_75189713878_o4.png"
+    ],
+    "pixelHashes": [
+      "bc14aa1358b823c49b7208a50333ee1c3d8ef7952c2a3231a10c8673dd6398fc",
+      "eedaa66266bc213ea8c127b6bc25909f080f6da5702965344b9889227f61f166",
+      "698649f87a45efc075e02e59a9283dd52b739050348a296f334ec26f4a2bde6f",
+      "b3bbb09cba674db98884a6763ba77100467513d7373e0909b0dea76772bf47de",
+      "50e38c55c882099da4a353ca6be273700acde4c79e776cbd4262830fce7e0e72"
+    ]
+  },
+  {
+    "id": 130074,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 17,
+    "questionNumber": 39,
+    "sourceQuestionID": "75189713808",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713808_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713808_o1.png",
+      "images/pyq/rrc22_75189713808_o2.png",
+      "images/pyq/rrc22_75189713808_o3.png",
+      "images/pyq/rrc22_75189713808_o4.png"
+    ],
+    "pixelHashes": [
+      "9818faf138193de97b0b88766aff4cb3720331cebcc31a0c8dcad03d9b407c68",
+      "410bfb8c9e1b2303f0a6ffc09878b3c87f3c439b3cdc70a946becf639f426c3e",
+      "2604c2c6d83255d23eacd35b281fd48f3ceeab35a7371032723463fbe01ee92c",
+      "c94c197b47cea566309a729b3207e247b29d716081f936032503732d46f93b3d",
+      "45e6f0ae7a6d8259e884a95ef0d99b438c31a46b7c94bd51f12036fa01791f41"
+    ]
+  },
+  {
+    "id": 130075,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 22,
+    "questionNumber": 54,
+    "sourceQuestionID": "75189711272",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711272_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711272_o1.png",
+      "images/pyq/rrc22_75189711272_o2.png",
+      "images/pyq/rrc22_75189711272_o3.png",
+      "images/pyq/rrc22_75189711272_o4.png"
+    ],
+    "pixelHashes": [
+      "b430ea8d8ce1cc35c5b14bc9192101c4ee6130082562821444675dd80ea624b5",
+      "89179be355b95e438fa49b5f592ca5a7d610d4abf1609e0bd4da40ef0377beca",
+      "c62c5498bfc10f5f77d4b43ece6f7ca2def54ab7490a194778e74a1e3d261520",
+      "28bf33fde9d05abc2d2fa7dc759f2ca2f1a21a98c579ba60ba196a0d8d9bd767",
+      "04d8e31c93df06c239b9c58e87d591c22fddd7e74660c23ad57e798743609ba3"
+    ]
+  },
+  {
+    "id": 130076,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 35,
+    "questionNumber": 91,
+    "sourceQuestionID": "75189713875",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713875_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713875_o1.png",
+      "images/pyq/rrc22_75189713875_o2.png",
+      "images/pyq/rrc22_75189713875_o3.png",
+      "images/pyq/rrc22_75189713875_o4.png"
+    ],
+    "pixelHashes": [
+      "0505ec2f316950099eabd2ccff624b2cce3240e246682621913393bfcb870004",
+      "9ae85cf32851106cca8a5229260bed194e774617573ba66945554d03b00d48e2",
+      "9f986b86500e7c1f71731bcea7794d274155b9054706637da277787ad6bcd293",
+      "8fcc58fdf576ffd33c9dffdfc050f1c1b958083f19eeb839ca6ea716f492a4f9",
+      "55ccf091a243bf4fe4a4a1e4083a5c46de6a4a530f109e30acb11e3a4bf17b54"
+    ]
+  },
+  {
+    "id": 130077,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S1.pdf",
+    "sourcePage": 37,
+    "questionNumber": 96,
+    "sourceQuestionID": "75189713762",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713762_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713762_o1.png",
+      "images/pyq/rrc22_75189713762_o2.png",
+      "images/pyq/rrc22_75189713762_o3.png",
+      "images/pyq/rrc22_75189713762_o4.png"
+    ],
+    "pixelHashes": [
+      "a87703d81f07c22fd2c75a34147b7db573630aeffec9e35579687f2adde13e79",
+      "56b7a3338486844af933b323d8fbd24397014e863ba6a15e73cff7d3bb8c928a",
+      "7c04b2a746cc58b07cf488ce3ea61a8e034c3e2a4195b026177590b18eb33f08",
+      "1d7f0a23e72dcc732bda71c63cb9b0cc108d1fb373c2e77da956e3143c275b54",
+      "1f471ccc1e6a353b3da43c9f213c4968caaaf604966b77e5b9deb4996ef6e9d8"
+    ]
+  },
+  {
+    "id": 130078,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 1,
+    "questionNumber": 1,
+    "sourceQuestionID": "75189714094",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714094_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714094_o1.png",
+      "images/pyq/rrc22_75189714094_o2.png",
+      "images/pyq/rrc22_75189714094_o3.png",
+      "images/pyq/rrc22_75189714094_o4.png"
+    ],
+    "pixelHashes": [
+      "606af6c621f7f48d8094c641fad86a97af55071d89c5d7dafb932a3f2315b915",
+      "235693e7e0a5a4bdf2c48d7a137dc97d46cf43403ca8aad0d95a680367c2d94a",
+      "3750b14ba8ea21ec483d0f3f6d6522bd3742d53e20ec35cf5d7c10286a74e1fe",
+      "d05996c84b8bc3f0afa2e0a932ff020edcc099315298f6551202b12368069251",
+      "8b2bdf5917c036921d5157f4455cf0fc2e545ed5cb97ff1098e8683942a298f2"
+    ]
+  },
+  {
+    "id": 130079,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 8,
+    "questionNumber": 19,
+    "sourceQuestionID": "75189713794",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713794_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713794_o1.png",
+      "images/pyq/rrc22_75189713794_o2.png",
+      "images/pyq/rrc22_75189713794_o3.png",
+      "images/pyq/rrc22_75189713794_o4.png"
+    ],
+    "pixelHashes": [
+      "71523cfbcac2eaa82225cb35129cc01fd88c790d17ffc1a135273a3d6cdf6582",
+      "938f64c7cb7269335897db978440a3210165250e1a6dacf074ea5815208bfb03",
+      "8bb5bc77e8060d66b2027ebe3165c1288e5f9df383e6630a9f3f761c69d1f1c8",
+      "641e5f27f1fb6b70246f0b40cb1f3598850f3f5bca851fd0b57a2610950498f6",
+      "18c3fc65e5a390053950d3988e645f53adc686333318ae0efe1dc5433ce41ef0"
+    ]
+  },
+  {
+    "id": 130080,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 9,
+    "questionNumber": 22,
+    "sourceQuestionID": "75189712215",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712215_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712215_o1.png",
+      "images/pyq/rrc22_75189712215_o2.png",
+      "images/pyq/rrc22_75189712215_o3.png",
+      "images/pyq/rrc22_75189712215_o4.png"
+    ],
+    "pixelHashes": [
+      "bf9f45da25aa457d35a5b764ef55e7998cb830d9b7b482464a00327be2fa315e",
+      "89c02628da22394d2bb2bb1911628ffc9d58864fac412f2271cc9cb48dec35c8",
+      "8c0fd825e062a3cadbf3ebfbea9aec743c02f1cb4721820615da333d9d0d4475",
+      "9f5f4e9e3aea1ad1f1586ee6364828f661ea7f1022ad94cad38a7a9f082e3449",
+      "5c9c0793e2a06d63fff833047428d3703ccf4c5859bea9e0d0e4eab3f5419e79"
+    ]
+  },
+  {
+    "id": 130081,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 14,
+    "questionNumber": 34,
+    "sourceQuestionID": "7518979503",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979503_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979503_o1.png",
+      "images/pyq/rrc22_7518979503_o2.png",
+      "images/pyq/rrc22_7518979503_o3.png",
+      "images/pyq/rrc22_7518979503_o4.png"
+    ],
+    "pixelHashes": [
+      "34dd9878a9d9b636e99010bad0db61f3aa0fde6aa27911b48d59af9fc613e6ca",
+      "f2bee89e614e3bf13d8c294fb7a6be2da5dffc1981f318b277ef982b205febf2",
+      "ba2e8ff2d585e9bf730253a5b7864c4a239dd1009c2db2b1c2a88de4b4e4de2e",
+      "1af9a751b7b52977623153a44f9c4cd9694c23ba3021eeaf37d2f9fd30f93c54",
+      "162bbaf866b51916325c18823b844b8e511b9065a0591bf8522a9f590c8d6e48"
+    ]
+  },
+  {
+    "id": 130082,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 25,
+    "questionNumber": 59,
+    "sourceQuestionID": "75189713857",
+    "correctOption": 4,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713857_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713857_o1.png",
+      "images/pyq/rrc22_75189713857_o2.png",
+      "images/pyq/rrc22_75189713857_o3.png",
+      "images/pyq/rrc22_75189713857_o4.png"
+    ],
+    "pixelHashes": [
+      "7c076090f0f6dce84e4ef5173cae2a177b3dd560d7e22b31c7be21c939b0f4ac",
+      "1aeda09ff5f5b7d1b2dad54eade8b28578ef96ac78bf32434a9a7996c4a85342",
+      "dd1a5236b9235158c329fc7f9a094095c3eba1c37c2952e39badcec01fd5a936",
+      "daa4bf40630ff9588e0fc21937c40f6dbb98643cd548048ed9e725299ac8eb95",
+      "12cd9619b25f1fd7e1afc8db49f4552e8145af1a5f3f7cd460229b49433746b7"
+    ]
+  },
+  {
+    "id": 130083,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 27,
+    "questionNumber": 66,
+    "sourceQuestionID": "75189712186",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712186_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712186_o1.png",
+      "images/pyq/rrc22_75189712186_o2.png",
+      "images/pyq/rrc22_75189712186_o3.png",
+      "images/pyq/rrc22_75189712186_o4.png"
+    ],
+    "pixelHashes": [
+      "2b28d445ed6188a4167e6aa3c8008c10993da39fce60586f35fd05968cc39866",
+      "db9329095156b71e5c2c20436d5f1a56ac2838b315f6b7c3321749eb9d57117a",
+      "aa9d4cc7421b4d8aee6cc6a2252a5b8e92324effe43e8a7730b076f54f4f5731",
+      "f119a0e97699e29fe668fd2d658d877c11ee87f70c1af3aa1f70afb42e4249d7",
+      "cf0ffd61943bd5f8f8679aba5e1cb9f9e3ad3c7ed749f8297a3177f173636564"
+    ]
+  },
+  {
+    "id": 130084,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 29,
+    "questionNumber": 71,
+    "sourceQuestionID": "75189713896",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713896_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713896_o1.png",
+      "images/pyq/rrc22_75189713896_o2.png",
+      "images/pyq/rrc22_75189713896_o3.png",
+      "images/pyq/rrc22_75189713896_o4.png"
+    ],
+    "pixelHashes": [
+      "1e27e02e04c7a5112e5acd04a08384641b55b0ba8d18ce608e5e1a192bfd6e60",
+      "6ab648e7c53f1a03363e20660e793bfc688f91137fd54adc3e780b892819ba63",
+      "6cb9efb4e572d646b85c4e5759c8e3258ae83a5a44062d6ec72a91ae92da9719",
+      "5b8c73921202c51a4f174c3bc1f397804e629f1284c8665feb229466f96c935a",
+      "a9f45896f518bf3061491a9310f5ca8b3fdd027c7eb5ecfbc3324384101805b4"
+    ]
+  },
+  {
+    "id": 130085,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 33,
+    "questionNumber": 83,
+    "sourceQuestionID": "75189713788",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713788_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713788_o1.jpg",
+      "images/pyq/rrc22_75189713788_o2.jpg",
+      "images/pyq/rrc22_75189713788_o3.png",
+      "images/pyq/rrc22_75189713788_o4.png"
+    ],
+    "pixelHashes": [
+      "568c585f670ca810ab8f1bb38431fca33c98a52846bb6f145774b2c9369d59e5",
+      "9387b605b9865b6c390e93f811417ea8c07227a78d57a3b4d6b7b5773fb5e500",
+      "a2557da23511c4c34177cf962a8a522b3375f2deaeb2ba8ada144bb106acd24e",
+      "a94f0589f1c182577b1bb4d3c01cf383e8dc626f6643ef35f56ee3631d05ad29",
+      "24777446a77fa648e22cdec84a9bc01ec3b758e4c21f58a091235b4e2e2dc6ec"
+    ]
+  },
+  {
+    "id": 130086,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S2.pdf",
+    "sourcePage": 37,
+    "questionNumber": 95,
+    "sourceQuestionID": "75189713798",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713798_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713798_o1.png",
+      "images/pyq/rrc22_75189713798_o2.png",
+      "images/pyq/rrc22_75189713798_o3.png",
+      "images/pyq/rrc22_75189713798_o4.png"
+    ],
+    "pixelHashes": [
+      "c75ca9bbdd8b4b8003096f4010be4bc2281180429867ff352bfaa17f04a16187",
+      "0279c08385e9fecf37c6dedc1162e2c0335ae5064f0a2a6e9fb1ea472d94ca15",
+      "a202857cd91cc0395f30572ae971b281da7d48706aa998acee95967af57e7abe",
+      "3ff3bd5ff6864811b2547ec603a88c3e6f7e37b19620fd1fbd232907013df077",
+      "549ab31344dd8b09beaf6cdd17d24276c7dbb32ed1b334f417f7d2cb064ead2b"
+    ]
+  },
+  {
+    "id": 130087,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 4,
+    "questionNumber": 6,
+    "sourceQuestionID": "75189712222",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189712222_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712222_o1.png",
+      "images/pyq/rrc22_75189712222_o2.png",
+      "images/pyq/rrc22_75189712222_o3.png",
+      "images/pyq/rrc22_75189712222_o4.png"
+    ],
+    "pixelHashes": [
+      "908758484ca02ce39511f3c206368ead902fde672b29401b19c3463e912dd9ff",
+      "166063b730af7227d7a940301b6340b0e446d2a83ea1db25a4e84f8789ed235b",
+      "3c18160a82819ef3c0700fa18b46b6eea6eba6aa3e9cb9da288a0d9784b9a87f",
+      "73d37f11b1c14199927444bb18a4cbb315feae6e88c3f00685288920f665752b",
+      "fa9fa4c0808de913e020e4a174d3cd3f744f8655cc9a07ef40c86eb11864d649"
+    ]
+  },
+  {
+    "id": 130088,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 10,
+    "questionNumber": 21,
+    "sourceQuestionID": "75189713839",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713839_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713839_o1.png",
+      "images/pyq/rrc22_75189713839_o2.png",
+      "images/pyq/rrc22_75189713839_o3.png",
+      "images/pyq/rrc22_75189713839_o4.png"
+    ],
+    "pixelHashes": [
+      "fea54a595a80882073010f2526bbe36098638bd3e2cb7f5ed8ddc9fc1a9fe18f",
+      "1caff5a5c0070b9c8ad8e8e4f788f36bd7c5352a227684841d9294110b85ef57",
+      "f1f01ae33f92e16528e9d730e5781f28bb49d7de69c6c7805b36716d13ac2357",
+      "55b5c5a0132665801e8009d8b75a009c655268dbb29d0c0f7a0a60e1d5336e79",
+      "b5bc1f00d8eb403e048fcd0cedd277e5a3f410145015aef8c6ae09b633190c81"
+    ]
+  },
+  {
+    "id": 130089,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 18,
+    "questionNumber": 43,
+    "sourceQuestionID": "75189712200",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712200_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712200_o1.png",
+      "images/pyq/rrc22_75189712200_o2.png",
+      "images/pyq/rrc22_75189712200_o3.png",
+      "images/pyq/rrc22_75189712200_o4.png"
+    ],
+    "pixelHashes": [
+      "2fd71bc43906098d645a3f2871e5062bee4b1416ddc18c10773f65035b5e8936",
+      "cf4b04e9458a95701d2dda48b6a8509c46e1aeb899a421925075c4ec03888c24",
+      "6e45862c1cba00baeb536fc071d6b73f61a4c913168b7b003a14c27a801fe80b",
+      "609524190822a4fef792202213e99d86541fa6f2b494cddd878938413b3516bb",
+      "218d83a1231b9101910ab9bae261d416d4463fc46dad41a0c9a360c1b081bef0"
+    ]
+  },
+  {
+    "id": 130090,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 19,
+    "questionNumber": 46,
+    "sourceQuestionID": "75189714092",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189714092_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714092_o1.png",
+      "images/pyq/rrc22_75189714092_o2.png",
+      "images/pyq/rrc22_75189714092_o3.png",
+      "images/pyq/rrc22_75189714092_o4.png"
+    ],
+    "pixelHashes": [
+      "8c9dd106d4abb03ca8db28fb6f226727464b4245ecba5fff14c26d4d9ef3bf83",
+      "26745a60d4f2b9912c2f4cd32d3468d8324c279799276703539f455e51491699",
+      "5811ab1bf611ea06c2a001a2534db4f03910b32d26ab28c9f89be30ce35e2ecf",
+      "733d8d42819b3274142ade6d17de1e794555951d324a1035e71909d981995ca0",
+      "f7a1273f1e48c33c3b8c232dbb22eed1b610cd6d36cfa7dc8ecac898e1042bb9"
+    ]
+  },
+  {
+    "id": 130091,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 23,
+    "questionNumber": 57,
+    "sourceQuestionID": "75189712234",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712234_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712234_o1.png",
+      "images/pyq/rrc22_75189712234_o2.png",
+      "images/pyq/rrc22_75189712234_o3.png",
+      "images/pyq/rrc22_75189712234_o4.png"
+    ],
+    "pixelHashes": [
+      "1b0a8beff19aa4d928ef47c9453e7b9d809b52fcfd9f0aee65b982d5e7de2721",
+      "2d59b97576c22a2ddcd5a78a8e62fcceef8be160a4c5170581881532672cf736",
+      "da6bab3d6c2aabb5ff5dab9de7b8224724ea7832e2eae0b898371c3d67666962",
+      "0cf5e4e8fbbba4ba114ddeed440bdc5a358b647c1e730a32cedf143a6f6c8b06",
+      "a0cdbe8c0946b017a5508fbcaf384c289916aae52123535103b47d4f59d98ade"
+    ]
+  },
+  {
+    "id": 130092,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 29,
+    "questionNumber": 72,
+    "sourceQuestionID": "75189713815",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713815_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713815_o1.png",
+      "images/pyq/rrc22_75189713815_o2.png",
+      "images/pyq/rrc22_75189713815_o3.png",
+      "images/pyq/rrc22_75189713815_o4.png"
+    ],
+    "pixelHashes": [
+      "771dbd46a0b72693b67ff1af9e249e8c8b1831b4a20e0547aee913b984da0fe4",
+      "cbbac6b291be19f70d9a8eda227e891d1b87d46587e91b1971f66fec30109aa1",
+      "c06e06f1d330f20eadcb1d433219307963602526a864114d0d57fdcb100c9bd4",
+      "e3c3bdfc995facd5d5797580ba629156dff13e4e05e3950b22d3a99f2ca82bfe",
+      "eb906e620878495bd826e212bb03f81168cc72ac1852e7cb5aaee14cdea4d944"
+    ]
+  },
+  {
+    "id": 130093,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 31,
+    "questionNumber": 79,
+    "sourceQuestionID": "75189711287",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711287_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711287_o1.png",
+      "images/pyq/rrc22_75189711287_o2.png",
+      "images/pyq/rrc22_75189711287_o3.png",
+      "images/pyq/rrc22_75189711287_o4.png"
+    ],
+    "pixelHashes": [
+      "465523f8cb091d1573b065a4b7dd9ca520856010f1c0faeae60bde9e197e43e7",
+      "4c52d38066e3223d1e86bf9fdefa88db07c56ea56cf521c51829ab79d0eb6b89",
+      "4f8a01ed7bb54e7a868517cd31af243558d92a3fbc8af068e9e31b3476868877",
+      "dfbb333d4d16c030ee30318ff97640a56a7784a563f39fff500e8244b6b14b98",
+      "cf0ffd61943bd5f8f8679aba5e1cb9f9e3ad3c7ed749f8297a3177f173636564"
+    ]
+  },
+  {
+    "id": 130094,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-27-Sep-2022-S3.pdf",
+    "sourcePage": 38,
+    "questionNumber": 97,
+    "sourceQuestionID": "75189711264",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711264_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711264_o1.png",
+      "images/pyq/rrc22_75189711264_o2.png",
+      "images/pyq/rrc22_75189711264_o3.png",
+      "images/pyq/rrc22_75189711264_o4.png"
+    ],
+    "pixelHashes": [
+      "1854b903d5cba8ae97fcec2c326ff6c0e844837e76e730883016b4207311c20b",
+      "098bcf71425439c4ce6e0c89a328345c14d1ae7543f0d43738488fc8c4558023",
+      "338fd77768f6f5401f7e4ad88faa6ff250ad395281affad69b58425f10b7f7a4",
+      "9c9c4c8ef4a7dcc70ccba29d2d0eb2783b93f8bb0db10ed491222654e4b3a9c8",
+      "0b631058bcd2637b5b2ddc51d38ebba153ec2e284e5a7a512c28782928860062"
+    ]
+  },
+  {
+    "id": 130095,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 6,
+    "questionNumber": 13,
+    "sourceQuestionID": "75189714107",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189714107_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714107_o1.png",
+      "images/pyq/rrc22_75189714107_o2.png",
+      "images/pyq/rrc22_75189714107_o3.png",
+      "images/pyq/rrc22_75189714107_o4.png"
+    ],
+    "pixelHashes": [
+      "2784a2ff9c470701507bf7a344a8ec042f65c191242d0d036f39c35ac7bc7bdb",
+      "def10608ace61552a2cafd47d0b2012d4b7234f36a5183eba625e9b815ac6b3c",
+      "96b623e326cce60194a72d4c2ba2b1049a2d85f0aa5d9679bab4f021144a9850",
+      "379b6582a0e574e466685342c9c2980f46221ae741abfab5f9bfd976af34d60d",
+      "c492f3cf46447e1a709de9462be4dd79832576c5e38d88a6696b63110baca72a"
+    ]
+  },
+  {
+    "id": 130096,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 15,
+    "questionNumber": 38,
+    "sourceQuestionID": "75189713901",
+    "correctOption": 4,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713901_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713901_o1.png",
+      "images/pyq/rrc22_75189713901_o2.png",
+      "images/pyq/rrc22_75189713901_o3.png",
+      "images/pyq/rrc22_75189713901_o4.png"
+    ],
+    "pixelHashes": [
+      "3b0cbaae9696e7c51e41b0ec737e9b6abe39d5c0825b20afd377b86e77b8ed8c",
+      "b01126a6a592fc06529974c31ac621525813065207c2eae9d722b43ee21be186",
+      "50e38c55c882099da4a353ca6be273700acde4c79e776cbd4262830fce7e0e72",
+      "2b80ac74317b77487eefc544257f69499d5219b51285c9b0cb8047ccce34db62",
+      "b3bbb09cba674db98884a6763ba77100467513d7373e0909b0dea76772bf47de"
+    ]
+  },
+  {
+    "id": 130097,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 17,
+    "questionNumber": 44,
+    "sourceQuestionID": "75189713816",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713816_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713816_o1.png",
+      "images/pyq/rrc22_75189713816_o2.png",
+      "images/pyq/rrc22_75189713816_o3.png",
+      "images/pyq/rrc22_75189713816_o4.png"
+    ],
+    "pixelHashes": [
+      "838dce22645e280830902c22a77dceec77250ff893a06b45c1dc54221fb1b5e4",
+      "196e69b301cb8c47f5b9e98da22b41c589b777a100e69bebd04c56038cbc2962",
+      "7bec26f2ee3be68937e34f31f388fa57d3c2ebe283f9bb725790696bff6d70a9",
+      "b69718a24c2e0219ffd183c47029d8911189bea2a2640e7e8cb8f58b36bfeaa5",
+      "547dd7c1b64879b3bde7f650e30075e847ce4ce423159a7e4cf8995c099231bf"
+    ]
+  },
+  {
+    "id": 130098,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 21,
+    "questionNumber": 57,
+    "sourceQuestionID": "75189713817",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713817_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713817_o1.png",
+      "images/pyq/rrc22_75189713817_o2.png",
+      "images/pyq/rrc22_75189713817_o3.png",
+      "images/pyq/rrc22_75189713817_o4.png"
+    ],
+    "pixelHashes": [
+      "daed5ebafa74ae2598acf11e3abc5c59f0020b031fc5ada853cccee785bfd63d",
+      "8f253290fd426b5a328771daefdd94db5d3b75a6ee67df1d100a1b148b742845",
+      "b3eac0c44d189d8406fe4fa4c8e44071009e43e892d465b52a0575dd600b4606",
+      "7bec26f2ee3be68937e34f31f388fa57d3c2ebe283f9bb725790696bff6d70a9",
+      "b4c069576494be6b06515ce89a4156492c395193e4ab8ce1eb9b1d6716c93f06"
+    ]
+  },
+  {
+    "id": 130099,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 29,
+    "questionNumber": 78,
+    "sourceQuestionID": "75189712190",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712190_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712190_o1.png",
+      "images/pyq/rrc22_75189712190_o2.png",
+      "images/pyq/rrc22_75189712190_o3.png",
+      "images/pyq/rrc22_75189712190_o4.png"
+    ],
+    "pixelHashes": [
+      "a8faa3db6fb5dc8babf73a159c287e39faa5f551188b37933fa4107fed43dfd9",
+      "2cb8a35ec7a17cffd293a88f36cb65e7c01f3561009ee3057155cff6085d7e5a",
+      "cf0ffd61943bd5f8f8679aba5e1cb9f9e3ad3c7ed749f8297a3177f173636564",
+      "f7c84727957a875f749426cae3131bafe72a14335fb11e7706706ddb633d239b",
+      "48f988afb8c9f4d6d52f62b627d6796e31945157ed2650c77bf8aa3cf7386f5a"
+    ]
+  },
+  {
+    "id": 130100,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 29,
+    "questionNumber": 79,
+    "sourceQuestionID": "75189714503",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714503_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714503_o1.png",
+      "images/pyq/rrc22_75189714503_o2.png",
+      "images/pyq/rrc22_75189714503_o3.png",
+      "images/pyq/rrc22_75189714503_o4.png"
+    ],
+    "pixelHashes": [
+      "56be77cea2b414988a39485732602a3d127ca4badf760897ffd4c281d1aa5022",
+      "cded425ebebe89cb45584cacb3c6751030f9f7b77cec67b7f9365d1f683cdb5f",
+      "d6f7abd03d8a51c690a6a65e877852d6546eb9f1fe0cc05da1390329d48eff65",
+      "db22f30d3cce05eb22ca159d5bc8ae2fe21a33b886eba28a030ba9be995c1081",
+      "29380b5ef617d647a260aef21ac0d1009bfef749394818c598b73e71ccc58515"
+    ]
+  },
+  {
+    "id": 130101,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 30,
+    "questionNumber": 83,
+    "sourceQuestionID": "75189713893",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713893_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713893_o1.png",
+      "images/pyq/rrc22_75189713893_o2.png",
+      "images/pyq/rrc22_75189713893_o3.png",
+      "images/pyq/rrc22_75189713893_o4.png"
+    ],
+    "pixelHashes": [
+      "b149bb022c670bf22e9ec981cebb176a45d8d2a389645eec98f92e471930d3e5",
+      "55d8275148b2115264414883ec7023811179fbb6de4fabf19ed9ffd3aa10169b",
+      "8d7a69683c8537b779719abc6f078c0b204a79f6f0b87e7b4d13dff98215ff3e",
+      "1dc8ea33a9e1e375027cc22df6dbfb436755f882b27618f35155ba6480d94180",
+      "df7febb1d6766970549c372dee533caaad48d623925f22fec58b37ada206a9ab"
+    ]
+  },
+  {
+    "id": 130102,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 31,
+    "questionNumber": 85,
+    "sourceQuestionID": "75189711302",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711302_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711302_o1.png",
+      "images/pyq/rrc22_75189711302_o2.png",
+      "images/pyq/rrc22_75189711302_o3.png",
+      "images/pyq/rrc22_75189711302_o4.png"
+    ],
+    "pixelHashes": [
+      "7e7c4d4a152faf98559462a5bee803395091448807b4bccfcd1e39107de94d88",
+      "a5880d442c0663cc78d52db58b96c910fcc71161e561041d8c8e347166ca31f2",
+      "4b5b3442db543e1a341bd60d12b3e467fb87b00ad27b926614ccc2c7fb447e9b",
+      "0a612841722833aa051a568a1d85c54059d90044c4bd3c5973ef547273bfe709",
+      "7f273385f80fe63a2d3fd722af940b7a30cedb0bd82a0c21149a07df6cb8a2bd"
+    ]
+  },
+  {
+    "id": 130103,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S1.pdf",
+    "sourcePage": 33,
+    "questionNumber": 92,
+    "sourceQuestionID": "75189711273",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711273_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711273_o1.png",
+      "images/pyq/rrc22_75189711273_o2.png",
+      "images/pyq/rrc22_75189711273_o3.png",
+      "images/pyq/rrc22_75189711273_o4.png"
+    ],
+    "pixelHashes": [
+      "a93091dddc553910bd4abbe971c691966f2871fa979a65eb79b9e13c362e68ce",
+      "a423e13d08f9d665a6aa929d6e60d41d81e66dbe13b2f9537a57df0f0ee822b7",
+      "7394965ff07c0283de9c9257f56bfa14c6ce944240902fcb78316d19449555ab",
+      "b114fb0883b20bedaa56a0c8d6007c35a47186b27288930cab087f7eace9a428",
+      "4108e167e22c8cc09f2dcf140997d57638f2661c073b459af9fe0deba020675d"
+    ]
+  },
+  {
+    "id": 130104,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 3,
+    "questionNumber": 3,
+    "sourceQuestionID": "75189713871",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713871_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713871_o1.png",
+      "images/pyq/rrc22_75189713871_o2.png",
+      "images/pyq/rrc22_75189713871_o3.png",
+      "images/pyq/rrc22_75189713871_o4.png"
+    ],
+    "pixelHashes": [
+      "115bdca1555f5b54dbb77cdfdd3aa7975a7ac0734944c3641ac17fd21229d95c",
+      "969564d4a4f3f908d548f0618ba012c19a7283280524f79269fac26dce98e1df",
+      "ae94cc8915794e5da9137371cfe850da7467feee9c621db07046d419dd7f83a0",
+      "a2e6c142c36f3ad7ab5bc5127674b78bf5163cb847b6a9840bb3e109de483ddb",
+      "916b1f8ecc21205a9e295a6cebd4aea8bc17934c4959db49c0723bd8cecaefe1"
+    ]
+  },
+  {
+    "id": 130105,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 7,
+    "questionNumber": 12,
+    "sourceQuestionID": "75189713814",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713814_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713814_o1.png",
+      "images/pyq/rrc22_75189713814_o2.png",
+      "images/pyq/rrc22_75189713814_o3.png",
+      "images/pyq/rrc22_75189713814_o4.png"
+    ],
+    "pixelHashes": [
+      "22b1b162c0821ca8a8fc641cf8e5830deafd0393474b445b346de4c1d4189ddd",
+      "41bd4f067c9c97c0daecbfd74dd163c9cf3c7267d6d82e66f73ed16cf294ffeb",
+      "7fa5074768367df6393bcfdc25efa2d284bf1f83bf2fc2072ddd34243ba6e60e",
+      "71383e0eef6e721f7464a219de02d9241f38697389e21adbf6b462c2603479c0",
+      "79ef908551b8eec3c30bb589c2018390488d1991051064a5f978e7177dc42c11"
+    ]
+  },
+  {
+    "id": 130106,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 10,
+    "questionNumber": 22,
+    "sourceQuestionID": "75189711278",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711278_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711278_o1.png",
+      "images/pyq/rrc22_75189711278_o2.png",
+      "images/pyq/rrc22_75189711278_o3.png",
+      "images/pyq/rrc22_75189711278_o4.png"
+    ],
+    "pixelHashes": [
+      "64ce63db6af85178f42be569ea6a0c337c257e433fde6a7a77d02627fd4bd71e",
+      "f9c1dbea6a1a6c677c0ba82d1a64384f7e39ccff0654e1525a1194595d8841b7",
+      "e3e33ac771eb2cb4dcccef32627c29bc88dd94db8bb15859ac93d16d5db522d6",
+      "3420ca1035381e370017e57314638fa76171d6fe070bfdf2b3bc0b7571d7704a",
+      "b70833dfa790a1faf803993fb75925649331692fd6b31cb9df171c9ad8eec9f6"
+    ]
+  },
+  {
+    "id": 130107,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 19,
+    "questionNumber": 49,
+    "sourceQuestionID": "75189713840",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713840_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713840_o1.png",
+      "images/pyq/rrc22_75189713840_o2.png",
+      "images/pyq/rrc22_75189713840_o3.png",
+      "images/pyq/rrc22_75189713840_o4.png"
+    ],
+    "pixelHashes": [
+      "846d7a461b5fc9fd057c2dc2f92cb4275e7c848b476621ab2fbb9bf65e321f44",
+      "629c7a79aa49c5c05fab49a7d8fb6d21b3dfa1bc20ee44c2014a40723e275396",
+      "72908f9e584bc5a9d090e58489304c7313033ecf1ae1605f65a0c156668f69a0",
+      "2db72640152b7b2143245bb475d57923a35456026409edab260c8c11985bcd8c",
+      "360324472e4144f923ab36726ca02680c4a918261daccc7e9e857001652091a5"
+    ]
+  },
+  {
+    "id": 130108,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 21,
+    "questionNumber": 55,
+    "sourceQuestionID": "75189713774",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713774_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713774_o1.png",
+      "images/pyq/rrc22_75189713774_o2.png",
+      "images/pyq/rrc22_75189713774_o3.png",
+      "images/pyq/rrc22_75189713774_o4.png"
+    ],
+    "pixelHashes": [
+      "5087e44e7e5ae19b21e44d06d4e8864920528afc5ce9c6ac0f320bf7c7593e9b",
+      "235d08bdb586f7ef6680d052d076afbac51ac6fb8c0e0f706049d559320e2c5e",
+      "4fd048b1ae8c9de7023da667efba132012582d06eca8e6f04dc9c446a334b12c",
+      "2c4fe4daa2bdbb057d2b43514e0bdef449d025f77ac7922bcf601e6b6bf3bda9",
+      "3eeac09db7ad65c77bc4505fba7608bc1938ed838df67110ba69e499dfda660e"
+    ]
+  },
+  {
+    "id": 130109,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 23,
+    "questionNumber": 58,
+    "sourceQuestionID": "75189714100",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714100_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714100_o1.png",
+      "images/pyq/rrc22_75189714100_o2.png",
+      "images/pyq/rrc22_75189714100_o3.png",
+      "images/pyq/rrc22_75189714100_o4.png"
+    ],
+    "pixelHashes": [
+      "b464961168bc7437c41e5b4b4957acaca1113287a095d5254639466eb0b1bb11",
+      "5e52e28e6ac5c0cf222c9715d4840452fa3d20efa980ff6e485694a22c64a6c1",
+      "d05996c84b8bc3f0afa2e0a932ff020edcc099315298f6551202b12368069251",
+      "85d04287fdbd43974943d96fc8cb05a4f765397bf1f16108b05c9b70ff026687",
+      "3750b14ba8ea21ec483d0f3f6d6522bd3742d53e20ec35cf5d7c10286a74e1fe"
+    ]
+  },
+  {
+    "id": 130110,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 26,
+    "questionNumber": 68,
+    "sourceQuestionID": "75189711143",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711143_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711143_o1.png",
+      "images/pyq/rrc22_75189711143_o2.png",
+      "images/pyq/rrc22_75189711143_o3.png",
+      "images/pyq/rrc22_75189711143_o4.png"
+    ],
+    "pixelHashes": [
+      "ed0d06a6f9c7ee6f3ac4ff617c37348ddd232e729f33977ec1fb5d4ab98da5fd",
+      "561957db5cd87387a4b8e873d14ca277afc3b5a5ece47c0ac4d5d8bfcc972996",
+      "e0c558717bc34ae36227cfec99787f2acfcbdfb7c248ca05cc9536532d43f84e",
+      "61bfc0514275aa3288d88fa95474b6cf73e3ca78396f764fbd524eaa86777be2",
+      "6695fee43411557226c056a1d519541ba6c01c9f4edae0caeffb3a550cc923a0"
+    ]
+  },
+  {
+    "id": 130111,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 27,
+    "questionNumber": 72,
+    "sourceQuestionID": "75189711366",
+    "correctOption": 4,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189711366_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711366_o1.png",
+      "images/pyq/rrc22_75189711366_o2.png",
+      "images/pyq/rrc22_75189711366_o3.png",
+      "images/pyq/rrc22_75189711366_o4.png"
+    ],
+    "pixelHashes": [
+      "222f6f873034d0eb07680a8ad8bdc419fe1edd9a97f2d8847ed424ab01c90786",
+      "e219fd6e854782afb99c5d7c6ac53d31384a6c4b6d6f14de1f347475fc6835aa",
+      "367f4a8e6f71defe328a279a85585ab022edc3f62a62ae43375a7c7679aedf4a",
+      "f449817b607fb548a2755d41adddd6518a5f08d85afe2691baeee427bf62bfb1",
+      "f18d86e3a68031ac34cdae542cc5718f77613ef81be39f9887edd48d8980269d"
+    ]
+  },
+  {
+    "id": 130112,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S2.pdf",
+    "sourcePage": 28,
+    "questionNumber": 73,
+    "sourceQuestionID": "75189714104",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714104_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714104_o1.png",
+      "images/pyq/rrc22_75189714104_o2.png",
+      "images/pyq/rrc22_75189714104_o3.png",
+      "images/pyq/rrc22_75189714104_o4.png"
+    ],
+    "pixelHashes": [
+      "83d4ef05a187c6cdb01503f5e10f6521b59d3dc4b4c22c0566c987b2be341a8b",
+      "7e20763dca16952a1c5cda7e3cb6738fe1b09816bcd64ab9b1c587e034087ffd",
+      "9507201264905d64e8ddb21110ad2e74f40ba2515319076d12dcbabc38a5b7eb",
+      "cef944bfe0daf6cddf828fb528938bd7bc89871cad116bf3be8e927d2e5dad8c",
+      "196734a9a98ffed5d5b62820d0323fc55ae35941ce9c22cb6fc03f70cdf00ae3"
+    ]
+  },
+  {
+    "id": 130113,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 4,
+    "questionNumber": 6,
+    "sourceQuestionID": "75189713874",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713874_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713874_o1.png",
+      "images/pyq/rrc22_75189713874_o2.png",
+      "images/pyq/rrc22_75189713874_o3.png",
+      "images/pyq/rrc22_75189713874_o4.png"
+    ],
+    "pixelHashes": [
+      "8ca436e3b743f755ec43a3ace8e1f934d75975100be4144a0d0650fcbc029080",
+      "934d36f9b4d14ba3e0e8ee210349ed8e9ae79663a6012c2a7e41b6ca7bcdde3f",
+      "0cd4355d1d94cb1e55b2d937ce44478017cf5aa72a8cc3bed490030757f081f4",
+      "189ba655c35bb6e7dbef49a4af1b950bbdbad561c20992f3bb31c051a23d3888",
+      "77a68bbbdfca8126b86034d8ec9179af38cf7173e8ceaef674b2b4d3cc1c2fae"
+    ]
+  },
+  {
+    "id": 130114,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 7,
+    "questionNumber": 14,
+    "sourceQuestionID": "75189714504",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714504_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714504_o1.png",
+      "images/pyq/rrc22_75189714504_o2.png",
+      "images/pyq/rrc22_75189714504_o3.png",
+      "images/pyq/rrc22_75189714504_o4.png"
+    ],
+    "pixelHashes": [
+      "e4b9a93c14a5fdfa2fe40fa3a59f7bf969808d0de011374076359535b1d4f6c7",
+      "c03ef97d2e9e9fac3e775d4e4adabf825a68bc0ca6099ef523e0f4db3c7ccbd3",
+      "9ac1568d93b3975c7a9cc46f667729a9689d7c924393e80b62bf83c05c25b222",
+      "72ac4ead543a8484e766cc9e6dcf9ee834ec96a6a4f059f5f2f52972ec1f0bef",
+      "793d6bd2503a370dd42338bac3c47097735300415dbc74108ea05c115ceefc74"
+    ]
+  },
+  {
+    "id": 130115,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 9,
+    "questionNumber": 19,
+    "sourceQuestionID": "75189713812",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713812_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713812_o1.png",
+      "images/pyq/rrc22_75189713812_o2.png",
+      "images/pyq/rrc22_75189713812_o3.png",
+      "images/pyq/rrc22_75189713812_o4.png"
+    ],
+    "pixelHashes": [
+      "cf87e9942fe3915f765ce81bafe27995a96c981cd183ce8a38d5fae8b453c50d",
+      "79cfc267b0b6e57c8c72be1a76dd430c067681dc2a412038bc08cb94df7ee907",
+      "0742c1a9065c5b14eb2dde9bfb673aac2fead0705fd3a0c777c91d1cf9aab0fe",
+      "10abf37e65accf1b58b27159affae2d5a50a10fb0111227925da1018437b9cfb",
+      "81a3ed5123c68b944b6612cc4f069bc608e94ee0714347d31c8b9b134595c706"
+    ]
+  },
+  {
+    "id": 130116,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 16,
+    "questionNumber": 37,
+    "sourceQuestionID": "75189713785",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713785_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713785_o1.png",
+      "images/pyq/rrc22_75189713785_o2.png",
+      "images/pyq/rrc22_75189713785_o3.png",
+      "images/pyq/rrc22_75189713785_o4.png"
+    ],
+    "pixelHashes": [
+      "0d05d6d1a2a8ad2bde1e88e5e3ad51706ddfd834a8626e3b053668c77d7009a0",
+      "2bfa14ce15d0d32b8a40c0edcc4189ddb823d248849898777b99e9f11bab8e38",
+      "f95c0dd53a53dc71397cc5dc1e318ed2547d64053fe6342c322d769348a061c7",
+      "a50949d6126398431f81a298b1643e2995b87ecda0fd3ca41ddd1451bb8346d5",
+      "53a3068b7037738a7fa256799825cb92e166639b1d1d98dfba79a8ebae080fb8"
+    ]
+  },
+  {
+    "id": 130117,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 17,
+    "questionNumber": 41,
+    "sourceQuestionID": "75189711311",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711311_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711311_o1.png",
+      "images/pyq/rrc22_75189711311_o2.png",
+      "images/pyq/rrc22_75189711311_o3.png",
+      "images/pyq/rrc22_75189711311_o4.png"
+    ],
+    "pixelHashes": [
+      "6254c593de6d1419c4b5a5bc69781366947ac2b31faca62d8db2e9a1d211cdc0",
+      "a610d98f9b6c498c4ff0e67631360da880bff8cf66e60bd4ba9429ea87d77245",
+      "c481df33abe184bd6639851b24d93a0c616476c22a7fffa61f9d7a778c70a36f",
+      "896e1f9b0a277582a9c7d4d3cbe775a66f5ef741e3559ea58c0071539f653257",
+      "6119fd400eea9437841c0bcd59187ba45f895530794af2f360766c4f86246c37"
+    ]
+  },
+  {
+    "id": 130118,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 24,
+    "questionNumber": 61,
+    "sourceQuestionID": "75189714105",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189714105_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714105_o1.png",
+      "images/pyq/rrc22_75189714105_o2.png",
+      "images/pyq/rrc22_75189714105_o3.png",
+      "images/pyq/rrc22_75189714105_o4.png"
+    ],
+    "pixelHashes": [
+      "1f7b45f0418958e08561fed2393b1e79952217ec5e4c660deb90f97326ff9ac2",
+      "8b31904f4503a986240565271e12d46b59a1aad50980aacffe66db5557b1b37f",
+      "17c44c7ec6b6e41b0c886688aaa6df4840b03788a69b7421b04f8e518f88f000",
+      "a0f9036c53cad087f9ddf5100737bd157ab415b58abfafc7aadf457d1c9a116d",
+      "feb973bd53c79f6016b48f7e907e84e329351e72abb3f8913b738d4ea6af2f86"
+    ]
+  },
+  {
+    "id": 130119,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 33,
+    "questionNumber": 85,
+    "sourceQuestionID": "75189713764",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713764_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713764_o1.png",
+      "images/pyq/rrc22_75189713764_o2.png",
+      "images/pyq/rrc22_75189713764_o3.png",
+      "images/pyq/rrc22_75189713764_o4.png"
+    ],
+    "pixelHashes": [
+      "4555290561a3d301ffe1ccea47bf8fc12f9ef1038cb3ffa98779a560bad4fa59",
+      "d1933dd3d5d57f179b4e4d2d33a9f588778532481526c89ecc6134dc29f15ba6",
+      "ed7be6a487e1c98b752277de872cd2984aa7ace4d3edc86c4c9482c9b652fb37",
+      "3a00f13c47194bbd8e3983694bf7575ef88933d4998c46ff8ac6b76885b94758",
+      "62b5fd601203eef1fd55158733a5a6020a1f4222981dc7d4687127739489c889"
+    ]
+  },
+  {
+    "id": 130120,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 34,
+    "questionNumber": 89,
+    "sourceQuestionID": "75189713742",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713742_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713742_o1.png",
+      "images/pyq/rrc22_75189713742_o2.png",
+      "images/pyq/rrc22_75189713742_o3.png",
+      "images/pyq/rrc22_75189713742_o4.png"
+    ],
+    "pixelHashes": [
+      "f5721d806be49ff9f9811e7d25b6c6987f4a3f22be8a618ac211941cad0efb28",
+      "116776cda0e31fb9d2628520b117b91469638e947c80a6a6fd0586f8b88d4e67",
+      "85cef0a63571179a10d037f3f5731777ccc06fc4dc40dbb52477d2a99d787fb1",
+      "ac24b40f91e4202a383fcd36e1c38835ad31c0d314e696137e50e3a4d7569dda",
+      "62575788de6a56f3c33b324fb74b6948c4914049e30f120c095511cd2376d98e"
+    ]
+  },
+  {
+    "id": 130121,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-28-Sep-2022-S3.pdf",
+    "sourcePage": 35,
+    "questionNumber": 93,
+    "sourceQuestionID": "75189713866",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713866_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713866_o1.png",
+      "images/pyq/rrc22_75189713866_o2.png",
+      "images/pyq/rrc22_75189713866_o3.png",
+      "images/pyq/rrc22_75189713866_o4.png"
+    ],
+    "pixelHashes": [
+      "17dc333fd12543925423d4eec840b0a74241a7bfc9f9e8efaf4feb1acec87216",
+      "525ed6151af8d5b94a4dc1b4e2f97b4ec9681ce2cda43014bbaa9181d4189a7d",
+      "f95c0dd53a53dc71397cc5dc1e318ed2547d64053fe6342c322d769348a061c7",
+      "ef99957a45db13a6043fe920696b76a0aa687a03b8bb0143f238ba19add5e972",
+      "53a3068b7037738a7fa256799825cb92e166639b1d1d98dfba79a8ebae080fb8"
+    ]
+  },
+  {
+    "id": 130122,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 12,
+    "questionNumber": 31,
+    "sourceQuestionID": "75189713872",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713872_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713872_o1.png",
+      "images/pyq/rrc22_75189713872_o2.png",
+      "images/pyq/rrc22_75189713872_o3.png",
+      "images/pyq/rrc22_75189713872_o4.png"
+    ],
+    "pixelHashes": [
+      "235fcfb8875844c990e48e59e080d92e95f0a34e1b721da2e243cab40b73dd87",
+      "7a410f88e49c8413b7a67ffc88e2d4fdd692cbe65945785ed2b9196d32fb1943",
+      "e948a82488c7f8b7f199f81f946b2fde528f1f7d447815fe3f2348e018ff719d",
+      "65678b62bafd037e9b5ca3d9ded77cbbf979185a18c6ae7253de8ca6d5b5cf2f",
+      "87abbe523d89743c8aa9dac529047a5bbee54e85e93c0d5b91b730ab87567419"
+    ]
+  },
+  {
+    "id": 130123,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 14,
+    "questionNumber": 36,
+    "sourceQuestionID": "75189715098",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189715098_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715098_o1.png",
+      "images/pyq/rrc22_75189715098_o2.png",
+      "images/pyq/rrc22_75189715098_o3.png",
+      "images/pyq/rrc22_75189715098_o4.png"
+    ],
+    "pixelHashes": [
+      "a7bbb167a19025073c442f6c6bcd8aa5a83d3a2955095d74c9b21796adfdce10",
+      "f267c82a3d235cbbc3ff88e2a74231d2918e8191dab351a1935c3e3d763b520c",
+      "f082ba05a7757d8ca1ab664e1cac85d9ff68a86f794b029bb2c64e3b2f365bc8",
+      "53a9b3eecf773eb93d8c4e663b294873d15a5a361895ddb821fa6978ee024415",
+      "c721f5892b5b1ff731bc67b8205fdcec24c487f454498d76738ecb96f1a729d2"
+    ]
+  },
+  {
+    "id": 130124,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 15,
+    "questionNumber": 38,
+    "sourceQuestionID": "75189715101",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189715101_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715101_o1.png",
+      "images/pyq/rrc22_75189715101_o2.png",
+      "images/pyq/rrc22_75189715101_o3.png",
+      "images/pyq/rrc22_75189715101_o4.png"
+    ],
+    "pixelHashes": [
+      "e6806642414f99eff3e699f7941a383c18c479b67b8ef4476fd69fd7dc51488c",
+      "cefa060975dfe4fa3a6c3c8d0f6d8baa5ef2e2daa7630a46b61ceac87b845f57",
+      "9782cccabc21004e5cbfc769a3ff0b185ec43eecbeeef631976070242ed0df86",
+      "01d31dba107070e1b677397caf2352a6ee4a337a9ba5794767bfc1b6d5cc7df9",
+      "32c5e22b0c8c6e797824ca7a1b27757c6c89ceb85c1ae15a3f5c1a69ddb81871"
+    ]
+  },
+  {
+    "id": 130125,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 21,
+    "questionNumber": 56,
+    "sourceQuestionID": "7518979517",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979517_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979517_o1.png",
+      "images/pyq/rrc22_7518979517_o2.png",
+      "images/pyq/rrc22_7518979517_o3.png",
+      "images/pyq/rrc22_7518979517_o4.png"
+    ],
+    "pixelHashes": [
+      "84132554979a7fec34a263974badef4a2f1b6ecf99ac7e8f8e9ab283c7efa2bd",
+      "b647cb09c68542514109d96c22f1a8a8ef955a4f68fa201238641f7d3b0f783c",
+      "c1f24788e2a99ae7506fa6f19d9ffd98d8510eaf747246abf3feb32d2db59f7c",
+      "15369eaa2dd15040df774002ce7eb55e31c28beac0fd5cfd3b2be91661a9a96d",
+      "3d42206e34f45e5b1b915ab15773f5df7df4f3608f4a4b3f2e9a9068e04ce349"
+    ]
+  },
+  {
+    "id": 130126,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 26,
+    "questionNumber": 69,
+    "sourceQuestionID": "75189713888",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713888_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713888_o1.png",
+      "images/pyq/rrc22_75189713888_o2.png",
+      "images/pyq/rrc22_75189713888_o3.png",
+      "images/pyq/rrc22_75189713888_o4.png"
+    ],
+    "pixelHashes": [
+      "96847e5c2fca18d9727827bfad084f042fa68e7c2fd4296e20a7ffdbf31758d1",
+      "12c032c46cbeb92b33fddc3ade45e07c5f9e0437ebf3ea5db6698fd83cd76e59",
+      "788b2f7c905e74bcadf4816a5e4caabf83042c787f282c6b709280188a18a11a",
+      "6b4f4f652d00738b1c29bfe2e12a2b4ed8f464e7fd78056714c2136198f5c215",
+      "270e74a6687383a9f976b910ad07dc6688d180ef5a603f751adb8b14e40bb4d6"
+    ]
+  },
+  {
+    "id": 130127,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 34,
+    "questionNumber": 89,
+    "sourceQuestionID": "75189714505",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714505_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714505_o1.png",
+      "images/pyq/rrc22_75189714505_o2.png",
+      "images/pyq/rrc22_75189714505_o3.png",
+      "images/pyq/rrc22_75189714505_o4.png"
+    ],
+    "pixelHashes": [
+      "a6f15011b7ff8da1c0578a01d06d61038d925770d7c1c9bf1fa7e9ccd9c732bc",
+      "ce87d83cdd2f1ad71ec7d51f910c333c73cee500c5e2e4fab32aa630df658f62",
+      "6510d99e7be417399c50ed8075e631f6f7517e80b39eac3ed190b3f6e797135c",
+      "83aca9aca1addd3ce4c31e674b7b8cddc7dd1ae84f6a4f2b8a7afe9b337ce2fb",
+      "7bce3fbed455241e4aa693ed8b5cba7b6dc679dfe7391ca1a93c3c6aab6f9a63"
+    ]
+  },
+  {
+    "id": 130128,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 35,
+    "questionNumber": 90,
+    "sourceQuestionID": "75189713803",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713803_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713803_o1.png",
+      "images/pyq/rrc22_75189713803_o2.png",
+      "images/pyq/rrc22_75189713803_o3.png",
+      "images/pyq/rrc22_75189713803_o4.png"
+    ],
+    "pixelHashes": [
+      "2e22ba0cfddb4327c5486d675c015e46a89e4a8009bf4162dc996e9dc110350a",
+      "0cf8f872aac26f41db126830bcd8f448a2cef43dabffb5909a257c3b812cdbdd",
+      "74ffa8e94fde3231dd4f29db982c304fbc01d8cd2ee207355463fb7bbebf4cc3",
+      "8d0fd2b3f92eee178287f55c4b19f6f9cb03152dae47049179e1d835b04b1c37",
+      "7e6dc8bbf8fa06e6aa9aee6023ef99e5d30b11f6b66fa7a848e42caf85c8ef2c"
+    ]
+  },
+  {
+    "id": 130129,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S1.pdf",
+    "sourcePage": 38,
+    "questionNumber": 99,
+    "sourceQuestionID": "75189713827",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713827_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713827_o1.png",
+      "images/pyq/rrc22_75189713827_o2.png",
+      "images/pyq/rrc22_75189713827_o3.png",
+      "images/pyq/rrc22_75189713827_o4.png"
+    ],
+    "pixelHashes": [
+      "6155169657e2d278c5994ff750eed1223e8b18461c005aaa403f643ff530ffb0",
+      "0f46dd82f961c5b130229e53b5a0fa3e5cd513d1d341b27ec090dc12d1e37c14",
+      "b6d2f7f9c8319914472ab6e45da88c188b82fb8a7a2c7f6445379a900c093d06",
+      "5f297619822cb77dca6dfd485eff523cccc780c47fb03113f9011e436cc4c49e",
+      "61084cb137e35ef028b62f846d49fa5b30af3cc2e74996f40a3e67832532b92e"
+    ]
+  },
+  {
+    "id": 130130,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 4,
+    "questionNumber": 3,
+    "sourceQuestionID": "75189713786",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713786_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713786_o1.png",
+      "images/pyq/rrc22_75189713786_o2.png",
+      "images/pyq/rrc22_75189713786_o3.png",
+      "images/pyq/rrc22_75189713786_o4.png"
+    ],
+    "pixelHashes": [
+      "474a70d50877d873ce19119c483ed98102d2c7adc7ebc24e75bdee98cc69219b",
+      "179dae4c495e8fb477c48eb921397bde917665b58812531381b3b48fc22a48c6",
+      "0623a2f34a1bb76da4dfe7c1a96db6a13c1c60324b3d9f1d861393d6901ab814",
+      "2cc836eacccf385189395bb6df78addd62ea214a3946321886641d6446c04a8c",
+      "a6021281edb4cef1776285a985847c2026bb45248442c06c9b3af087ba9b6cf3"
+    ]
+  },
+  {
+    "id": 130131,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 11,
+    "questionNumber": 22,
+    "sourceQuestionID": "7518979495",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979495_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979495_o1.png",
+      "images/pyq/rrc22_7518979495_o2.png",
+      "images/pyq/rrc22_7518979495_o3.png",
+      "images/pyq/rrc22_7518979495_o4.png"
+    ],
+    "pixelHashes": [
+      "5b9ea33d524b1c9ff5fc8a07349f7f0b06bce38540f86e79a3a66409b8b80691",
+      "e927e1d344033f78f371615f191e242967053a09152aee2de634f2792510dea8",
+      "c60fa762dcd6dd75dc525e28078c85a2f9ab77fb2278a8c08267ea92f294d40d",
+      "2fb9dc3c31e5442857a66dfa0a13f9f4302fd4ab1eaaeb466550e3fb74d590d9",
+      "b04e76e085621f80aee594a1cf476170d6ace3384ef72c6d412fcd13b601086f"
+    ]
+  },
+  {
+    "id": 130132,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 12,
+    "questionNumber": 25,
+    "sourceQuestionID": "7518979520",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518979520_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_7518979520_o1.png",
+      "images/pyq/rrc22_7518979520_o2.png",
+      "images/pyq/rrc22_7518979520_o3.png",
+      "images/pyq/rrc22_7518979520_o4.png"
+    ],
+    "pixelHashes": [
+      "e0958871bd623d8d66be163bbaabc0df8b69a8a8bb923c72fa7282f78c62a9b5",
+      "77591b18d886b8d4b748d2ac94dd9bcbdd0ba6ef9ad84488940cef25b4d25ce8",
+      "b37239d64c49c8159953e2b5872d99e4d8a08c733241241dde6056151c309c6b",
+      "03104b1bdabade41990712b399df550bd6f09e2d9259adb1c7702f1f72661d1f",
+      "578821661bb8aa22c10b3864f6d399f6c7266ff7f5a0ca9a6586f5070a4f9386"
+    ]
+  },
+  {
+    "id": 130133,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 15,
+    "questionNumber": 33,
+    "sourceQuestionID": "75189712665",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189712665_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712665_o1.png",
+      "images/pyq/rrc22_75189712665_o2.png",
+      "images/pyq/rrc22_75189712665_o3.png",
+      "images/pyq/rrc22_75189712665_o4.png"
+    ],
+    "pixelHashes": [
+      "3c185f75248aa14e2ebd7334fb5a5b9a1cdfff78918fb9ddcbe137364e70bebd",
+      "435bd93de1e151137f56d7f7a6bdc7f779c2d0786e5512a4005db318ed5c62c7",
+      "a036e3e2f2aacda171ac372998ffd186c472cdeb66ea3f861a3278ff7e2f3c51",
+      "d982491d2f47622b3cb5e32d1b094b879b82d916bbcf65bc7027aaef6bf8297a",
+      "8527294e475a38607feb03fae7157906423e810df5defe38b89bce8c7f6df44a"
+    ]
+  },
+  {
+    "id": 130134,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 16,
+    "questionNumber": 36,
+    "sourceQuestionID": "75189714108",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189714108_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714108_o1.png",
+      "images/pyq/rrc22_75189714108_o2.png",
+      "images/pyq/rrc22_75189714108_o3.png",
+      "images/pyq/rrc22_75189714108_o4.png"
+    ],
+    "pixelHashes": [
+      "df9e9186e6fa32b28c49eb07a5a35af047673e9e206ed1b0ec9475baf8190cec",
+      "b42691b235487a709ce2b996bc7eeeb4dc9046939e6a64a360ca03517d9d4a81",
+      "e507252fbe4f76622ee82bd8eb2bf83b476ad116b0b9a28280a97d13fed535fb",
+      "d222ced13318294ba43233916e381a6661c5b1cef71c9fc8504e0e650ce50b73",
+      "4183c1dc64a9d2e5d66e35fce9cc9db2dc5bca50d4c4b3f067c7d2570f67cf9f"
+    ]
+  },
+  {
+    "id": 130135,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 22,
+    "questionNumber": 52,
+    "sourceQuestionID": "75189713869",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713869_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713869_o1.png",
+      "images/pyq/rrc22_75189713869_o2.png",
+      "images/pyq/rrc22_75189713869_o3.png",
+      "images/pyq/rrc22_75189713869_o4.png"
+    ],
+    "pixelHashes": [
+      "bf2de20a249b444ba31b30d7cf01ee5e00d921ab591b3cc49fc4bfaa6e47bfa1",
+      "1de5fe6bab33ae32e89f9324db82ff1f6fa16dfff5d3d4db3fc29b3b75fa8385",
+      "de689c2c47c21070793bd5ec1b1554e05081c1efd66d35d46e76491c87bf1b97",
+      "8be559b3e96e703a3390f2c97c60a19843b6478389ce274ba13103b02d8707a7",
+      "60edfc0be76d32dde0c950021285d9963c2656f001ce551b392802a7e1ef4587"
+    ]
+  },
+  {
+    "id": 130136,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 29,
+    "questionNumber": 73,
+    "sourceQuestionID": "7518976616",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_7518976616_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_7518976616_o1.png",
+      "images/pyq/rrc22_7518976616_o2.png",
+      "images/pyq/rrc22_7518976616_o3.png",
+      "images/pyq/rrc22_7518976616_o4.png"
+    ],
+    "pixelHashes": [
+      "763e5423a831c64da4c221b69f05024aa6a13828b2c2f4f5872106ee084fcd90",
+      "430b7df9264c3194484b6d274990a9d7f666fe945b7c47877c2f9fa533dcb63a",
+      "1351fca5e4560e0615822d11bb83b8625f372526dace80a5b9b6b21dfd59eaf4",
+      "98c8d406d2e33925d96089de521de5d77803fc6031be9872d7b39b5d517e8e6c",
+      "71d2c088123001c9da3f22ce3c4bd2e0b3689406884dc683fd0b3be555edf5c3"
+    ]
+  },
+  {
+    "id": 130137,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S2.pdf",
+    "sourcePage": 38,
+    "questionNumber": 95,
+    "sourceQuestionID": "75189714097",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714097_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714097_o1.png",
+      "images/pyq/rrc22_75189714097_o2.png",
+      "images/pyq/rrc22_75189714097_o3.png",
+      "images/pyq/rrc22_75189714097_o4.png"
+    ],
+    "pixelHashes": [
+      "939e84cbe8dbc22e006301ecb8bf918fbd9e0c1794d42622279286e34163e7be",
+      "844551d79ca832d83b87d73ee0b132c9ca138358c3597c873a0fe70f9e5e2c03",
+      "2a0c979d2cd61ae462527b7c876715d2f7d3c2793bf1656afec1a82a92babc9f",
+      "ba429ad3ab87307f3880c7ad270c62abd7d7dab6b434d9a0cb7a4b1752947133",
+      "bb5ad319275b4ef6cfa7489843cec44ce318a4e094b0b689205d8dc98a83aa44"
+    ]
+  },
+  {
+    "id": 130138,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 3,
+    "questionNumber": 4,
+    "sourceQuestionID": "75189713860",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713860_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713860_o1.png",
+      "images/pyq/rrc22_75189713860_o2.png",
+      "images/pyq/rrc22_75189713860_o3.png",
+      "images/pyq/rrc22_75189713860_o4.png"
+    ],
+    "pixelHashes": [
+      "877f64cd09b169ebacad85fc336bea88cc5be1ca5c4b900c552e7329231594ae",
+      "7bd878d5c1bb885c4438dbd1fb482c1686133881eaffa19603c7d16f2ff64aef",
+      "c13bae6d605fe851334f99be858982ff8a9140d38d8a642ab3f871ed438352fd",
+      "c46cd0d5ddaef4c2412988cca03504accf14cc51cef429bc2afef70c0aacb038",
+      "429107f0dbd04bd11ce617703f944f1433bce1cf2166cff86277bd0bdd99b765"
+    ]
+  },
+  {
+    "id": 130139,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 13,
+    "questionNumber": 30,
+    "sourceQuestionID": "75189713813",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713813_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713813_o1.png",
+      "images/pyq/rrc22_75189713813_o2.png",
+      "images/pyq/rrc22_75189713813_o3.png",
+      "images/pyq/rrc22_75189713813_o4.png"
+    ],
+    "pixelHashes": [
+      "79efeb35fdae1d3be21244f170f2a8bae1b984eac3a23acbb8eb69115887c764",
+      "c2b201741c701e8d192e15f747a06e87c20d81a57a784c1c8d1a7e4b993ba376",
+      "3990e8ce73dbd819307d720492487815caa01dfa14d77cd0fb38d14bb165a971",
+      "ffdf60a15e30001ae6b75749d62e361980b936705047e3c91aef80ced63f68df",
+      "816a9628c943696fcefd46720569db9f609c7a616713143347574c9025c521aa"
+    ]
+  },
+  {
+    "id": 130140,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 15,
+    "questionNumber": 37,
+    "sourceQuestionID": "75189713746",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713746_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713746_o1.png",
+      "images/pyq/rrc22_75189713746_o2.png",
+      "images/pyq/rrc22_75189713746_o3.png",
+      "images/pyq/rrc22_75189713746_o4.png"
+    ],
+    "pixelHashes": [
+      "7c306bca4a5c478c1e68a6e7b1e2e1310c6059d0b9a0d644ce3fc71672f3cfba",
+      "9d527b0bbac61d50ee2f0d9bd649eae13c86a430778424b58b487a9590bba3d2",
+      "5f29bf2941463626fdb61a21bdc844a19c714117fb5cf51666d2f7806744dbf9",
+      "851341d2cc5d693a0bb10381789306830b8b32584741dc245bf60d1b48f07e84",
+      "1b3383303128a3804d5cc41f3396f4050cf3e60f695cbbb11715417107f3eb59"
+    ]
+  },
+  {
+    "id": 130141,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 16,
+    "questionNumber": 39,
+    "sourceQuestionID": "75189714507",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714507_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714507_o1.png",
+      "images/pyq/rrc22_75189714507_o2.png",
+      "images/pyq/rrc22_75189714507_o3.png",
+      "images/pyq/rrc22_75189714507_o4.png"
+    ],
+    "pixelHashes": [
+      "6373014ce8e7f5081a84339410308335ca8b9848b49eb9cb50da7a2bb7d8cdcb",
+      "899c685eca5d009ade93ef70d7ef8451bba393246140c96a3aa6fd5bb55feadb",
+      "bf8174241fe32bb07feedf7a0f7cf3a0993e110d04c7291b8c5c09f4eb0da75a",
+      "bc26b1c2a727249db70960c4d32204b0207ac60ffbac51871b308afcaa98d8af",
+      "bb255f8844054679bb09ebec1fa6641677cb3535589d81a7364ac2517c79c332"
+    ]
+  },
+  {
+    "id": 130142,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 16,
+    "questionNumber": 40,
+    "sourceQuestionID": "75189713775",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713775_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713775_o1.png",
+      "images/pyq/rrc22_75189713775_o2.png",
+      "images/pyq/rrc22_75189713775_o3.png",
+      "images/pyq/rrc22_75189713775_o4.png"
+    ],
+    "pixelHashes": [
+      "72880444dfea745afabe72b32a00c44bc33004acf6773d8a744ea27229cd0855",
+      "b1671d8bcd8a939d45e4f8fcac5e9c6a83ea553a3a9e11728886b60850c6e3f3",
+      "5e024d033c47e649876c3e7de957a585fbda8a0114e3f5cac32153a538dc2d26",
+      "b5ad51d02cb83c0472c4407e9fb0dae37e6de303514ce6172a60a8f6c46c69ae",
+      "6bd812459ee70df8ff55189fe7a9fec46889a7c5f788d839ab83dc5fbd1eb112"
+    ]
+  },
+  {
+    "id": 130143,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 20,
+    "questionNumber": 49,
+    "sourceQuestionID": "75189711294",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711294_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711294_o1.png",
+      "images/pyq/rrc22_75189711294_o2.png",
+      "images/pyq/rrc22_75189711294_o3.png",
+      "images/pyq/rrc22_75189711294_o4.png"
+    ],
+    "pixelHashes": [
+      "1a10d1622f6378034a626027d481f127c32aec45839f19a25166f18774624c8c",
+      "d1ca3734d866335a5cb7c32d4af620a11a2d1662b0bfe53842f95ce34c42eb14",
+      "930a70c531a13b41234e6f10026ddf272805d744caef8833a7705ec888f38bd6",
+      "9478bde20ed7aed4b094b758a7e8700fe6272f4326a2749b66f6669b43f5d6a3",
+      "a13e1be3537068367517508952e8c514c9d5b4b317074c21a8afc77b0882db87"
+    ]
+  },
+  {
+    "id": 130144,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 23,
+    "questionNumber": 58,
+    "sourceQuestionID": "75189711373",
+    "correctOption": 4,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189711373_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711373_o1.png",
+      "images/pyq/rrc22_75189711373_o2.png",
+      "images/pyq/rrc22_75189711373_o3.png",
+      "images/pyq/rrc22_75189711373_o4.png"
+    ],
+    "pixelHashes": [
+      "3b4c4fbc8503788fda3dc9d2d93bb2948d5e0dbc412bc29563ba634e73dab239",
+      "335d6a749ba6d573ee6c62f2a0d9e729bd4b22ce4f3a033b47bf35b6552c724e",
+      "dd3462d2a6b929fcc5542f725d65feb2a5082ca22dfc64fbdcaaee18ce707e1a",
+      "50e27eb7e8694e6b25d27feb9e1291561a5d9966268fb620709eb213a7a2de2a",
+      "fe13a6c0ad9dcd417cf3780eb1d62ef85751af69301578a2709640ee256b5511"
+    ]
+  },
+  {
+    "id": 130145,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 25,
+    "questionNumber": 66,
+    "sourceQuestionID": "75189713802",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713802_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713802_o1.png",
+      "images/pyq/rrc22_75189713802_o2.png",
+      "images/pyq/rrc22_75189713802_o3.png",
+      "images/pyq/rrc22_75189713802_o4.png"
+    ],
+    "pixelHashes": [
+      "edb5a031bdf537de94482e44b36b4c1fe3922f5f5af8ea4efed468f08c9b7196",
+      "ea699759292e01e50ff78e8990e70895fbea03c07dccfb18b78ff5e6c96a8fdf",
+      "1d3d01ac1fa928aa458fdb3830fde9f7914f8d943b41df6d641c6b2090a2861f",
+      "983068db920407a6716ba8aceee9ef3411f8e43a354c6bfe00874947c1c3dfb7",
+      "682322779b3095f3f4cfec4b575731904e4be24c51f23403469cc053878608d1"
+    ]
+  },
+  {
+    "id": 130146,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-29-Sep-2022-S3.pdf",
+    "sourcePage": 32,
+    "questionNumber": 84,
+    "sourceQuestionID": "75189712209",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712209_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712209_o1.png",
+      "images/pyq/rrc22_75189712209_o2.png",
+      "images/pyq/rrc22_75189712209_o3.png",
+      "images/pyq/rrc22_75189712209_o4.png"
+    ],
+    "pixelHashes": [
+      "d8d35279816791563f50638bb4dac8320485bfef3f1e0a764e90257462000712",
+      "cf0ffd61943bd5f8f8679aba5e1cb9f9e3ad3c7ed749f8297a3177f173636564",
+      "4f8a01ed7bb54e7a868517cd31af243558d92a3fbc8af068e9e31b3476868877",
+      "4c52d38066e3223d1e86bf9fdefa88db07c56ea56cf521c51829ab79d0eb6b89",
+      "aa9d4cc7421b4d8aee6cc6a2252a5b8e92324effe43e8a7730b076f54f4f5731"
+    ]
+  },
+  {
+    "id": 130147,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 5,
+    "questionNumber": 11,
+    "sourceQuestionID": "75189713805",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713805_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713805_o1.png",
+      "images/pyq/rrc22_75189713805_o2.png",
+      "images/pyq/rrc22_75189713805_o3.png",
+      "images/pyq/rrc22_75189713805_o4.png"
+    ],
+    "pixelHashes": [
+      "a9cb3a83f9f8d0f4cd4d1a9bc8606bc246756c88178ec18016c5cd7e9c1bd5c9",
+      "9a6de7777674d31af86f3a939813b20a07435de16403dd63d07f0012807ca150",
+      "1ef54cb562f74e41cc0d57ec03e4a0ae290e824cc23bbf11c2b1e8be11965fd8",
+      "0780afeabe8592a2d93a8340139f04e92e73136c3a6f4e13a56c332a9eabf46b",
+      "e44809ce7bfa2a9ee0615903a1a6117a3bf03b00b424e2de8e851c9508d5ceba"
+    ]
+  },
+  {
+    "id": 130148,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 13,
+    "questionNumber": 32,
+    "sourceQuestionID": "75189714081",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714081_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714081_o1.png",
+      "images/pyq/rrc22_75189714081_o2.png",
+      "images/pyq/rrc22_75189714081_o3.png",
+      "images/pyq/rrc22_75189714081_o4.png"
+    ],
+    "pixelHashes": [
+      "4d01c5f0f38bf89628c5d50c983543faf7359f074e1d7a977d728e9f7c48267f",
+      "9e127792cc1c3591d821be9cbda5c5381a8cb1ba31d735bd3586fd91e18d69cb",
+      "cdab3677140e1576e5c2ad18d7f75a33d692eb2344ea39d0b7eddb80725bd045",
+      "10038c1a3664b5e41beeb8ee80cc8fa54fd80c4e32eaafc867912100c87b0105",
+      "b851ade0aadf351ce342cdb875d9dc2c31e1514918a7ecac6d2f538615cf838a"
+    ]
+  },
+  {
+    "id": 130149,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 17,
+    "questionNumber": 43,
+    "sourceQuestionID": "75189713883",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713883_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713883_o1.png",
+      "images/pyq/rrc22_75189713883_o2.png",
+      "images/pyq/rrc22_75189713883_o3.png",
+      "images/pyq/rrc22_75189713883_o4.png"
+    ],
+    "pixelHashes": [
+      "52e1e6666083cbf2d63184527fb7e3a4dbf0ae00580034f162f55ac906785bc5",
+      "662e57b597ed0f356ecd08fa21355a53396bb7071de3690fdb426dc8926e7f71",
+      "c97ebe6101c329abaa70a57e2215814f8202db3bffeda2870acb3c58dff4568e",
+      "5bf11818889a3535eb341bccc4413cf86fc288a4ae757422a86d990ae5368ffc",
+      "9780505155083d83f87907c2443acac703edde0fb84c7a04f5d98e12c41432b8"
+    ]
+  },
+  {
+    "id": 130150,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 19,
+    "questionNumber": 46,
+    "sourceQuestionID": "75189711301",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711301_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711301_o1.png",
+      "images/pyq/rrc22_75189711301_o2.png",
+      "images/pyq/rrc22_75189711301_o3.png",
+      "images/pyq/rrc22_75189711301_o4.png"
+    ],
+    "pixelHashes": [
+      "2f8674c97641cbdbf6a0834ce62be8cbc5189e41da28d6c57865923658708f6a",
+      "27e84e3e034d67f35ae16d11e0cec88ac8ad146ba656cc9af9cd5a99ebe84759",
+      "0d94d5f8efa443d540d3f1219d388bd941aa8702dc45e15c87cf5df3fd73a812",
+      "600bb8b167fa81cd63b9b1e31e1f5ba9d876741bd4793a8e0c712e1536bc78c3",
+      "c8f86fc6047c5bd82348a2e61ba1f9c43ee02a5d05bf4d3ed68e700e28e55cc0"
+    ]
+  },
+  {
+    "id": 130151,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 23,
+    "questionNumber": 57,
+    "sourceQuestionID": "75189713886",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713886_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713886_o1.png",
+      "images/pyq/rrc22_75189713886_o2.png",
+      "images/pyq/rrc22_75189713886_o3.png",
+      "images/pyq/rrc22_75189713886_o4.png"
+    ],
+    "pixelHashes": [
+      "3a467b004eaf025a7036e501f1bbb98a421cb33a14911456a2bad44a95b32cdc",
+      "deacd120b927a7c22049bdfe71677b6bd269574be449a697e34eb1e871759ab6",
+      "fab958354faf6145af8da0fdf5adf049c877b9c111831a8434de5e0457d4873c",
+      "4ee50f319ae9e8d023af1a660a7b3c52deff730edd9172f6c3688d8a694bf152",
+      "99550c2dc9b1f58097dc38c91e7f9c77a0906a8f4425ce6bcaa7dad8f51e5d26"
+    ]
+  },
+  {
+    "id": 130152,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 30,
+    "questionNumber": 76,
+    "sourceQuestionID": "75189713842",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713842_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713842_o1.png",
+      "images/pyq/rrc22_75189713842_o2.png",
+      "images/pyq/rrc22_75189713842_o3.png",
+      "images/pyq/rrc22_75189713842_o4.png"
+    ],
+    "pixelHashes": [
+      "b652cff0b374cd1fbee3b6910fe4f87b650ff54b252cc27e1a64e179c1305107",
+      "5cff50b93a6b37e05a518325ccee0261163aabf2cf9165c914e35ec79df90379",
+      "a357508fcd1cb5923378887edbd4b10d1cdc6e9a47f31f0dda533b62400503bf",
+      "56524ff172185128cfa8b227be5acc4134fdab9b8e6d6a77aa5456a885e78f7e",
+      "8d832f265ca9c593d4c2a9e4ce770fdddbb27e8829336f8e7b0e7e1f301026cb"
+    ]
+  },
+  {
+    "id": 130153,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 31,
+    "questionNumber": 78,
+    "sourceQuestionID": "75189713767",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713767_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713767_o1.png",
+      "images/pyq/rrc22_75189713767_o2.png",
+      "images/pyq/rrc22_75189713767_o3.png",
+      "images/pyq/rrc22_75189713767_o4.png"
+    ],
+    "pixelHashes": [
+      "557941e7717f1655f892e0e8faa92e0b36fb86e7ca4c301ce47edae8a44b92ce",
+      "08724080994728a2dddb5564bcdd58e53528bd58c95f83b36462570b97125c86",
+      "0a18982528cf8db736293455e37ee41c46ed63b03c12eebac300ac13535743b8",
+      "27e384cf42b67ae092fb7dcf2480154195c70829c0ad900340eafaea2c359230",
+      "106d16f1fe5844ee259ffb006b75cb476439db18e764df23c876f099d2f7cbc4"
+    ]
+  },
+  {
+    "id": 130154,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S1.pdf",
+    "sourcePage": 39,
+    "questionNumber": 98,
+    "sourceQuestionID": "75189713748",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713748_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713748_o1.png",
+      "images/pyq/rrc22_75189713748_o2.png",
+      "images/pyq/rrc22_75189713748_o3.png",
+      "images/pyq/rrc22_75189713748_o4.png"
+    ],
+    "pixelHashes": [
+      "c22486c8a52c987f5c91fd2b612079db73bba36085974dc87996c3919d989334",
+      "8edd170e586db457537f0e05f9a322307640a42675f1e763d032f50a295386c5",
+      "de8bcde3f1058ac3be7c944902da9081cba7019695c89efb7f671e5f44b0d1ce",
+      "c33318e67fa43716d7ca5767a80af3d00308ee337334972b492ea837e451c331",
+      "dc8446b1670ad7a1f1750438070d8a67296223f97fc7224ea691c4650ada8de4"
+    ]
+  },
+  {
+    "id": 130155,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 3,
+    "questionNumber": 4,
+    "sourceQuestionID": "75189715086",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189715086_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715086_o1.png",
+      "images/pyq/rrc22_75189715086_o2.png",
+      "images/pyq/rrc22_75189715086_o3.png",
+      "images/pyq/rrc22_75189715086_o4.png"
+    ],
+    "pixelHashes": [
+      "31f932e0521f85a2f53349c7ba7ab35cc225ce08de3e4b2cb9a566e475a9fc14",
+      "38c3ee84570fcc988d2fe0969aa70675b6e6eaa4b40f5b6185ade4c443910a07",
+      "bc54b136f73d0da0d30aa9bb826f88c1ecf8dfa6a00ea0ee0ef45bd1d6e4f319",
+      "2433c530867008553b25b3a93f33dfaa3741fab5914f25661415ea0f6486fbf1",
+      "4ed0bd3ad5414d7600c61df0d67231eaca10c1ca5106c30e1cb3eae35a318198"
+    ]
+  },
+  {
+    "id": 130156,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 4,
+    "questionNumber": 5,
+    "sourceQuestionID": "75189713771",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189713771_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713771_o1.png",
+      "images/pyq/rrc22_75189713771_o2.png",
+      "images/pyq/rrc22_75189713771_o3.png",
+      "images/pyq/rrc22_75189713771_o4.png"
+    ],
+    "pixelHashes": [
+      "8b3bbc96040b25ce3fec6153246123d54cbf3c0f71a0575215e0c1e58319b3f1",
+      "eca803bdfc7576c94a8bfc62f9d0ce5a6dddff5ce03273ec698346eb32a8c0d8",
+      "372a6a0155039011fbfe4c9e3526209600f205f5dfea768e2ae2b1b150fae24c",
+      "dccfda67583dffac596f0a0fd27afee9e74b9b16a853ec6e1735d57763d3113e",
+      "e63a5d2bd36b8f4813947efa073c802f41c9002b81a4ad36690642a0c4be9841"
+    ]
+  },
+  {
+    "id": 130157,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 8,
+    "questionNumber": 16,
+    "sourceQuestionID": "75189713828",
+    "correctOption": 3,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713828_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713828_o1.png",
+      "images/pyq/rrc22_75189713828_o2.png",
+      "images/pyq/rrc22_75189713828_o3.png",
+      "images/pyq/rrc22_75189713828_o4.png"
+    ],
+    "pixelHashes": [
+      "decf1d9594c42886bd10d2e5aba9803673377a0df2efaf2ef4bb99eb36ff8dff",
+      "56fde2bfda0af39a60714096564f240460f1197fca5dd9f5dab8191c7ebe2320",
+      "54fe92fdc45663fc3be57c1a467e1577fe6b7ee2ea5342d725530c81ab7c360b",
+      "190db4a53cee1399e944d5e19030aff67f8f8ee39a46f079c6c90ad7fa7b92d6",
+      "6b7a7d70053c6bb55910ea21566723c28298f665c223d0a3fecfb34b2dfbb2f5"
+    ]
+  },
+  {
+    "id": 130158,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 18,
+    "questionNumber": 43,
+    "sourceQuestionID": "75189713897",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189713897_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713897_o1.png",
+      "images/pyq/rrc22_75189713897_o2.png",
+      "images/pyq/rrc22_75189713897_o3.png",
+      "images/pyq/rrc22_75189713897_o4.png"
+    ],
+    "pixelHashes": [
+      "d2347cccadf0a63f0425877198a8f40c30dc3827d651cd4d4f05d153da8038c5",
+      "7c160ba2488a7d6a8766e18439dc30d1a96da1a3f1667bab6693db89ff35c46a",
+      "a9e0e11337eb6953a50082ef8ae044b60e9581509c94646c1ab7f7d3d8f694e9",
+      "668a0cca1ebfb63b46ed6e2bfe3e2d3ddafa74764417d0e99d0aaf72ca75797a",
+      "dfd95cc09302ef932b00681ac124b7625f37db1e96658c226ef2b2d77ef62f48"
+    ]
+  },
+  {
+    "id": 130159,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 24,
+    "questionNumber": 59,
+    "sourceQuestionID": "75189714106",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189714106_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714106_o1.png",
+      "images/pyq/rrc22_75189714106_o2.png",
+      "images/pyq/rrc22_75189714106_o3.png",
+      "images/pyq/rrc22_75189714106_o4.png"
+    ],
+    "pixelHashes": [
+      "b663d5a1c442792d513f798553efae8b3b96500d96ad7021ef6efd68b5f8f3d0",
+      "3b108227eb8505b8e1717ac44639d3a1bf1d8e7faf87fdf85796786d8f4bc0ee",
+      "fd71574671705ab04df29ef721c762007b47465667dba79a606f4aac2a067dc7",
+      "27bda8bd8bec8f06e24d002476579208a1a9bc1d0cf73d1cb12d6d22b23744a8",
+      "ad747404610d57c1c760d8266148479e70e079f6f5278dafd57abb1a7e2b8ad9"
+    ]
+  },
+  {
+    "id": 130160,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 33,
+    "questionNumber": 84,
+    "sourceQuestionID": "75189711281",
+    "correctOption": 2,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711281_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711281_o1.png",
+      "images/pyq/rrc22_75189711281_o2.png",
+      "images/pyq/rrc22_75189711281_o3.png",
+      "images/pyq/rrc22_75189711281_o4.png"
+    ],
+    "pixelHashes": [
+      "4c7f150585eec6212f9cdea90a7540c2fdacac4cc17bf1c6871cf7e5b066b57e",
+      "63285d65f8034495e184cdd69318fed7dc9139783dcf81087fb7fe9e9b03fed6",
+      "4f50bc50c191daf73c4628c9a8b5ab79c7eb1c82b1c361f4d5d487fd820e0721",
+      "69daab906ac753b8cd919ac082a902dc4ec24c7a59f72659a6223e8031fd28ed",
+      "1ac502d44b594b379890c63896462d9e1fc16babbdf39ce14262fcbc9b173857"
+    ]
+  },
+  {
+    "id": 130161,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 34,
+    "questionNumber": 87,
+    "sourceQuestionID": "75189714093",
+    "correctOption": 2,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189714093_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714093_o1.png",
+      "images/pyq/rrc22_75189714093_o2.png",
+      "images/pyq/rrc22_75189714093_o3.png",
+      "images/pyq/rrc22_75189714093_o4.png"
+    ],
+    "pixelHashes": [
+      "ebcf6c80b5234b0911f74fe79d1f9f1ef725aacff034028d3907c22a75331c17",
+      "d9ef1fc3394d96e256d799ea388e9e02501cefce3feacd2e85ce6ef8bb3afa65",
+      "b4d8e35c86170325395b574513a7ebab38a497c5a79220ec7f0fe92d043e68e2",
+      "3cf3e7538a757b19f40566770b41dc76ba81b94f2dd3f2db7513bfff32d433ff",
+      "d783b05df0100b8ad02b8a412b1003a70cccafecf26738d4e830c5126092c12d"
+    ]
+  },
+  {
+    "id": 130162,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 37,
+    "questionNumber": 93,
+    "sourceQuestionID": "75189713833",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713833_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713833_o1.png",
+      "images/pyq/rrc22_75189713833_o2.png",
+      "images/pyq/rrc22_75189713833_o3.png",
+      "images/pyq/rrc22_75189713833_o4.png"
+    ],
+    "pixelHashes": [
+      "654a003df9b90c6c4807c8d6626e29590db3ff2c01fc16220c390e16d5f8657c",
+      "6cf4fe325127e571191325cb1f92e47f71dffd7eedba739033c974acdffc9b6d",
+      "c1863e20aa6afc741b57f9f7df19e171c4edf8a8a000d44ec15725d625405724",
+      "eca7c70a458f2d8bbc00da0629e775babbd404b7c2c6513896db84eaa4fb1b5c",
+      "779acb0cf87b123153e5eecc50d462cca5ae5741688040bfc11bb8980f575e1c"
+    ]
+  },
+  {
+    "id": 130163,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S2.pdf",
+    "sourcePage": 38,
+    "questionNumber": 96,
+    "sourceQuestionID": "75189712187",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189712187_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189712187_o1.png",
+      "images/pyq/rrc22_75189712187_o2.png",
+      "images/pyq/rrc22_75189712187_o3.png",
+      "images/pyq/rrc22_75189712187_o4.png"
+    ],
+    "pixelHashes": [
+      "b5989ec6be4dde2262171e15dc036f8006f9742b0e287a5609a622d95f357f57",
+      "743c940720124d8a1d226b3c7d61f3fdcdfcfd81eec35ea10075d96943a31033",
+      "d5cb37baa9ba205275d9cb194d8ba8603275af759de4edd99253cc562b0bc913",
+      "ec4c4c603b3394dc2bf33a6bf6c7fce72fde78df5a04489853fc22f6b2ffe2c0",
+      "fe13304f193d54827353c74b783dbcc2252ea05c1cbdc4ab28ae28c64f026bbc"
+    ]
+  },
+  {
+    "id": 130164,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 4,
+    "questionNumber": 5,
+    "sourceQuestionID": "75189715108",
+    "correctOption": 3,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189715108_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715108_o1.png",
+      "images/pyq/rrc22_75189715108_o2.png",
+      "images/pyq/rrc22_75189715108_o3.png",
+      "images/pyq/rrc22_75189715108_o4.png"
+    ],
+    "pixelHashes": [
+      "15964cc459a202b0fbce0d39c8af98dbae192dd8e8653df8b9467889f88849b4",
+      "bf25938d0bb1f5964bbb22f9aec52e110879c119da72b4b6192e2c1fbb88da6b",
+      "8ad35025f5c1a5d08e665a9399d2027b1ba91b908f1c15d6f97ed3353f0eac65",
+      "85d389f2367f7d00aeb6faa30cebf8b03b510d812bacedc611ea074f3f61f1e3",
+      "7876b04f4d4ad6527bf07b9788eb2c02b0f699f74e7c5b192ccde4487a836b1f"
+    ]
+  },
+  {
+    "id": 130165,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 8,
+    "questionNumber": 17,
+    "sourceQuestionID": "75189711304",
+    "correctOption": 3,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189711304_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189711304_o1.png",
+      "images/pyq/rrc22_75189711304_o2.png",
+      "images/pyq/rrc22_75189711304_o3.png",
+      "images/pyq/rrc22_75189711304_o4.png"
+    ],
+    "pixelHashes": [
+      "9396570408297ecbbb6e554f944e00d2c62f9d4f2e4ce3a99aa4f88501e5adc4",
+      "500c944d2c719c9d8ddf7b5935c9036acaf2c937a07c6370e493493534388d45",
+      "61d5c933a34505b1622f1b7c2ff99a5612220db91a44a71edd973006c82d681f",
+      "e6b29bbf7ca04cb94db3d749fa49d066b65c9b205ed2e20d714d7c143e68362d",
+      "6edb97c8caf1e3afab99cce30bcef7eeabef8bfbd352e28d93be8b17b3adb567"
+    ]
+  },
+  {
+    "id": 130166,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 16,
+    "questionNumber": 40,
+    "sourceQuestionID": "75189713846",
+    "correctOption": 1,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713846_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713846_o1.png",
+      "images/pyq/rrc22_75189713846_o2.png",
+      "images/pyq/rrc22_75189713846_o3.png",
+      "images/pyq/rrc22_75189713846_o4.png"
+    ],
+    "pixelHashes": [
+      "afbec33c263ac19841b48c11760368834b0170c0964eec84a91f9955deb42e98",
+      "e3bbf94b514cc7b6e7381ac8da0e73497d956978845b48f5f3d1a02747d91499",
+      "ce6f0159181366187deb693ed37c1f25b1029c28305b99b0660edb93a06147f0",
+      "f95c0dd53a53dc71397cc5dc1e318ed2547d64053fe6342c322d769348a061c7",
+      "010eaee32dbde160ed747b4fa665469ad34cb1a601c5c7ff9fa53e3b4426b928"
+    ]
+  },
+  {
+    "id": 130167,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 22,
+    "questionNumber": 58,
+    "sourceQuestionID": "75189714091",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714091_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714091_o1.png",
+      "images/pyq/rrc22_75189714091_o2.png",
+      "images/pyq/rrc22_75189714091_o3.png",
+      "images/pyq/rrc22_75189714091_o4.png"
+    ],
+    "pixelHashes": [
+      "620d10cf18f9f7963a8b2b744cd755f789e2f2e3de1214df76cc47df542a9c42",
+      "eaccde99e1b73be407f256796af1c8d67c16ec4a62f889fdb9ccc3beaaf37098",
+      "66cd6276300759c9e5d109f8aef7731b13eb57136adf1133e010168fa94ebbbe",
+      "2e042862980a199605c1bb38bc04316ab12ada1b374550a262980138d052bb58",
+      "8497f0990ad361a12714583f4956d078b447466232b66f0de1f0584940e94e1c"
+    ]
+  },
+  {
+    "id": 130168,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 26,
+    "questionNumber": 69,
+    "sourceQuestionID": "75189715089",
+    "correctOption": 4,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189715089_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715089_o1.png",
+      "images/pyq/rrc22_75189715089_o2.png",
+      "images/pyq/rrc22_75189715089_o3.png",
+      "images/pyq/rrc22_75189715089_o4.png"
+    ],
+    "pixelHashes": [
+      "5e618d68ae81327041f81c69f42b787ce5f8b75349e8718046422376a2ba6610",
+      "eac9118f79634d2322fd0736300c8c749b7b684c359b5a7bddf5d5174f85eb56",
+      "0dee3f8ee5690ee8c823968e99eeab454f2894e4282c242f2da19443a84b3849",
+      "39d7faef721e0ccf01b1dce58d3a162033a83b07e15a0abb255bb98f94418278",
+      "df4d135e34a457fd46e3a16609e53d6e91a61b02458d8276f254c158123fed52"
+    ]
+  },
+  {
+    "id": 130169,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 28,
+    "questionNumber": 77,
+    "sourceQuestionID": "75189713831",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713831_q.jpg",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713831_o1.png",
+      "images/pyq/rrc22_75189713831_o2.png",
+      "images/pyq/rrc22_75189713831_o3.png",
+      "images/pyq/rrc22_75189713831_o4.png"
+    ],
+    "pixelHashes": [
+      "523c3062b3e94852a03ddc621a17c639ec5733a587dddbee3c2e5f4a68faf397",
+      "cc07e4291ff9c16ae099dc2b7c7215bc997cd27d982984e4fae7643501795e90",
+      "45e6f0ae7a6d8259e884a95ef0d99b438c31a46b7c94bd51f12036fa01791f41",
+      "4407204bbac8717b52698a7001035942336d6f180ee94788788341bc9aef66aa",
+      "28fe7a1a8a663d4f09ca6abcccad450365d48dae0662862dbe44dc7b481dd4e6"
+    ]
+  },
+  {
+    "id": 130170,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 33,
+    "questionNumber": 90,
+    "sourceQuestionID": "75189714090",
+    "correctOption": 1,
+    "topic": "Light & Optics",
+    "stemFile": "images/pyq/rrc22_75189714090_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189714090_o1.png",
+      "images/pyq/rrc22_75189714090_o2.png",
+      "images/pyq/rrc22_75189714090_o3.png",
+      "images/pyq/rrc22_75189714090_o4.png"
+    ],
+    "pixelHashes": [
+      "5b4161c84a5ee86b8e1e676a53abd703b008f96b79c4868640e989c7de048bf8",
+      "dff93f29a761540ad559589ade36751b4abefe644c496268c2b111f046a98bc2",
+      "fe5997f53d39b10afdf895b0eb6920fc482784e35f6a7d0263855fc522222f90",
+      "c1331643aa333dffae1758bd192c909597c38456b144e7a4078e9d284047ff64",
+      "e4cc28b72778fd6703548d31e08a8e4363f123c1d7d83b833f4f7d7f1274f6cd"
+    ]
+  },
+  {
+    "id": 130171,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 34,
+    "questionNumber": 95,
+    "sourceQuestionID": "75189713777",
+    "correctOption": 2,
+    "topic": "Electricity & Circuits",
+    "stemFile": "images/pyq/rrc22_75189713777_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189713777_o1.png",
+      "images/pyq/rrc22_75189713777_o2.png",
+      "images/pyq/rrc22_75189713777_o3.png",
+      "images/pyq/rrc22_75189713777_o4.png"
+    ],
+    "pixelHashes": [
+      "a5678da62fdc81bb1f241c008eaf8e5a81ce0825aad1b73c70471c6477853ceb",
+      "fe1c8d7834750c930abf33976bfa96966048949cbb63ea8555ed7ba6d847d407",
+      "7788892ddf4f858220604e1b9480ea652be329c2469f0d47bef4e18fc959c533",
+      "e3f88a1169a82e0c59e3135f5317823d6df21565cb43d89464447a7e2a4b675b",
+      "67c14d72a02f5b6b7d4a7e9daae46ed5a23921c8f5439cddc45eadc3ed6f1b79"
+    ]
+  },
+  {
+    "id": 130172,
+    "sourcePaper": "RRC-Group-D-Level-1-PYP-Held-on-30-Sep-2022-S3.pdf",
+    "sourcePage": 36,
+    "questionNumber": 99,
+    "sourceQuestionID": "75189715109",
+    "correctOption": 1,
+    "topic": "Magnetism & Electromagnetism",
+    "stemFile": "images/pyq/rrc22_75189715109_q.png",
+    "optionFiles": [
+      "images/pyq/rrc22_75189715109_o1.png",
+      "images/pyq/rrc22_75189715109_o2.png",
+      "images/pyq/rrc22_75189715109_o3.png",
+      "images/pyq/rrc22_75189715109_o4.png"
+    ],
+    "pixelHashes": [
+      "daf37c98c993f85940f55051286e15a7dee01f0adbcb0d5a4ba974f2c72241c8",
+      "c049b6e8f26c7533b8d8df81336064677238a4c14183cc76ca7ab1c31678d3af",
+      "fdff80f0d64bea36b9be39fdd9adafdf6ba5774a4d5a5fc72e4b723fb47a30fe",
+      "1541a8f9c37fb12c71642d17a46707497baccd32979a5f47891b7f3471c81960",
+      "679b36a0f7b519d73a883442663bf4e3d6564812bb2a1453f84e00d913baf4fa"
+    ]
+  }
+]

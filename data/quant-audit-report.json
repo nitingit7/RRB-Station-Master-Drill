@@ -1,0 +1,161 @@
+{
+  "auditDate": "2026-11-24",
+  "before": 2184,
+  "removedNonMaths": 19,
+  "newSourceVerifiedMaths": 15,
+  "after": 2180,
+  "batchCountsBefore": {
+    "1": 500,
+    "2": 500,
+    "3": 500,
+    "4": 500,
+    "5": 184
+  },
+  "batchCountsAfter": {
+    "1": 498,
+    "2": 495,
+    "3": 489,
+    "4": 499,
+    "5": 199
+  },
+  "removed": [
+    {
+      "id": "q2025_1dd5186d1ca8",
+      "batch": 1,
+      "reason": "Chemistry: reaction ratio"
+    },
+    {
+      "id": "q2025_85c99915587b",
+      "batch": 1,
+      "reason": "Chemistry: law of multiple proportions"
+    },
+    {
+      "id": "q2025_7d10e8bbc649",
+      "batch": 2,
+      "reason": "Biology: alveoli"
+    },
+    {
+      "id": "q2025_c5d74975b290",
+      "batch": 2,
+      "reason": "General Awareness: Jal Jeevan"
+    },
+    {
+      "id": "q2025_9e202173fcdb",
+      "batch": 2,
+      "reason": "Computer awareness: CPUs"
+    },
+    {
+      "id": "q2026_f6fdcaf16dff",
+      "batch": 2,
+      "reason": "Computer awareness: overwrite key"
+    },
+    {
+      "id": "q2026_66250ae3906e",
+      "batch": 2,
+      "reason": "Physics: electron charge-to-mass ratio"
+    },
+    {
+      "id": "q2026_8ca6207e9c13",
+      "batch": 3,
+      "reason": "Physics: momentum unit"
+    },
+    {
+      "id": "q2026_3476fad91368",
+      "batch": 3,
+      "reason": "General Awareness: rural SHG"
+    },
+    {
+      "id": "q2026_c4104f9da6f4",
+      "batch": 3,
+      "reason": "Physics: turbulent flow"
+    },
+    {
+      "id": "q2026_d6164a9756f0",
+      "batch": 3,
+      "reason": "General Awareness: irrigation method"
+    },
+    {
+      "id": "q2025_782577db480c",
+      "batch": 3,
+      "reason": "Computer awareness: Ctrl+Tab"
+    },
+    {
+      "id": "q2025_e0db0009775e",
+      "batch": 3,
+      "reason": "Biology: root tissues"
+    },
+    {
+      "id": "q2025_8888a6b5afb1",
+      "batch": 3,
+      "reason": "Chemistry: unit cell"
+    },
+    {
+      "id": "q2025_9935f24e6781",
+      "batch": 3,
+      "reason": "General Awareness: ancient civilizations"
+    },
+    {
+      "id": "q2025_acee11fef516",
+      "batch": 3,
+      "reason": "General Awareness: government index"
+    },
+    {
+      "id": "q2025_8494635e2a4a",
+      "batch": 3,
+      "reason": "General Awareness: author"
+    },
+    {
+      "id": "q2025_5258ef653aa3",
+      "batch": 3,
+      "reason": "Physics: force"
+    },
+    {
+      "id": "q2025visual_f57db3a1d1c2",
+      "batch": 4,
+      "reason": "Physics: density"
+    }
+  ],
+  "newIds": [
+    "q2025_b5_44a4888ef34f",
+    "q2025_b5_b986a2297988",
+    "q2026_ee9fb019453d",
+    "q2025_b5_85c0dc4b4558",
+    "q2025_b5_6f59e128b063",
+    "q2025_b5_b27d3d6e93d0",
+    "q2025_b5_1c85cfefb5d1",
+    "q2025_b5_40b42618cc9b",
+    "q2025_b5_f7efe7ac4284",
+    "q2026_25ac57c030f2",
+    "q2025_b5_102f01021736",
+    "q2025_b5_43a782ae2b5c",
+    "q2025_b5_9a941dcfe417",
+    "q2025_b5_c4d2adea3c8b",
+    "q2025_b5_4675d013d13f"
+  ],
+  "reviewedImageQuestionTags": 399,
+  "reviewedNonblankUnclassifiedTags": 43,
+  "relabelledByBatch": {
+    "4": 389,
+    "5": 67
+  },
+  "yearCounts": {
+    "2025": 1455,
+    "2026": 725
+  },
+  "topics": {
+    "Ages": 45,
+    "Algebra": 189,
+    "Average & Statistics": 306,
+    "Geometry & Mensuration": 343,
+    "Number System": 107,
+    "Percentage": 144,
+    "Profit, Loss & Discount": 254,
+    "Ratio & Proportion": 184,
+    "Simple & Compound Interest": 144,
+    "Simplification": 178,
+    "Time & Work": 146,
+    "Time, Speed & Distance": 140
+  },
+  "mathsComplete": false,
+  "completionCaveat": "Earlier 2270 Maths estimate was inferred from subject proportions; deduplicated paper coverage and the residual unverified original-PDF questions have not been exhaustively manually audited. Do not describe mathematics as completed."
+}

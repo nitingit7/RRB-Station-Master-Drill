@@ -1,0 +1,27 @@
+{
+  "releaseDate": "2026-11-24",
+  "existingAuditedMaths": 2180,
+  "reasoningBatch1Added": 500,
+  "totalQuestionEntries": 2680,
+  "reasoningSourceYears": {
+    "2025": 500
+  },
+  "reasoningTopicCounts": {
+    "Analogy & Pattern Matching": 75,
+    "Blood Relations": 20,
+    "Coding–Decoding": 67,
+    "Direction & Distance": 45,
+    "Mathematical Operations": 50,
+    "Number & Symbol Arrangements": 49,
+    "Number, Letter & Mixed Series": 74,
+    "Order, Ranking & Comparison": 10,
+    "Seating Arrangement & Puzzles": 75,
+    "Syllogism & Venn Diagrams": 35
+  },
+  "reasoningSourceCount": 47,
+  "answerKeys": "Directly verified against single green-marked correct option in each original source PDF",
+  "sourceFidelity": "Each extracted question and all four options matched original PDF text, and visual crops were retained. Green key indicators were hidden in displayed option images. No answers calculated or solutions generated.",
+  "duplicates": "No duplicate source-paper/question refs within Reasoning Batch 1, no identical normalized question text in this batch, no overlapping source-paper/question refs with existing Mathematics bank",
+  "mathsCompletionClaim": false,
+  "remainingReasoningNotYetAudited": true
+}

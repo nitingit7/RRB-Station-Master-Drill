@@ -1,0 +1,35 @@
+{
+  "totalPhysics": 96,
+  "historicalPYQ": 81,
+  "newPatternSamples": 15,
+  "sourceYearsHistorical": {
+    "2025": 41,
+    "2026": 40
+  },
+  "topicCounts": {
+    "Atomic & Nuclear Physics": 5,
+    "Electricity & Circuits": 11,
+    "Fluids & Pressure": 3,
+    "Heat & Thermodynamics": 9,
+    "Light & Optics": 12,
+    "Magnetism & Electromagnetism": 3,
+    "Mechanics, Motion & Forces": 11,
+    "Simple Machines & Friction": 3,
+    "Sound & Waves": 15,
+    "Units, Dimensions & Measurement": 13,
+    "Work, Energy & Power": 11
+  },
+  "previousMathematicsUnchanged": 2180,
+  "previousReasoningUnchanged": 2093,
+  "cumulativeQuestionEntries": 4369,
+  "crossSubjectSourceReferences": 4,
+  "crossSubjectSourceIDs": [
+    "rrb_physics_370199be8f86e63f",
+    "rrb_physics_545492eb7e3ff9ee",
+    "rrb_physics_a0df2b148d5f3a34",
+    "rrb_physics_1f285f399083d04b"
+  ],
+  "sourceCaveat": "The included questions passed source-key and crop checks. Exhaustive identification of every ambiguous/diagram-only Physics question in the uploaded archive cannot be certified.",
+  "answerPolicy": "Source-marked correct option only. No independent solving or worked solution.",
+  "sampleDisplayPolicy": "Original bilingual printed question and four options are preserved in one PDF crop; four selectable option-letter controls reference the printed choices; original Ans: labels hidden."
+}

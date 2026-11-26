@@ -1,0 +1,190 @@
+{
+  "sourceArchive": "General Science(2).zip",
+  "sourcePDFsInArchive": 60,
+  "eligibleCandidatesFromEarlierAudit": 661,
+  "regionalLanguageQuestionsExcluded": 17,
+  "existingBankDuplicateQuestionsExcluded": 0,
+  "newPhysicsQuestionsImported": 644,
+  "previousBank": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 433,
+    "Total": 4706
+  },
+  "updatedBank": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 1077,
+    "Total": 5350
+  },
+  "batchCounts": {
+    "6": 116,
+    "7": 61,
+    "8": 190,
+    "9": 277
+  },
+  "sourcePaperCounts": {
+    "RRB-ALP-CBT-II-Armature-and-Coil-Winder-Official-Paper-Held-On-06-May-2025-Shift-1-English.pdf": 25,
+    "RRB-ALP-CBT-II-Electronic-Mechanic-Official-Paper-Held-On-06-May-2025-Shift-1-English.pdf": 1,
+    "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf": 26,
+    "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-06-May-2025-Shift-2-English.pdf": 32,
+    "RRB-ALP-CBT-II-Mechanic-Diesel-Official-Paper-Held-On-02-May-2025-Shift-2-English.pdf": 30,
+    "RRB-ALP-CBT-II-Refrigeration-Air-Conditioning-Mechanic-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf": 2,
+    "RRB-Grop-D-CBT-1-Paper_1-12-2025_S1.pdf": 8,
+    "RRB-Grop-D-CBT-1-Paper_1-12-2025_S2.pdf": 8,
+    "RRB-Grop-D-CBT-1-Paper_1-12-2025_S3.pdf": 8,
+    "RRB-Grop-D-CBT-1-Paper_2-12-2025_S1.pdf": 9,
+    "RRB-Grop-D-CBT-1-Paper_2-12-2025_S2.pdf": 10,
+    "RRB-Grop-D-CBT-1-Paper_2-12-2025_S3.pdf": 10,
+    "RRB-Grop-D-CBT-1-Paper_3-12-2025_S1.pdf": 8,
+    "RRB_Group_D-Questions-Paper-13-08-2026-S1-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-13-08-2026-S2-Exam.pdf": 8,
+    "RRB_Group_D-Questions-Paper-13-08-2026-S3-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-14-08-2026-S2-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-14-08-2026-S3-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-17-08-2026-S1-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-17-08-2026-S2-Exam.pdf": 10,
+    "RRB_Group_D-Questions-Paper-17-08-2026-S3-Exam.pdf": 10,
+    "RRB_Group_D-Questions-Paper-18-08-2026-S1-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-18-08-2026-S3-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-19-08-2026-S1-Exam.pdf": 10,
+    "RRB_Group_D-Questions-Paper-19-08-2026-S2-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-19-08-2026-S3-Exam.pdf": 8,
+    "RRB_Group_D-Questions-Paper-20-08-2026-S1-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-20-08-2026-S2-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-20-08-2026-S3-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-21-08-2026-S1-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-21-08-2026-S2-Exam.pdf": 8,
+    "RRB_Group_D-Questions-Paper-21-08-2026-S3-Exam.pdf": 9,
+    "RRB_Group_D-Questions-Paper-25-08-2026-S1-Exam.pdf": 10,
+    "RRB_Group_D-Questions-Paper-25-08-2026-S3-Exam.pdf": 9,
+    "RRB_Tech_Grade_3_Shift_1-23-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_1-24-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_1-26-12-2024-Paper-English.pdf": 12,
+    "RRB_Tech_Grade_3_Shift_1-27-12-2024-Paper-English.pdf": 17,
+    "RRB_Tech_Grade_3_Shift_1-28-12-2024-Paper-English.pdf": 11,
+    "RRB_Tech_Grade_3_Shift_1-29-12-2024-Paper-English.pdf": 11,
+    "RRB_Tech_Grade_3_Shift_1-30-12-2024-Paper-English.pdf": 10,
+    "RRB_Tech_Grade_3_Shift_2-20-12-2024-Paper-English.pdf": 10,
+    "RRB_Tech_Grade_3_Shift_2-23-12-2024-Paper-English.pdf": 10,
+    "RRB_Tech_Grade_3_Shift_2-24-12-2024-Paper-English.pdf": 12,
+    "RRB_Tech_Grade_3_Shift_2-26-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_2-27-12-2024-Paper-English.pdf": 10,
+    "RRB_Tech_Grade_3_Shift_2-28-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_2-29-12-2024-Paper-English.pdf": 11,
+    "RRB_Tech_Grade_3_Shift_2-30-12-2024-Paper-English.pdf": 14,
+    "RRB_Tech_Grade_3_Shift_3-20-12-2024-Paper-English.pdf": 12,
+    "RRB_Tech_Grade_3_Shift_3-23-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_3-24-12-2024-Paper-English.pdf": 9,
+    "RRB_Tech_Grade_3_Shift_3-26-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_3-27-12-2024-Paper-English.pdf": 13,
+    "RRB_Tech_Grade_3_Shift_3-28-12-2024-Paper-English.pdf": 14,
+    "RRB_Tech_Grade_3_Shift_3-29-12-2024-Paper-English.pdf": 12,
+    "RRB_Tech_Grade_3_Shift_3-30-12-2024-Paper-English.pdf": 11
+  },
+  "topicCounts": {
+    "Density, Pressure & Fluids": 22,
+    "Electricity & Circuits": 102,
+    "Gravitation, Mass & Weight": 41,
+    "Heat & Temperature": 39,
+    "Levers & Simple Machines": 10,
+    "Light & Optics": 109,
+    "Magnetism & Electromagnetism": 40,
+    "Motion, Forces & Friction": 120,
+    "Sound & Waves": 32,
+    "Units & Measurements": 27,
+    "Work, Power & Energy": 102
+  },
+  "excluded": [
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Armature-and-Coil-Winder-Official-Paper-Held-On-06-May-2025-Shift-1-English.pdf",
+      "number": 75,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Armature-and-Coil-Winder-Official-Paper-Held-On-06-May-2025-Shift-1-English.pdf",
+      "number": 80,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Armature-and-Coil-Winder-Official-Paper-Held-On-06-May-2025-Shift-1-English.pdf",
+      "number": 99,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "number": 18,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "number": 69,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "number": 76,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-02-May-2025-Shift-1-English.pdf",
+      "number": 80,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB-ALP-CBT-II-Fitter-Official-Paper-Held-On-06-May-2025-Shift-2-English.pdf",
+      "number": 91,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 2,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 4,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 5,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 6,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 12,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 15,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 19,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 20,
+      "reason": "Regional-language question (not English)"
+    },
+    {
+      "sourcePaper": "RRB_Group_D-Questions-Paper-25-08-2026-S2-Exam.pdf",
+      "number": 23,
+      "reason": "Regional-language question (not English)"
+    }
+  ],
+  "questionTextRewritten": false,
+  "existingQuestionsModified": false,
+  "explanationsAdded": false,
+  "sourceRendering": "Native source PDF text when faithful; otherwise original isolated PDF image blocks without original page background or watermark",
+  "answerMethod": "Green check mark printed in original source PDF (not candidate selection)"
+}

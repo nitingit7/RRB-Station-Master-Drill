@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login</title>
+    <link href="css/style-login.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="css/keyboard.css">
+    <link rel="stylesheet" href="css/number_style.css">
+</head>
+<body onselectstart="return false;" ondragstart="return false;">
+    <div id="wrapper">
+        <div id="minwidth"> 
+            <div id="header" style="display: none;">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                        <tr>
+                            <td align="left" id="bannerImage">
+                                <div id="bannerImg" style="float:left"></div>
+                                <div id="bannerText" align="center" style="margin-top:10px; font-weight:bold;"><font size="4" color="#ffffff"></font></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="userInfo">
+                <div class="system_info">
+                    <div class="system_name">
+                        <div id="sysName" class="name1">System Name :</div>
+                        <div class="details1" id="mockSysNum">C001</div>
+                        <div style="font-size:15px;" class="details3">
+                            <a style="color: white; text-decoration: none; border: 0 none;" id="notMySystem">Kindly contact the invigilator if there are any discrepancies in the Name and Photograph displayed on the screen or if the photograph is not yours</a>
+                        </div>
+                    </div>
+                    <div align="center" class="user_pic"><img width="94" height="101" align="absmiddle" class="candidateImg mockCandidateImg" src="img/NewCandidateImage.jpg" alt="Candidate Photo"></div>
+                    <div class="user_name">
+                        <div id="indexCandName" class="name2">Candidate Name :</div>
+                        <div class="details2">
+                            <span title="John Smith " class="candOriginalName">John Smith </span>
+                        </div>
+                        <div style="margin-top:10px;text-align:right"><span class="name2" id="subName">Subject :</span><span style="font-size:15px;" class="details2" id="mockSubName">Mock Exam</span></div>
+                    </div>
+                    <div class="clear"></div>
+                </div>
+            </div>
+            <div id="login">
+                <div class="form-header" id="LoginPageHeader">Login</div>
+                <form name="form-login" onsubmit="return false;">
+                    <span class="fontawesome-user"></span>
+                    <input type="text" name="text15" class="mandat_input keyboardInput loginText" disabled="disabled" value="11111" vki_attached="true"><img src="img/keyboard.png" alt="Display virtual keyboard interface" class="keyboardInputInitiator" title="Select keyboard layout" tabindex="0" role="button">
+                    <span class="clear"></span>
+                    <span class="fontawesome-lock"></span>
+                    <input type="password" value="Guest" class="mandat_input keyboardInput loginText" disabled="disabled" name="text14" autocomplete="off" vki_attached="true"><img src="img/keyboard.png" alt="Display virtual keyboard interface" class="keyboardInputInitiator" title="Select keyboard layout" tabindex="0" role="button">                      
+                    <table>
+                        <tbody>
+                            <tr class="multilingualDropdown" id="multilingualDropdown" style="display:none">
+                                <td align="right"><span class="text1" id="changeLang">Change Language </span></td>
+                                <td>
+                                    <select id="languageSelect"><option value="English">English</option></select>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <span id="signInLabel" class="btn btn-primary btn-primary-blue" style="line-height: 35px" tabindex="0" role="button">Sign In</span>
+                </form>
+            </div>
+        </div>
+        <div id="footer">
+            <center><div> Version 17.05.21</div></center>
+            <div class="clear"></div>
+        </div>
+    </div>
+</body>
+</html>

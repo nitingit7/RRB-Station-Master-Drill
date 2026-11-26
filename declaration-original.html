@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Instructions - Assessment Examination Center</title>
+    <link rel="stylesheet" href="css/mock_style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/keyboard_style.css">
+    <link rel="stylesheet" href="css/aecInstructions.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/popupwindow.css">
+    <link rel="stylesheet" href="css/jquery-ui-1.10.4.custom.min.css">
+    <link rel="stylesheet" href="css/extras.css">
+  <style>html.rrb-auth-pending body { visibility: hidden !important; }</style>
+  <script src="js/rrb-auth-gate.js"></script>
+  <script src="js/rrb-account-isolation.js?v=6"></script>
+</head>
+<body onselectstart="return false;" class="exam-page is-compare-mode">
+    <div id="container" class="inst-container" tabindex="-1" style="outline:none;">
+        <section class="commanHeaderPatch" style="display:none;">
+            <div class="subjectdetailsArea">
+                <div class="subjectdetailsAreaInside">
+                    <h1 class="subjectDetailHead mockName instMockName">UPUMS 2021 Mock PAPER I - PCB</h1>
+                    <div class="profileDetailsCricle">
+                        <div class="userProfileDataMain">
+                            <button aria-label="user profile" class="userProfileBtn userProfileBtnAction"></button>
+                            <div class="userProfileDataDiv" style="display: none;">
+                                <label class="userName candOrigName">John Smith </label>
+                                <label class="userId">ANV12345</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div role="banner" id="header" class="inst-header" style="display:flex; align-items: center;">
+            <div id="bannerImg" style="display:none"></div>
+            <div id="bannerText" style="font-weight:bold; margin:0 auto;"><font size="4" color="#ffffff"><span class="instMockName">UPUMS 2021 Mock PAPER I - PCB</span></font></div>
+        </div>
+
+        <div class="inst-body-wrapper" style="width: 100%; height: calc(100vh - 50px - 22px); display: flex;">
+            <div role="main" id="mainleft" class="inst-mainleft" style="float: left; border-right: 1px solid rgb(0, 0, 0); width: 79%; height: 100%; display: flex; flex-direction: column;">
+                <div id="mobileTimer" style="float: right;padding: 10px; display: none;">Time :</div>
+                <div tabindex="-1" class="titlepath otherInstruLabel" id="instruction" style="padding-left: 10px; text-align: left; outline: none;" role="heading" aria-level="1">Other Important Instructions</div> 
+                <div id="shortCutInstru" aria-live="polite" aria-atomic="true" class="visually-hidden" style="overflow: hidden;position: absolute;left: -99999px;height: 1px;width: 1px;">Keyboard shortcuts are available to help you navigate the assessment efficiently. You can access the list of shortcuts at any time by pressing Alt + slash.</div>
+
+                <div aria-hidden="false" id="commonPageInstruction" class="inst-common-content" style="flex: 1; overflow: hidden; height: auto;">
+                    <div id="secondPagep1" style="overflow: hidden; padding-left: 8px; height: 100%;">
+                        <div class="cusInstText1" id="declaration-body" style="height: 100%; width: 97%; overflow: auto; padding-left: 10px; padding-top: 10px;">The instructions are not available in the chosen language. </div>
+                    </div>
+                </div>
+
+                <div aria-hidden="false" role="region" aria-label="Ready to begin" class="readyBeginFooter">
+                    <div id="secondPagep2" style="padding-left:15px;overflow:auto;max-height:120px">
+                        <div id="defaultDisclaimerDiv" style="direction: ltr;">
+                            <label class="" id="highlightDisclaimer" style="line-height:16px;margin-bottom: 0;padding-left: 0; cursor:pointer;">
+                                <span class="tb" style="vertical-align: top; float: left;"><input type="checkbox" id="decl-checkbox" tabindex="0" style="margin-top:1px;float:left" aria-labelledby="agreementMessageDef">   </span>
+                                <span style="width: 98%; display: block; margin-left: 1.5em;" id="agreementMessageDef"><span style="" class="cusInstText1">I have read and understood the instructions. All computer hardware allotted to me are in proper working condition. I declare  that I am not in possession of / not wearing / not  carrying any prohibited gadget like mobile phone, bluetooth  devices  etc. /any prohibited material with me into the Examination Hall.I agree that in case of not adhering to the instructions, I shall be liable to be debarred from this Test and/or to disciplinary action, which may include ban from future Tests / Examinations</span></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="btnsection" align="center" style="padding:10px 20px;">
+                        <button aria-label="Previous" class="btn btn-primary" id="PreviousInst" style="line-height: 38px; float: left;"><strong><img id="imgdetails1" src="images/Backward-25.png" width="25" height="18"><span id="previousbtn"> Previous</span></strong></button>
+                        <span id="readylinkButton"><button id="readylink" aria-disabled="true" disabled="disabled" class="btn btn-primary btn-primary-blue" style="font-size:14.4px; line-height: 38px;">I am ready to begin</button></span>
+                    </div>
+                </div>
+            </div>
+
+            <div aria-hidden="false" role="region" aria-label="user profile" id="mainright" class="inst-mainright" style="border-left: 1px solid rgb(0, 0, 0); width: 21%; height: 100%; position: relative; background:#fff;">
+                <div class="instruTimeCountDiv">
+                    <div class="instruTimeCounter">&nbsp;</div>
+                </div>
+                <div style="position:relative;padding:20px">
+                    <center><img alt="candidate Image" class="candidateImg mockCandidateImg" style="height:100px;width:100px" src="images/NewCandidateImage.jpg"> </center>
+                </div>
+                <div id="name" class="candOriginalName" style="font-size: 16px; color: rgb(79, 104, 135); font-weight: bold; text-align: center;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">John Smith </div>
+                <div class="bluebg"></div>
+            </div>
+        </div>
+
+        <footer id="footer" class="inst-footer" style="height: 22px; width: 100%; background: #4D8CCA; line-height: 22px;">
+            <div class="footerContainer">
+                <div class="footerText" style="text-align: center; color: #fff; font-size: 11px;">
+                    <span class="versionText">Version : 17.07.00</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Sync — RRB Station Master Speed Drill</title>
+  <link rel="stylesheet" href="css/rrb-cloud-account.css">
+  <script src="js/rrb-account-isolation.js?v=6"></script>
+</head>
+<body>
+  <header class="cloud-header"><a href="index.html" class="brand">← RRB Speed Drill</a><span>PocketBase progress sync</span></header>
+  <main class="cloud-main">
+    <h1>Cloud Sync</h1>
+    <p class="lead">Keep the original exam, results and analysis exactly as they are. Sign-in is required before practice. Your completed and unfinished drills synchronize automatically to your private PocketBase account.</p>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+    <section id="login-card" class="panel" aria-labelledby="login-title">
+      <h2 id="login-title">Sign in to your student account</h2>
+      <p>Use the student account already created on the RRB Station Master PocketBase server.</p>
+      <form id="login-form">
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username" placeholder="you@example.com" required>
+        <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+        <label class="remember"><input id="remember" type="checkbox"> Keep me signed in on this device</label>
+        <button id="sign-in" type="submit" class="primary">Sign in</button>
+      </form>
+    </section>
+
+    <section id="account-card" class="panel" hidden aria-labelledby="account-title">
+      <div class="account-head"><div><h2 id="account-title">Your cloud account</h2><p id="signed-as"></p></div><button id="sign-out" type="button" class="secondary">Sign out</button></div>
+      <div class="stats">
+        <div><small>Completed attempts on this browser</small><strong id="local-count">—</strong></div>
+        <div><small>Cloud completed attempts</small><strong id="cloud-count">—</strong></div>
+        <div><small>Cloud unfinished attempts</small><strong id="active-count">—</strong></div>
+        <div><small>Uploads pending</small><strong id="queue-count">—</strong></div>
+      </div>
+      <h3>Automatic progress sync</h3>
+      <p>When signed in, your practice history and performance are kept in sync automatically across browsers. Completed attempts and unfinished drills upload automatically, and records from other browsers become available without a download step. Existing browser history is not deleted by synchronization. Unfinished drills resume with the original clock deadline, which continues to run while away.</p>
+      <div class="actions">
+        <button id="sync-pending" type="button" class="primary">Sync now (optional)</button>
+        <button id="restore-active" type="button" class="secondary">Resume unfinished cloud drill</button>
+      </div>
+    </section>
+
+    <section class="panel notes">
+      <h2>Important</h2>
+      <ul>
+        <li><strong>Exam behavior is unchanged.</strong> Save &amp; Next, sections, page scroll lock, timers, submission, result charts and analysis use your original JavaScript files.</li>
+        <li><strong>Marking remains +1 / −⅓ / 0.</strong> This sync feature stores the original browser-calculated result. It does not claim to be server-authoritative grading.</li>
+        <li><strong>Shared-device privacy:</strong> each signed-in student now has separate local attempts, analysis and unfinished drills. Signing out preserves that account's saved progress. Legacy data from v5 remains in the old browser storage as a recovery copy; it is never automatically assigned to another account.</li>
+        <li><strong>Setup required:</strong> the private <code>rrbsm_client_attempts</code> collection must exist on the PocketBase server. See <code>POCKETBASE_SETUP.md</code> in the ZIP.</li>
+      </ul>
+    </section>
+    <p class="back"><a href="index.html">← Return to Build a Drill</a></p>
+  </main>
+  <script src="js/storage.js"></script>
+  <script src="js/rrb-pocketbase-sync.js?v=6"></script>
+  <script src="js/rrb-cloud-account.js"></script>
+</body>
+</html>

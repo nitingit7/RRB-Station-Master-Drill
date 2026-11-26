@@ -1,0 +1,41 @@
+{
+  "source": "General Science part3.zip",
+  "eligibleCandidates": 380,
+  "imported": 380,
+  "skippedForSourceVerification": [],
+  "skippedExistingBankDuplicates": [],
+  "previous": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 514,
+    "Total": 4787
+  },
+  "new": {
+    "Mathematics": 2180,
+    "Reasoning": 2093,
+    "Physics": 894,
+    "Total": 5167
+  },
+  "importedByExam": {
+    "tech": 81,
+    "group": 259,
+    "g2022": 40
+  },
+  "importedByTopic": {
+    "Speed & Velocity": 84,
+    "Basic Electricity": 143,
+    "Work, Power & Energy": 82,
+    "Mass, Weight & Density": 17,
+    "Heat & Temperature": 46,
+    "Levers & Simple Machines": 1,
+    "Friction": 3,
+    "Units & Measurements": 4
+  },
+  "newImages": 224,
+  "questionOptionsUnchanged": true,
+  "answerKeyFromGreenTick": true,
+  "solutionsAdded": false,
+  "priorQuestionsUnchanged": true,
+  "regionalLanguageQuestions": 0,
+  "note": "The earlier eligibility audit excluded other-language questions and out-of-syllabus Physics."
+}
